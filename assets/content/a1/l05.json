@@ -1,0 +1,223 @@
+{
+ "id": "a1-l05",
+ "level": "A1",
+ "num": 5,
+ "title": "الضمائر وتصريف الفعل في المضارع",
+ "goal": "تعمل جملة كاملة بنفسك: أنا بتكلم، أنت بتشرب، هو بيلعب.",
+ "explain": [
+  {
+   "title": "الضمائر",
+   "body": "ich = أنا، du = أنت (ودّي)، er = هو، sie = هي، es = هو/هي لغير العاقل، wir = إحنا، ihr = أنتم (ودّي)، sie = هم، Sie = حضرتك (رسمي، بحرف كبير)."
+  },
+  {
+   "title": "القاعدة الأساسية",
+   "body": "الفعل في الألماني بيتصرّف: بنشيل en من آخر المصدر ونحط النهاية:\nich → e، du → st، er/sie/es → t، wir → en، ihr → t، sie/Sie → en.\nwohnen: ich wohne، du wohnst، er wohnt، wir wohnen، ihr wohnt، sie wohnen."
+  },
+  {
+   "title": "أفعال مهمة",
+   "body": "lernen = يتعلم → ich lerne.\narbeiten = يشتغل → du arbeitest (بتحط e قبل st لأن الجذر خالص بـ t).\nheißen = يتسمى → du heißt (مش heißst).\nالفعل دايماً تاني كلمة في الجملة: Ich lerne heute Deutsch."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "ich",
+   "ar": "أنا",
+   "ex_de": "Ich lerne Deutsch.",
+   "ex_ar": "أنا بتعلم ألماني.",
+   "audio": "a1/l05/w01.mp3",
+   "ex_audio": "a1/l05/e01.mp3"
+  },
+  {
+   "de": "du",
+   "ar": "أنت",
+   "ex_de": "Du lernst auch Deutsch.",
+   "ex_ar": "أنت كمان بتتعلم ألماني.",
+   "audio": "a1/l05/w02.mp3",
+   "ex_audio": "a1/l05/e02.mp3"
+  },
+  {
+   "de": "er",
+   "ar": "هو",
+   "ex_de": "Er wohnt in Berlin.",
+   "ex_ar": "هو ساكن في برلين.",
+   "audio": "a1/l05/w03.mp3",
+   "ex_audio": "a1/l05/e03.mp3"
+  },
+  {
+   "de": "sie",
+   "ar": "هي / هم",
+   "ex_de": "Sie lernt jeden Tag.",
+   "ex_ar": "هي بتتعلم كل يوم.",
+   "audio": "a1/l05/w04.mp3",
+   "ex_audio": "a1/l05/e04.mp3"
+  },
+  {
+   "de": "wir",
+   "ar": "إحنا",
+   "ex_de": "Wir lernen zusammen.",
+   "ex_ar": "إحنا بنتعلم مع بعض.",
+   "audio": "a1/l05/w05.mp3",
+   "ex_audio": "a1/l05/e05.mp3"
+  },
+  {
+   "de": "wohnen",
+   "ar": "يسكن",
+   "ex_de": "Ich wohne in Gizeh.",
+   "ex_ar": "أنا ساكن في الجيزة.",
+   "audio": "a1/l05/w06.mp3",
+   "ex_audio": "a1/l05/e06.mp3"
+  },
+  {
+   "de": "lernen",
+   "ar": "يتعلم",
+   "ex_de": "Du lernst schnell.",
+   "ex_ar": "أنت بتتعلم بسرعة.",
+   "audio": "a1/l05/w07.mp3",
+   "ex_audio": "a1/l05/e07.mp3"
+  },
+  {
+   "de": "arbeiten",
+   "ar": "يشتغل",
+   "ex_de": "Er arbeitet viel.",
+   "ex_ar": "هو بيشتغل كتير.",
+   "audio": "a1/l05/w08.mp3",
+   "ex_audio": "a1/l05/e08.mp3"
+  },
+  {
+   "de": "trinken",
+   "ar": "يشرب",
+   "ex_de": "Wir trinken Tee.",
+   "ex_ar": "إحنا بنشرب شاي.",
+   "audio": "a1/l05/w09.mp3",
+   "ex_audio": "a1/l05/e09.mp3"
+  },
+  {
+   "de": "verstehen",
+   "ar": "يفهم",
+   "ex_de": "Ich verstehe dich.",
+   "ex_ar": "أنا فاهمك.",
+   "audio": "a1/l05/w10.mp3",
+   "ex_audio": "a1/l05/e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich lerne jeden Tag Deutsch.",
+   "ar": "بتعلم ألماني كل يوم.",
+   "audio": "a1/l05/s01.mp3"
+  },
+  {
+   "de": "Du sprichst sehr gut.",
+   "ar": "أنت بتتكلم كويس جداً.",
+   "audio": "a1/l05/s02.mp3"
+  },
+  {
+   "de": "Er arbeitet in Kairo.",
+   "ar": "هو بيشتغل في القاهرة.",
+   "audio": "a1/l05/s03.mp3"
+  },
+  {
+   "de": "Wir lernen zusammen.",
+   "ar": "إحنا بنتعلم مع بعض.",
+   "audio": "a1/l05/s04.mp3"
+  },
+  {
+   "de": "Sie trinken Kaffee.",
+   "ar": "هم بيشربوا قهوة.",
+   "audio": "a1/l05/s05.mp3"
+  },
+  {
+   "de": "Verstehen Sie mich?",
+   "ar": "حضرتك فاهمني؟",
+   "audio": "a1/l05/s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mein Tag",
+  "de": "Ich heiße Mona. Ich wohne in Gizeh und ich arbeite in Kairo. Ich lerne Deutsch am Abend. Mein Bruder lernt auch Deutsch. Wir lernen zusammen und wir sprechen viel.",
+  "ar": "اسمي منى. ساكنة في الجيزة وبشتغل في القاهرة. بتعلم ألماني بالليل. أخويا كمان بيتعلم ألماني. إحنا بنتعلم مع بعض وبنتكلم كتير.",
+  "notes": [
+   "am Abend = بالليل.",
+   "auch = كمان."
+  ],
+  "audio": "a1/l05/r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: ich ___ (wohnen)",
+   "answer": "wohne",
+   "hint": "ich + e"
+  },
+  {
+   "prompt": "صرّف: du ___ (lernen)",
+   "answer": "lernst",
+   "hint": "du + st"
+  },
+  {
+   "prompt": "صرّف: er ___ (arbeiten)",
+   "answer": "arbeitet",
+   "hint": "الجذر خالص بـ t فبنحط e"
+  },
+  {
+   "prompt": "اكتب بالألماني: إحنا بنتعلم ألماني",
+   "answer": "Wir lernen Deutsch",
+   "hint": "wir + lernen"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "du مع الفعل lernen =",
+   "options": [
+    "lerne",
+    "lernst",
+    "lernt",
+    "lernen"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى wir؟",
+   "options": [
+    "أنتم",
+    "إحنا",
+    "هم",
+    "حضرتك"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "a1/l05/w07.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "er مع الفعل wohnen =",
+   "options": [
+    "wohne",
+    "wohnst",
+    "wohnt",
+    "wohnen"
+   ],
+   "a": 2
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: هو بيشتغل كتير",
+   "answer": "Er arbeitet viel"
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تقول «أنا بفهمك»؟",
+   "options": [
+    "Ich verstehe dich",
+    "Du verstehst mich",
+    "Ich verstehen dich",
+    "Ich versteht dich"
+   ],
+   "a": 0
+  }
+ ]
+}

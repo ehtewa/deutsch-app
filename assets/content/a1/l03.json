@@ -1,0 +1,223 @@
+{
+ "id": "a1-l03",
+ "level": "A1",
+ "num": 3,
+ "title": "الأرقام من ٠ لـ ٢٠",
+ "goal": "تعد لحد ٢٠ وتقول سنك ورقم تليفونك.",
+ "explain": [
+  {
+   "title": "من ٠ لـ ١٢",
+   "body": "0 null، 1 eins، 2 zwei، 3 drei، 4 vier، 5 fünf، 6 sechs، 7 sieben، 8 acht، 9 neun، 10 zehn، 11 elf، 12 zwölf. الحفظ من ١ لـ ١٢ لازم يكون أوتوماتيك."
+  },
+  {
+   "title": "من ١٣ لـ ١٩",
+   "body": "القاعدة: الرقم + zehn.\n13 dreizehn، 14 vierzehn، 15 fünfzehn، 16 sechzehn (شوف: مش sechszehn)، 17 siebzehn (مش siebenzehn)، 18 achtzehn، 19 neunzehn."
+  },
+  {
+   "title": "٢٠ وطريقة العد",
+   "body": "20 zwanzig.\nلما توصل لـ ٢١ وطالع، الألماني بيقلب الرقم: الوحدة الأول وبعدين und وبعدين العشرة. 21 = einundzwanzig (واحد وعشرين). دي أهم حاجة في الدرس."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "null",
+   "ar": "صفر",
+   "ex_de": "Null Komma fünf.",
+   "ex_ar": "صفر فاصلة خمسة.",
+   "audio": "a1/l03/w01.mp3",
+   "ex_audio": "a1/l03/e01.mp3"
+  },
+  {
+   "de": "eins",
+   "ar": "واحد",
+   "ex_de": "Ich habe eins.",
+   "ex_ar": "عندي واحد.",
+   "audio": "a1/l03/w02.mp3",
+   "ex_audio": "a1/l03/e02.mp3"
+  },
+  {
+   "de": "zwei",
+   "ar": "اتنين",
+   "ex_de": "Zwei Kaffee, bitte.",
+   "ex_ar": "اتنين قهوة لو سمحت.",
+   "audio": "a1/l03/w03.mp3",
+   "ex_audio": "a1/l03/e03.mp3"
+  },
+  {
+   "de": "drei",
+   "ar": "تلاتة",
+   "ex_de": "Ich habe drei Bücher.",
+   "ex_ar": "عندي تلات كتب.",
+   "audio": "a1/l03/w04.mp3",
+   "ex_audio": "a1/l03/e04.mp3"
+  },
+  {
+   "de": "fünf",
+   "ar": "خمسة",
+   "ex_de": "Fünf Minuten, bitte.",
+   "ex_ar": "خمس دقايق لو سمحت.",
+   "audio": "a1/l03/w05.mp3",
+   "ex_audio": "a1/l03/e05.mp3"
+  },
+  {
+   "de": "zehn",
+   "ar": "عشرة",
+   "ex_de": "Zehn Euro.",
+   "ex_ar": "عشرة يورو.",
+   "audio": "a1/l03/w06.mp3",
+   "ex_audio": "a1/l03/e06.mp3"
+  },
+  {
+   "de": "elf",
+   "ar": "حداشر",
+   "ex_de": "Es ist elf Uhr.",
+   "ex_ar": "الساعة حداشر.",
+   "audio": "a1/l03/w07.mp3",
+   "ex_audio": "a1/l03/e07.mp3"
+  },
+  {
+   "de": "zwölf",
+   "ar": "اتناشر",
+   "ex_de": "Zwölf Monate im Jahr.",
+   "ex_ar": "اتناشر شهر في السنة.",
+   "audio": "a1/l03/w08.mp3",
+   "ex_audio": "a1/l03/e08.mp3"
+  },
+  {
+   "de": "zwanzig",
+   "ar": "عشرين",
+   "ex_de": "Ich bin zwanzig Jahre alt.",
+   "ex_ar": "عندي عشرين سنة.",
+   "audio": "a1/l03/w09.mp3",
+   "ex_audio": "a1/l03/e09.mp3"
+  },
+  {
+   "de": "die Zahl",
+   "ar": "الرقم",
+   "ex_de": "Diese Zahl ist groß.",
+   "ex_ar": "الرقم ده كبير.",
+   "audio": "a1/l03/w10.mp3",
+   "ex_audio": "a1/l03/e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich bin fünfunddreißig Jahre alt.",
+   "ar": "عندي خمسة وتلاتين سنة.",
+   "audio": "a1/l03/s01.mp3"
+  },
+  {
+   "de": "Meine Nummer ist null eins sieben.",
+   "ar": "رقمي صفر واحد سبعة.",
+   "audio": "a1/l03/s02.mp3"
+  },
+  {
+   "de": "Wie viele Bücher hast du?",
+   "ar": "عندك كام كتاب؟",
+   "audio": "a1/l03/s03.mp3"
+  },
+  {
+   "de": "Das kostet zwölf Euro.",
+   "ar": "ده بيتكلف اتناشر يورو.",
+   "audio": "a1/l03/s04.mp3"
+  },
+  {
+   "de": "Ich habe zwei Kinder.",
+   "ar": "عندي طفلين.",
+   "audio": "a1/l03/s05.mp3"
+  },
+  {
+   "de": "Wir sind vier Personen.",
+   "ar": "إحنا أربع أشخاص.",
+   "audio": "a1/l03/s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Meine Familie",
+  "de": "Ich heiße Karim. Ich bin achtundzwanzig Jahre alt. Meine Frau ist sechsundzwanzig. Wir haben zwei Kinder. Mein Sohn ist drei und meine Tochter ist eins.",
+  "ar": "اسمي كريم. عندي تمانية وعشرين سنة. مراتي عندها ستة وعشرين. عندنا طفلين. ابني عنده تلاتة وبنتي عندها سنة.",
+  "notes": [
+   "achtundzwanzig = تمانية وعشرين (الوحدة الأول).",
+   "die Tochter = البنت، der Sohn = الابن."
+  ],
+  "audio": "a1/l03/r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب الرقم ٧ بالحروف",
+   "answer": "sieben",
+   "hint": "s..."
+  },
+  {
+   "prompt": "اكتب الرقم ١٥ بالحروف",
+   "answer": "fünfzehn",
+   "hint": "fünf + zehn"
+  },
+  {
+   "prompt": "اكتب الرقم ٢١ بالحروف",
+   "answer": "einundzwanzig",
+   "hint": "eins + und + zwanzig"
+  },
+  {
+   "prompt": "اكتب بالألماني: عندي ٣٠ سنة (٣٠ = dreißig)",
+   "answer": "Ich bin dreißig Jahre alt",
+   "hint": "Ich bin ... Jahre alt"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه ١٤ بالألماني؟",
+   "options": [
+    "vierzig",
+    "vierzehn",
+    "vierundzehn",
+    "vier"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه ٢١ بالألماني؟",
+   "options": [
+    "zwanzigeins",
+    "einundzwanzig",
+    "zwanzigundeins",
+    "zweiundzwanzig"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الرقم اللي سمعته إيه؟",
+   "audio": "a1/l03/w07.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى die Zahl؟",
+   "options": [
+    "الوقت",
+    "الرقم",
+    "السنة",
+    "السعر"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب الرقم ١٩ بالحروف",
+   "answer": "neunzehn"
+  },
+  {
+   "type": "mcq",
+   "q": "عندي ٣٥ سنة بالإلماني =",
+   "options": [
+    "Ich bin fünfunddreißig Jahre alt",
+    "Ich habe dreißig Jahre",
+    "Ich bin dreißig und fünf",
+    "Ich bin fünfzig Jahre alt"
+   ],
+   "a": 0
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+name: deutsch_app
+description: "تعلّم الألماني من الصفر — دروس صوتية وامتحانات ومراجعة ذكية"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  just_audio: ^0.9.42
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  http: ^1.2.2
+  record: ^5.1.2
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/manifest.json
+    - assets/content/a1/
+    - assets/audio/a1/
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf

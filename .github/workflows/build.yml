@@ -1,0 +1,39 @@
+name: build-apk
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: zulu
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.35.7'
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build apk --release
+      - name: Rename apk
+        run: cp build/app/outputs/flutter-apk/app-release.apk deutsch-app.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deutsch-app-apk
+          path: deutsch-app.apk
+      - name: Release
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: نسخة v1.0.${{ github.run_number }}
+          body: "نسخة جديدة من أبلكيشن تعلّم الألماني"
+          files: deutsch-app.apk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
