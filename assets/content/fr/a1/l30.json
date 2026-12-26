@@ -1,0 +1,245 @@
+{
+ "id": "fr-a1-l30",
+ "level": "A1",
+ "num": 30,
+ "title": "مراجعة A1 وامتحان المستوى",
+ "goal": "تراجع كل اللي خدته وتختبر نفسك في امتحان كامل.",
+ "explain": [
+  {
+   "title": "اللي خدته في A1",
+   "body": "التحيات والتعريف بالنفس، الأرقام والسعر، الضمائر وتصريف الأفعال، أدوات التعريف والاستفهام، être و avoir، النفي، الماضي المركب، المستقبل القريب، الأمر، التسوق والمواصلات والدكتور والسكن."
+  },
+  {
+   "title": "قبل الامتحان",
+   "body": "راجع تصريفات: être (suis/es/est/sommes/êtes/sont)، avoir (ai/as/a/avons/avez/ont)، aller (vais/vas/va/allons/allez/vont).\nوراجع النفي ne ... pas، والماضي المركب مع avoir و être."
+  },
+  {
+   "title": "بعد كده",
+   "body": "لو عدّيت الامتحان ده بـ٧٠٪، تبقى جاهز لـ A2: الماضي الناقص، المستقبل البسيط، الجمل الشرطية، والمحادثة اليومية."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "bonjour",
+   "ar": "نهارك سعيد",
+   "ex_de": "Bonjour, comment allez-vous ?",
+   "ex_ar": "نهارك سعيد، إزيك؟",
+   "audio": "fr/a1/l30_w01.mp3",
+   "ex_audio": "fr/a1/l30_e01.mp3"
+  },
+  {
+   "de": "je m'appelle",
+   "ar": "اسمي",
+   "ex_de": "Je m'appelle Ahmed.",
+   "ex_ar": "اسمي أحمد.",
+   "audio": "fr/a1/l30_w02.mp3",
+   "ex_audio": "fr/a1/l30_e02.mp3"
+  },
+  {
+   "de": "j'ai",
+   "ar": "عندي",
+   "ex_de": "J'ai trente ans.",
+   "ex_ar": "عندي تلاتين سنة.",
+   "audio": "fr/a1/l30_w03.mp3",
+   "ex_audio": "fr/a1/l30_e03.mp3"
+  },
+  {
+   "de": "je suis",
+   "ar": "أنا",
+   "ex_de": "Je suis professeur.",
+   "ex_ar": "أنا مدرس.",
+   "audio": "fr/a1/l30_w04.mp3",
+   "ex_audio": "fr/a1/l30_e04.mp3"
+  },
+  {
+   "de": "je vais",
+   "ar": "بروح / هروح",
+   "ex_de": "Je vais au travail.",
+   "ex_ar": "بروح الشغل.",
+   "audio": "fr/a1/l30_w05.mp3",
+   "ex_audio": "fr/a1/l30_e05.mp3"
+  },
+  {
+   "de": "j'ai mangé",
+   "ar": "أكلت",
+   "ex_de": "J'ai mangé à midi.",
+   "ex_ar": "أكلت الضهر.",
+   "audio": "fr/a1/l30_w06.mp3",
+   "ex_audio": "fr/a1/l30_e06.mp3"
+  },
+  {
+   "de": "je ne comprends pas",
+   "ar": "أنا مش فاهم",
+   "ex_de": "Excusez-moi, je ne comprends pas.",
+   "ex_ar": "لو سمحت، أنا مش فاهم.",
+   "audio": "fr/a1/l30_w07.mp3",
+   "ex_audio": "fr/a1/l30_e07.mp3"
+  },
+  {
+   "de": "combien",
+   "ar": "كام",
+   "ex_de": "Combien ça coûte ?",
+   "ex_ar": "ده بكام؟",
+   "audio": "fr/a1/l30_w08.mp3",
+   "ex_audio": "fr/a1/l30_e08.mp3"
+  },
+  {
+   "de": "où est",
+   "ar": "فين",
+   "ex_de": "Où est la gare ?",
+   "ex_ar": "المحطة فين؟",
+   "audio": "fr/a1/l30_w09.mp3",
+   "ex_audio": "fr/a1/l30_e09.mp3"
+  },
+  {
+   "de": "merci",
+   "ar": "شكراً",
+   "ex_de": "Merci beaucoup.",
+   "ex_ar": "شكراً جزيلاً.",
+   "audio": "fr/a1/l30_w10.mp3",
+   "ex_audio": "fr/a1/l30_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Bonjour, je m'appelle Ahmed et je viens d'Égypte.",
+   "ar": "صباح الخير، اسمي أحمد وأنا من مصر.",
+   "audio": "fr/a1/l30_s01.mp3"
+  },
+  {
+   "de": "J'habite au Caire et je travaille dans une société.",
+   "ar": "ساكن في القاهرة وبشتغل في شركة.",
+   "audio": "fr/a1/l30_s02.mp3"
+  },
+  {
+   "de": "Hier, j'ai étudié le français pendant une heure.",
+   "ar": "امبارح درست فرنساوي لمدة ساعة.",
+   "audio": "fr/a1/l30_s03.mp3"
+  },
+  {
+   "de": "Demain, je vais prendre le métro à huit heures.",
+   "ar": "بكرة هركب المترو الساعة تمانية.",
+   "audio": "fr/a1/l30_s04.mp3"
+  },
+  {
+   "de": "Je voudrais un café et l'addition, s'il vous plaît.",
+   "ar": "عايز قهوة والحساب لو سمحت.",
+   "audio": "fr/a1/l30_s05.mp3"
+  },
+  {
+   "de": "Excusez-moi, où est la pharmacie ?",
+   "ar": "لو سمحت، الصيدلية فين؟",
+   "audio": "fr/a1/l30_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ma première semaine",
+  "de": "Je m'appelle Ahmed et j'apprends le français depuis un mois. Le matin, je travaille. Le soir, j'étudie une heure. Hier, j'ai parlé avec un ami français. Demain, je vais prendre un cours en ligne. Je ne comprends pas tout, mais je comprends beaucoup.",
+  "ar": "اسمي أحمد وبتعلم فرنساوي من شهر. الصبح بشتغل. بالليل بدرس ساعة. امبارح اتكلمت مع صاحب فرنساوي. بكرة هاخد درس أونلاين. مش فاهم كل حاجة، بس فاهم كتير.",
+  "notes": [
+   "depuis un mois = من شهر.",
+   "en ligne = أونلاين."
+  ],
+  "audio": "fr/a1/l30_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: je ___ (être) professeur",
+   "answer": "suis",
+   "hint": "je suis"
+  },
+  {
+   "prompt": "صرّف: nous ___ (avoir) le temps",
+   "answer": "avons",
+   "hint": "nous avons"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أكلت الضهر",
+   "answer": "j'ai mangé à midi",
+   "hint": "avoir + mangé"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: بكرة هروح السوق",
+   "answer": "demain, je vais aller au marché",
+   "hint": "aller + aller"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "vous مع الفعل être =",
+   "options": [
+    "êtes",
+    "sont",
+    "sommes",
+    "es"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الماضي المركب من aller (أنا مذكر) =",
+   "options": [
+    "j'ai allé",
+    "je suis allé",
+    "je vais aller",
+    "j'allais"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l30_w07.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "النفي الصح لـ Je parle: ",
+   "options": [
+    "Je ne parle pas",
+    "Je parle ne pas",
+    "Ne je parle pas",
+    "Je pas parle"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: أنا مش فاهم",
+   "answer": "je ne comprends pas"
+  },
+  {
+   "type": "mcq",
+   "q": "«هأكل» =",
+   "options": [
+    "Je vais manger",
+    "J'ai mangé",
+    "Je mange",
+    "Je mangeais"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الضمير اللي معناه «هم» (مفعول) =",
+   "options": [
+    "les",
+    "le",
+    "la",
+    "leur"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«أرخص من» =",
+   "options": [
+    "plus cher que",
+    "moins cher que",
+    "aussi cher que",
+    "cher que"
+   ],
+   "a": 1
+  }
+ ]
+}

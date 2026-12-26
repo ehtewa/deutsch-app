@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l21",
+ "level": "A1",
+ "num": 21,
+ "title": "التسوق والملابس",
+ "goal": "تشتري هدوم وتسأل عن المقاس واللون والسعر.",
+ "explain": [
+  {
+   "title": "في المحل",
+   "body": "Je voudrais essayer = عايز أجرّب.\nAvez-vous une autre taille ? = عندك مقاس تاني؟\nQuelle taille faites-vous ? = مقاسك إيه؟\nJe fais du 42 = مقاسي ٤٢."
+  },
+  {
+   "title": "الألوان",
+   "body": "blanc (أبيض)، noir (أسود)، rouge (أحمر)، bleu (أزرق)، vert (أخضر)، jaune (أصفر)، gris (رمادي)، marron (بني).\nالألوان بتتطابق مع الاسم: une chemise blanche."
+  },
+  {
+   "title": "الملابس",
+   "body": "une chemise = قميص.\nun pantalon = بنطلون.\nune robe = فستان.\ndes chaussures = جزمة.\nune veste = جاكيت.\nun pull = بلوفر."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "les vêtements",
+   "ar": "الهدوم",
+   "ex_de": "Les vêtements sont en solde.",
+   "ex_ar": "الهدوم عليها تخفيض.",
+   "audio": "fr/a1/l21_w01.mp3",
+   "ex_audio": "fr/a1/l21_e01.mp3"
+  },
+  {
+   "de": "une chemise",
+   "ar": "قميص",
+   "ex_de": "Cette chemise est blanche.",
+   "ex_ar": "القميص ده أبيض.",
+   "audio": "fr/a1/l21_w02.mp3",
+   "ex_audio": "fr/a1/l21_e02.mp3"
+  },
+  {
+   "de": "un pantalon",
+   "ar": "بنطلون",
+   "ex_de": "Je cherche un pantalon noir.",
+   "ex_ar": "بدور على بنطلون أسود.",
+   "audio": "fr/a1/l21_w03.mp3",
+   "ex_audio": "fr/a1/l21_e03.mp3"
+  },
+  {
+   "de": "des chaussures",
+   "ar": "جزمة",
+   "ex_de": "Ces chaussures sont trop petites.",
+   "ex_ar": "الجزم دي صغيرة أوي.",
+   "audio": "fr/a1/l21_w04.mp3",
+   "ex_audio": "fr/a1/l21_e04.mp3"
+  },
+  {
+   "de": "la taille",
+   "ar": "المقاس",
+   "ex_de": "Quelle taille faites-vous ?",
+   "ex_ar": "مقاسك إيه؟",
+   "audio": "fr/a1/l21_w05.mp3",
+   "ex_audio": "fr/a1/l21_e05.mp3"
+  },
+  {
+   "de": "essayer",
+   "ar": "يجرّب",
+   "ex_de": "Je voudrais essayer ce pantalon.",
+   "ex_ar": "عايز أجرّب البنطلون ده.",
+   "audio": "fr/a1/l21_w06.mp3",
+   "ex_audio": "fr/a1/l21_e06.mp3"
+  },
+  {
+   "de": "la couleur",
+   "ar": "اللون",
+   "ex_de": "Quelle couleur préférez-vous ?",
+   "ex_ar": "تفضل أنهي لون؟",
+   "audio": "fr/a1/l21_w07.mp3",
+   "ex_audio": "fr/a1/l21_e07.mp3"
+  },
+  {
+   "de": "bleu",
+   "ar": "أزرق",
+   "ex_de": "J'aime le bleu.",
+   "ex_ar": "بحب الأزرق.",
+   "audio": "fr/a1/l21_w08.mp3",
+   "ex_audio": "fr/a1/l21_e08.mp3"
+  },
+  {
+   "de": "cher",
+   "ar": "غالي",
+   "ex_de": "C'est trop cher.",
+   "ex_ar": "ده غالي أوي.",
+   "audio": "fr/a1/l21_w09.mp3",
+   "ex_audio": "fr/a1/l21_e09.mp3"
+  },
+  {
+   "de": "la caisse",
+   "ar": "الكاشير",
+   "ex_de": "La caisse est là-bas.",
+   "ex_ar": "الكاشير هناك.",
+   "audio": "fr/a1/l21_w10.mp3",
+   "ex_audio": "fr/a1/l21_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je voudrais essayer cette chemise.",
+   "ar": "عايز أجرّب القميص ده.",
+   "audio": "fr/a1/l21_s01.mp3"
+  },
+  {
+   "de": "Avez-vous une autre taille ?",
+   "ar": "عندك مقاس تاني؟",
+   "audio": "fr/a1/l21_s02.mp3"
+  },
+  {
+   "de": "Je fais du quarante-deux.",
+   "ar": "مقاسي ٤٢.",
+   "audio": "fr/a1/l21_s03.mp3"
+  },
+  {
+   "de": "Combien coûte ce pantalon ?",
+   "ar": "البنطلون ده بكام؟",
+   "audio": "fr/a1/l21_s04.mp3"
+  },
+  {
+   "de": "Je cherche quelque chose de moins cher.",
+   "ar": "بدور على حاجة أرخص.",
+   "audio": "fr/a1/l21_s05.mp3"
+  },
+  {
+   "de": "Où est la caisse, s'il vous plaît ?",
+   "ar": "الكاشير فين لو سمحت؟",
+   "audio": "fr/a1/l21_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Au magasin",
+  "de": "Je vais au magasin. Je cherche une chemise blanche pour le travail. Le vendeur demande : quelle taille faites-vous ? Je fais du quarante. La chemise coûte trente euros. Je paie à la caisse.",
+  "ar": "بروح المحل. بدور على قميص أبيض للشغل. البياع بيسأل: مقاسك إيه؟ مقاسي أربعين. القميص بـ ٣٠ يورو. بدفع عند الكاشير.",
+  "notes": [
+   "le vendeur = البياع.",
+   "en solde = عليه تخفيض."
+  ],
+  "audio": "fr/a1/l21_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: عايز أجرّب",
+   "answer": "je voudrais essayer",
+   "hint": "Je voudrais ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: عندك مقاس تاني؟",
+   "answer": "avez-vous une autre taille",
+   "hint": "Avez-vous ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: مقاسي ٤٢",
+   "answer": "je fais du quarante-deux",
+   "hint": "Je fais du ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: ده غالي أوي",
+   "answer": "c'est trop cher",
+   "hint": "C'est trop ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى la taille؟",
+   "options": [
+    "اللون",
+    "المقاس",
+    "السعر",
+    "المحل"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«عايز أجرّب» =",
+   "options": [
+    "Je voudrais acheter",
+    "Je voudrais essayer",
+    "Je voudrais payer",
+    "Je voudrais partir"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l21_w05.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "الأداة الصح: une chemise ___ (أبيض)",
+   "options": [
+    "blanc",
+    "blanche",
+    "blancs",
+    "blanches"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: الكاشير فين؟",
+   "answer": "où est la caisse"
+  },
+  {
+   "type": "mcq",
+   "q": "des chaussures معناها:",
+   "options": [
+    "قميص",
+    "جزمة",
+    "بنطلون",
+    "جاكيت"
+   ],
+   "a": 1
+  }
+ ]
+}

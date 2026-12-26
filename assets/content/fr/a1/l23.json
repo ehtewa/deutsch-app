@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l23",
+ "level": "A1",
+ "num": 23,
+ "title": "عند الدكتور",
+ "goal": "تشرح إنك تعبان وتفهم الدكتور وتشتري دوا.",
+ "explain": [
+  {
+   "title": "تشرح الأعراض",
+   "body": "Je ne me sens pas bien = حاسس إني مش كويس.\nJ'ai mal à la tête = عندي صداع.\nJ'ai mal au ventre = عندي وجع في بطنى.\nJ'ai de la fièvre = عندي سخونية."
+  },
+  {
+   "title": "عند الدكتور",
+   "body": "Je voudrais un rendez-vous = عايز ميعاد.\nQu'est-ce que j'ai, docteur ? = عندي إيه يا دكتور؟\nPrenez ce médicament = خد الدوا ده.\nTrois fois par jour = تلات مرات في اليوم."
+  },
+  {
+   "title": "كلمات مهمة",
+   "body": "l'ordonnance = الروشتة.\nla pharmacie = الصيدلية.\nles urgences = الطوارئ.\nun rendez-vous = ميعاد.\nguérir = يخف."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "malade",
+   "ar": "عيان",
+   "ex_de": "Je suis malade.",
+   "ex_ar": "أنا عيان.",
+   "audio": "fr/a1/l23_w01.mp3",
+   "ex_audio": "fr/a1/l23_e01.mp3"
+  },
+  {
+   "de": "avoir mal",
+   "ar": "يوجع",
+   "ex_de": "J'ai mal à la tête.",
+   "ex_ar": "عندي صداع.",
+   "audio": "fr/a1/l23_w02.mp3",
+   "ex_audio": "fr/a1/l23_e02.mp3"
+  },
+  {
+   "de": "la fièvre",
+   "ar": "السخونية",
+   "ex_de": "J'ai de la fièvre.",
+   "ex_ar": "عندي سخونية.",
+   "audio": "fr/a1/l23_w03.mp3",
+   "ex_audio": "fr/a1/l23_e03.mp3"
+  },
+  {
+   "de": "le médecin",
+   "ar": "الدكتور",
+   "ex_de": "Le médecin arrive.",
+   "ex_ar": "الدكتور جاي.",
+   "audio": "fr/a1/l23_w04.mp3",
+   "ex_audio": "fr/a1/l23_e04.mp3"
+  },
+  {
+   "de": "le rendez-vous",
+   "ar": "الميعاد",
+   "ex_de": "J'ai un rendez-vous à dix heures.",
+   "ex_ar": "عندي ميعاد الساعة عشرة.",
+   "audio": "fr/a1/l23_w05.mp3",
+   "ex_audio": "fr/a1/l23_e05.mp3"
+  },
+  {
+   "de": "le médicament",
+   "ar": "الدوا",
+   "ex_de": "Prenez ce médicament.",
+   "ex_ar": "خد الدوا ده.",
+   "audio": "fr/a1/l23_w06.mp3",
+   "ex_audio": "fr/a1/l23_e06.mp3"
+  },
+  {
+   "de": "l'ordonnance",
+   "ar": "الروشتة",
+   "ex_de": "Voici l'ordonnance.",
+   "ex_ar": "دي الروشتة.",
+   "audio": "fr/a1/l23_w07.mp3",
+   "ex_audio": "fr/a1/l23_e07.mp3"
+  },
+  {
+   "de": "la pharmacie",
+   "ar": "الصيدلية",
+   "ex_de": "La pharmacie est en face.",
+   "ex_ar": "الصيدلية قصادك.",
+   "audio": "fr/a1/l23_w08.mp3",
+   "ex_audio": "fr/a1/l23_e08.mp3"
+  },
+  {
+   "de": "le ventre",
+   "ar": "البطن",
+   "ex_de": "J'ai mal au ventre.",
+   "ex_ar": "عندي وجع في بطنى.",
+   "audio": "fr/a1/l23_w09.mp3",
+   "ex_audio": "fr/a1/l23_e09.mp3"
+  },
+  {
+   "de": "se reposer",
+   "ar": "يرتاح",
+   "ex_de": "Vous devez vous reposer.",
+   "ex_ar": "لازم ترتاح.",
+   "audio": "fr/a1/l23_w10.mp3",
+   "ex_audio": "fr/a1/l23_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je ne me sens pas bien.",
+   "ar": "حاسس إني مش كويس.",
+   "audio": "fr/a1/l23_s01.mp3"
+  },
+  {
+   "de": "J'ai mal à la tête depuis hier.",
+   "ar": "عندي صداع من امبارح.",
+   "audio": "fr/a1/l23_s02.mp3"
+  },
+  {
+   "de": "Je voudrais un rendez-vous avec le médecin.",
+   "ar": "عايز ميعاد مع الدكتور.",
+   "audio": "fr/a1/l23_s03.mp3"
+  },
+  {
+   "de": "Qu'est-ce que j'ai, docteur ?",
+   "ar": "عندي إيه يا دكتور؟",
+   "audio": "fr/a1/l23_s04.mp3"
+  },
+  {
+   "de": "Prenez ce médicament trois fois par jour.",
+   "ar": "خد الدوا ده تلات مرات في اليوم.",
+   "audio": "fr/a1/l23_s05.mp3"
+  },
+  {
+   "de": "Reposez-vous et buvez beaucoup d'eau.",
+   "ar": "ارتاح واشرب مية كتير.",
+   "audio": "fr/a1/l23_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Chez le médecin",
+  "de": "Bonjour docteur. Je ne me sens pas bien. J'ai mal à la tête et j'ai de la fièvre depuis deux jours. Le médecin dit : ce n'est pas grave. Prenez ce médicament deux fois par jour et reposez-vous. Voici l'ordonnance.",
+  "ar": "صباح الخير يا دكتور. حاسس إني مش كويس. عندي صداع وسخونية من يومين. الدكتور بيقول: مش خطير. خد الدوا ده مرتين في اليوم وارتاح. دي الروشتة.",
+  "notes": [
+   "ce n'est pas grave = مش خطير.",
+   "depuis = من (وقت)."
+  ],
+  "audio": "fr/a1/l23_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: عندي صداع",
+   "answer": "j'ai mal à la tête",
+   "hint": "avoir mal à ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أنا عيان",
+   "answer": "je suis malade",
+   "hint": "être + malade"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: عايز ميعاد",
+   "answer": "je voudrais un rendez-vous",
+   "hint": "Je voudrais ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الصيدلية فين؟",
+   "answer": "où est la pharmacie",
+   "hint": "Où est ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى j'ai de la fièvre؟",
+   "options": [
+    "عندي كحة",
+    "عندي سخونية",
+    "عندي صداع",
+    "عندي وجع بطن"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "l'ordonnance معناها:",
+   "options": [
+    "الدوا",
+    "الروشتة",
+    "الصيدلية",
+    "الميعاد"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l23_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "«ارتاح» =",
+   "options": [
+    "Reposez-vous",
+    "Levez-vous",
+    "Asseyez-vous",
+    "Dépêchez-vous"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: أنا مش حاسس إني كويس",
+   "answer": "je ne me sens pas bien"
+  },
+  {
+   "type": "mcq",
+   "q": "trois fois par jour معناها:",
+   "options": [
+    "تلات أيام",
+    "تلات مرات في اليوم",
+    "كل تلات ساعات",
+    "تلات أسابيع"
+   ],
+   "a": 1
+  }
+ ]
+}

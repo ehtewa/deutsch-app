@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l28",
+ "level": "A1",
+ "num": 28,
+ "title": "الجمل الموصولة: qui و que",
+ "goal": "تربط جملتين وتوصف حد أو حاجة.",
+ "explain": [
+  {
+   "title": "qui = اللي (فاعل)",
+   "body": "qui بييجي بعد الاسم وبيكون هو اللي بيعمل الفعل.\nLe livre qui est sur la table = الكتاب اللي على الترابيزة.\nL'homme qui parle = الراجل اللي بيتكلم."
+  },
+  {
+   "title": "que = اللي (مفعول)",
+   "body": "que بييجي بعده فاعل جديد، وبيعمل عليه الفعل.\nLe livre que je lis = الكتاب اللي بقراه.\nque بيبقى qu' قبل متحرك: l'homme qu'il connaît."
+  },
+  {
+   "title": "متى تستخدمهم",
+   "body": "اسأل نفسك: اللي بعد الفراغ بيعمل فعل لوحده؟ يبقى qui. لو محتاج فاعل تاني بعده؟ يبقى que.\nC'est un ami qui habite à Paris.\nC'est un ami que je connais bien."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "qui",
+   "ar": "اللي (فاعل)",
+   "ex_de": "C'est un ami qui habite ici.",
+   "ex_ar": "ده صاحب ساكن هنا.",
+   "audio": "fr/a1/l28_w01.mp3",
+   "ex_audio": "fr/a1/l28_e01.mp3"
+  },
+  {
+   "de": "que",
+   "ar": "اللي (مفعول)",
+   "ex_de": "Le film que j'ai vu est bon.",
+   "ex_ar": "الفيلم اللي شفته حلو.",
+   "audio": "fr/a1/l28_w02.mp3",
+   "ex_audio": "fr/a1/l28_e02.mp3"
+  },
+  {
+   "de": "l'ami",
+   "ar": "الصاحب",
+   "ex_de": "Mon ami travaille ici.",
+   "ex_ar": "صاحبي بيشتغل هنا.",
+   "audio": "fr/a1/l28_w03.mp3",
+   "ex_audio": "fr/a1/l28_e03.mp3"
+  },
+  {
+   "de": "connaître",
+   "ar": "يعرف شخص",
+   "ex_de": "Je connais cet homme.",
+   "ex_ar": "أنا عارف الراجل ده.",
+   "audio": "fr/a1/l28_w04.mp3",
+   "ex_audio": "fr/a1/l28_e04.mp3"
+  },
+  {
+   "de": "chercher",
+   "ar": "يدور على",
+   "ex_de": "Je cherche le livre que tu as.",
+   "ex_ar": "بدور على الكتاب اللي عندك.",
+   "audio": "fr/a1/l28_w05.mp3",
+   "ex_audio": "fr/a1/l28_e05.mp3"
+  },
+  {
+   "de": "le travail",
+   "ar": "الشغل",
+   "ex_de": "Le travail que j'ai est difficile.",
+   "ex_ar": "الشغل اللي عندي صعب.",
+   "audio": "fr/a1/l28_w06.mp3",
+   "ex_audio": "fr/a1/l28_e06.mp3"
+  },
+  {
+   "de": "la ville",
+   "ar": "المدينة",
+   "ex_de": "La ville que je visite est belle.",
+   "ex_ar": "المدينة اللي بزورها جميلة.",
+   "audio": "fr/a1/l28_w07.mp3",
+   "ex_audio": "fr/a1/l28_e07.mp3"
+  },
+  {
+   "de": "utile",
+   "ar": "مفيد",
+   "ex_de": "C'est un livre utile.",
+   "ex_ar": "ده كتاب مفيد.",
+   "audio": "fr/a1/l28_w08.mp3",
+   "ex_audio": "fr/a1/l28_e08.mp3"
+  },
+  {
+   "de": "intéressant",
+   "ar": "ممتع",
+   "ex_de": "C'est un cours intéressant.",
+   "ex_ar": "ده كورس ممتع.",
+   "audio": "fr/a1/l28_w09.mp3",
+   "ex_audio": "fr/a1/l28_e09.mp3"
+  },
+  {
+   "de": "important",
+   "ar": "مهم",
+   "ex_de": "C'est une chose importante.",
+   "ex_ar": "دي حاجة مهمة.",
+   "audio": "fr/a1/l28_w10.mp3",
+   "ex_audio": "fr/a1/l28_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "C'est un ami qui travaille à Paris.",
+   "ar": "ده صاحب بيشتغل في باريس.",
+   "audio": "fr/a1/l28_s01.mp3"
+  },
+  {
+   "de": "Le livre que je lis est intéressant.",
+   "ar": "الكتاب اللي بقراه ممتع.",
+   "audio": "fr/a1/l28_s02.mp3"
+  },
+  {
+   "de": "La femme qui parle est ma sœur.",
+   "ar": "المرأة اللي بتتكلم دي أختي.",
+   "audio": "fr/a1/l28_s03.mp3"
+  },
+  {
+   "de": "Le café que tu bois est bon.",
+   "ar": "القهوة اللي بتشربها حلوة.",
+   "audio": "fr/a1/l28_s04.mp3"
+  },
+  {
+   "de": "J'ai un travail qui me plaît.",
+   "ar": "عندي شغل بيعجبني.",
+   "audio": "fr/a1/l28_s05.mp3"
+  },
+  {
+   "de": "C'est la maison que nous aimons.",
+   "ar": "دي البيت اللي إحنا بنحبه.",
+   "audio": "fr/a1/l28_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mon ami Karim",
+  "de": "J'ai un ami qui s'appelle Karim. Il travaille dans une banque qui est près de chez moi. Le travail qu'il fait est difficile, mais il aime les gens qu'il rencontre. C'est un ami que j'aime beaucoup.",
+  "ar": "عندي صاحب اسمه كريم. بيشتغل في بنك قريب من بيتي. الشغل اللي بيعمله صعب، بس بيحب الناس اللي بيقابلهم. ده صاحب بحبه كتير.",
+  "notes": [
+   "les gens = الناس.",
+   "rencontrer = يقابل."
+  ],
+  "audio": "fr/a1/l28_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: C'est un ami ___ habite à Paris.",
+   "answer": "qui",
+   "hint": "فاعل"
+  },
+  {
+   "prompt": "كمّل: Le film ___ j'ai vu est bon.",
+   "answer": "que",
+   "hint": "مفعول"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الكتاب اللي بقراه",
+   "answer": "le livre que je lis",
+   "hint": "que + فاعل"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الراجل اللي بيتكلم",
+   "answer": "l'homme qui parle",
+   "hint": "qui + فعل"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«الكتاب اللي على الترابيزة» =",
+   "options": [
+    "le livre qui est sur la table",
+    "le livre que est sur la table",
+    "le livre qu'est sur la table",
+    "le livre où est sur la table"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "que بيستخدم لما:",
+   "options": [
+    "اللي بعده بيعمل الفعل",
+    "اللي بعده مفعول",
+    "الاسم مكان",
+    "الاسم وقت"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l28_w04.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "qu' بيستخدم قبل:",
+   "options": [
+    "حرف ساكن",
+    "حرف متحرك",
+    "جمع",
+    "مؤنث"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: الصاحب اللي بيشتغل هنا",
+   "answer": "l'ami qui travaille ici"
+  },
+  {
+   "type": "mcq",
+   "q": "utile معناها:",
+   "options": [
+    "مهم",
+    "مفيد",
+    "صعب",
+    "جديد"
+   ],
+   "a": 1
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l24",
+ "level": "A1",
+ "num": 24,
+ "title": "السكن والإيجار",
+ "goal": "تتكلم عن شقتك وتفهم إعلان سكن وتتفق مع صاحب الشقة.",
+ "explain": [
+  {
+   "title": "أنواع السكن",
+   "body": "un appartement = شقة.\nune maison = بيت.\nune chambre = أوضة.\nun studio = ستوديو.\nun étage = دور."
+  },
+  {
+   "title": "الإعلان",
+   "body": "à louer = للإيجار.\nà vendre = للبيع.\nle loyer = الإيجار الشهري.\nles charges = مصاريف الخدمات.\nmeublé = مفروش.\nlibre = فاضي."
+  },
+  {
+   "title": "تتكلم عن شقتك",
+   "body": "J'habite dans un appartement = ساكن في شقة.\nIl y a deux chambres = فيها أوضتين.\nAu troisième étage = في الدور التالت.\nPrès du métro = قريب من المترو."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "l'appartement",
+   "ar": "الشقة",
+   "ex_de": "J'habite dans un appartement.",
+   "ex_ar": "ساكن في شقة.",
+   "audio": "fr/a1/l24_w01.mp3",
+   "ex_audio": "fr/a1/l24_e01.mp3"
+  },
+  {
+   "de": "la chambre",
+   "ar": "الأوضة",
+   "ex_de": "Il y a deux chambres.",
+   "ex_ar": "فيها أوضتين.",
+   "audio": "fr/a1/l24_w02.mp3",
+   "ex_audio": "fr/a1/l24_e02.mp3"
+  },
+  {
+   "de": "la cuisine",
+   "ar": "المطبخ",
+   "ex_de": "La cuisine est grande.",
+   "ex_ar": "المطبخ كبير.",
+   "audio": "fr/a1/l24_w03.mp3",
+   "ex_audio": "fr/a1/l24_e03.mp3"
+  },
+  {
+   "de": "le loyer",
+   "ar": "الإيجار",
+   "ex_de": "Le loyer est de cinq mille livres.",
+   "ex_ar": "الإيجار خمس تلاف جنيه.",
+   "audio": "fr/a1/l24_w04.mp3",
+   "ex_audio": "fr/a1/l24_e04.mp3"
+  },
+  {
+   "de": "louer",
+   "ar": "يأجر",
+   "ex_de": "Je voudrais louer un appartement.",
+   "ex_ar": "عايز أأجر شقة.",
+   "audio": "fr/a1/l24_w05.mp3",
+   "ex_audio": "fr/a1/l24_e05.mp3"
+  },
+  {
+   "de": "meublé",
+   "ar": "مفروش",
+   "ex_de": "L'appartement est meublé.",
+   "ex_ar": "الشقة مفروشة.",
+   "audio": "fr/a1/l24_w06.mp3",
+   "ex_audio": "fr/a1/l24_e06.mp3"
+  },
+  {
+   "de": "l'étage",
+   "ar": "الدور",
+   "ex_de": "J'habite au troisième étage.",
+   "ex_ar": "ساكن في الدور التالت.",
+   "audio": "fr/a1/l24_w07.mp3",
+   "ex_audio": "fr/a1/l24_e07.mp3"
+  },
+  {
+   "de": "les charges",
+   "ar": "مصاريف الخدمات",
+   "ex_de": "Les charges sont incluses.",
+   "ex_ar": "مصاريف الخدمات داخلة.",
+   "audio": "fr/a1/l24_w08.mp3",
+   "ex_audio": "fr/a1/l24_e08.mp3"
+  },
+  {
+   "de": "le propriétaire",
+   "ar": "صاحب الشقة",
+   "ex_de": "Le propriétaire habite ici.",
+   "ex_ar": "صاحب الشقة ساكن هنا.",
+   "audio": "fr/a1/l24_w09.mp3",
+   "ex_audio": "fr/a1/l24_e09.mp3"
+  },
+  {
+   "de": "déménager",
+   "ar": "ينقل سكنه",
+   "ex_de": "Je vais déménager en juillet.",
+   "ex_ar": "هنقل في يوليو.",
+   "audio": "fr/a1/l24_w10.mp3",
+   "ex_audio": "fr/a1/l24_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je cherche un appartement à louer.",
+   "ar": "بدور على شقة للإيجار.",
+   "audio": "fr/a1/l24_s01.mp3"
+  },
+  {
+   "de": "Combien coûte le loyer ?",
+   "ar": "الإيجار بكام؟",
+   "audio": "fr/a1/l24_s02.mp3"
+  },
+  {
+   "de": "L'appartement est meublé et il y a deux chambres.",
+   "ar": "الشقة مفروشة وفيها أوضتين.",
+   "audio": "fr/a1/l24_s03.mp3"
+  },
+  {
+   "de": "Les charges sont incluses ?",
+   "ar": "مصاريف الخدمات داخلة؟",
+   "audio": "fr/a1/l24_s04.mp3"
+  },
+  {
+   "de": "J'habite au troisième étage.",
+   "ar": "ساكن في الدور التالت.",
+   "audio": "fr/a1/l24_s05.mp3"
+  },
+  {
+   "de": "C'est près du métro et des magasins.",
+   "ar": "ده قريب من المترو والمحلات.",
+   "audio": "fr/a1/l24_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Une annonce",
+  "de": "Appartement à louer. Deux chambres, une cuisine et une salle de bain. Au troisième étage. Meublé. Le loyer est de six mille livres par mois, charges incluses. Près du métro. Téléphonez au propriétaire.",
+  "ar": "شقة للإيجار. أوضتين ومطبخ وحمام. في الدور التالت. مفروشة. الإيجار ست تلاف جنيه في الشهر، ومصاريف الخدمات داخلة. قريبة من المترو. كلم صاحب الشقة.",
+  "notes": [
+   "la salle de bain = الحمام.",
+   "téléphonez = كلم (أمر)."
+  ],
+  "audio": "fr/a1/l24_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: شقة",
+   "answer": "un appartement",
+   "hint": "un a..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الإيجار بكام؟",
+   "answer": "combien coûte le loyer",
+   "hint": "Combien ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الشقة مفروشة",
+   "answer": "l'appartement est meublé",
+   "hint": "est meublé"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: ساكن في الدور التالت",
+   "answer": "j'habite au troisième étage",
+   "hint": "au ... étage"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى le loyer؟",
+   "options": [
+    "الشقة",
+    "الإيجار",
+    "الدور",
+    "المطبخ"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«مفروش» =",
+   "options": [
+    "meublé",
+    "libre",
+    "loué",
+    "grand"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l24_w05.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "à louer معناها:",
+   "options": [
+    "للبيع",
+    "للإيجار",
+    "فاضي",
+    "جديد"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: فيها أوضتين",
+   "answer": "il y a deux chambres"
+  },
+  {
+   "type": "mcq",
+   "q": "le propriétaire معناها:",
+   "options": [
+    "المستأجر",
+    "صاحب الشقة",
+    "الجار",
+    "السمسار"
+   ],
+   "a": 1
+  }
+ ]
+}

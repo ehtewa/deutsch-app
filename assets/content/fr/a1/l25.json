@@ -1,0 +1,224 @@
+{
+ "id": "fr-a1-l25",
+ "level": "A1",
+ "num": 25,
+ "title": "حروف الجر المكانية",
+ "goal": "تقول فوق وتحت وجنب وقصاد وجوه.",
+ "explain": [
+  {
+   "title": "الحروف الأساسية",
+   "body": "sur = على (فوق).\nsous = تحت.\ndans = جوه.\ndevant = قصاد.\nderrière = ورا.\nà côté de = جنب.\nentre = بين.\nà droite de / à gauche de = على يمين / شمال."
+  },
+  {
+   "title": "قبل حرف متحرك",
+   "body": "de بيبقى d' قبل متحرك: à côté d'ici.\nو à + le = au، à + les = aux."
+  },
+  {
+   "title": "أمثلة",
+   "body": "Le livre est sur la table.\nLe chat est sous la chaise.\nLa banque est à côté de la pharmacie.\nIl habite entre la gare et le marché."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "sur",
+   "ar": "على / فوق",
+   "ex_de": "Le livre est sur la table.",
+   "ex_ar": "الكتاب على الترابيزة.",
+   "audio": "fr/a1/l25_w01.mp3",
+   "ex_audio": "fr/a1/l25_e01.mp3"
+  },
+  {
+   "de": "sous",
+   "ar": "تحت",
+   "ex_de": "Le chat est sous la chaise.",
+   "ex_ar": "القطة تحت الكرسي.",
+   "audio": "fr/a1/l25_w02.mp3",
+   "ex_audio": "fr/a1/l25_e02.mp3"
+  },
+  {
+   "de": "dans",
+   "ar": "جوه",
+   "ex_de": "Le stylo est dans le sac.",
+   "ex_ar": "القلم جوه الشنطة.",
+   "audio": "fr/a1/l25_w03.mp3",
+   "ex_audio": "fr/a1/l25_e03.mp3"
+  },
+  {
+   "de": "devant",
+   "ar": "قصاد",
+   "ex_de": "Je t'attends devant la gare.",
+   "ex_ar": "مستنيك قصاد المحطة.",
+   "audio": "fr/a1/l25_w04.mp3",
+   "ex_audio": "fr/a1/l25_e04.mp3"
+  },
+  {
+   "de": "derrière",
+   "ar": "ورا",
+   "ex_de": "Le jardin est derrière la maison.",
+   "ex_ar": "الجنينة ورا البيت.",
+   "audio": "fr/a1/l25_w05.mp3",
+   "ex_audio": "fr/a1/l25_e05.mp3"
+  },
+  {
+   "de": "à côté de",
+   "ar": "جنب",
+   "ex_de": "La pharmacie est à côté de la banque.",
+   "ex_ar": "الصيدلية جنب البنك.",
+   "audio": "fr/a1/l25_w06.mp3",
+   "ex_audio": "fr/a1/l25_e06.mp3"
+  },
+  {
+   "de": "entre",
+   "ar": "بين",
+   "ex_de": "Le café est entre la banque et l'école.",
+   "ex_ar": "القهوة بين البنك والمدرسة.",
+   "audio": "fr/a1/l25_w07.mp3",
+   "ex_audio": "fr/a1/l25_e07.mp3"
+  },
+  {
+   "de": "à droite de",
+   "ar": "على يمين",
+   "ex_de": "La porte est à droite du couloir.",
+   "ex_ar": "الباب على يمين الطرقة.",
+   "audio": "fr/a1/l25_w08.mp3",
+   "ex_audio": "fr/a1/l25_e08.mp3"
+  },
+  {
+   "de": "à gauche de",
+   "ar": "على شمال",
+   "ex_de": "La cuisine est à gauche de la chambre.",
+   "ex_ar": "المطبخ على شمال الأوضة.",
+   "audio": "fr/a1/l25_w09.mp3",
+   "ex_audio": "fr/a1/l25_e09.mp3"
+  },
+  {
+   "de": "le sac",
+   "ar": "الشنطة",
+   "ex_de": "Mon sac est lourd.",
+   "ex_ar": "شنطتي تقيلة.",
+   "audio": "fr/a1/l25_w10.mp3",
+   "ex_audio": "fr/a1/l25_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Le téléphone est sur la table.",
+   "ar": "التليفون على الترابيزة.",
+   "audio": "fr/a1/l25_s01.mp3"
+  },
+  {
+   "de": "Les clés sont dans le sac.",
+   "ar": "المفاتيح جوه الشنطة.",
+   "audio": "fr/a1/l25_s02.mp3"
+  },
+  {
+   "de": "La banque est à côté de la pharmacie.",
+   "ar": "البنك جنب الصيدلية.",
+   "audio": "fr/a1/l25_s03.mp3"
+  },
+  {
+   "de": "Je t'attends devant l'école.",
+   "ar": "مستنيك قصاد المدرسة.",
+   "audio": "fr/a1/l25_s04.mp3"
+  },
+  {
+   "de": "Le jardin est derrière la maison.",
+   "ar": "الجنينة ورا البيت.",
+   "audio": "fr/a1/l25_s05.mp3"
+  },
+  {
+   "de": "Le marché est entre la gare et la mosquée.",
+   "ar": "السوق بين المحطة والجامع.",
+   "audio": "fr/a1/l25_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ma chambre",
+  "de": "Dans ma chambre, il y a un lit et une table. Le livre est sur la table. Le sac est sous la chaise. La fenêtre est à droite du lit et l'armoire est à gauche de la porte. C'est petit, mais j'aime ma chambre.",
+  "ar": "في أوضتي فيه سرير وترابيزة. الكتاب على الترابيزة. الشنطة تحت الكرسي. الشباك على يمين السرير والدولاب على شمال الباب. صغيرة، بس بحب أوضتي.",
+  "notes": [
+   "le lit = السرير.",
+   "la fenêtre = الشباك.",
+   "l'armoire = الدولاب."
+  ],
+  "audio": "fr/a1/l25_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: على الترابيزة",
+   "answer": "sur la table",
+   "hint": "sur ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: تحت الكرسي",
+   "answer": "sous la chaise",
+   "hint": "sous ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: جنب البنك",
+   "answer": "à côté de la banque",
+   "hint": "à côté de ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: ورا البيت",
+   "answer": "derrière la maison",
+   "hint": "derrière ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى sous؟",
+   "options": [
+    "فوق",
+    "تحت",
+    "جنب",
+    "جوه"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«جوه الشنطة» =",
+   "options": [
+    "sur le sac",
+    "dans le sac",
+    "sous le sac",
+    "devant le sac"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l25_w04.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "entre معناها:",
+   "options": [
+    "بين",
+    "ورا",
+    "قصاد",
+    "فوق"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: قصاد المحطة",
+   "answer": "devant la gare"
+  },
+  {
+   "type": "mcq",
+   "q": "à côté de قبل متحرك =",
+   "options": [
+    "à côté de",
+    "à côté d'",
+    "à côté du",
+    "à côté des"
+   ],
+   "a": 1
+  }
+ ]
+}

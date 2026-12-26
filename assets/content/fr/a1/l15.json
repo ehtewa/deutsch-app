@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l15",
+ "level": "A1",
+ "num": 15,
+ "title": "أفعال شاذة كتير الاستخدام: prendre و faire",
+ "goal": "تقول بتاخد إيه وبتعمل إيه، وهم أهم فعلين بعد être و avoir.",
+ "explain": [
+  {
+   "title": "prendre = ياخد",
+   "body": "je prends، tu prends، il/elle prend، nous prenons، vous prenez، ils/elles prennent.\nJe prends un café = هاخد قهوة.\nJe prends le bus = بركب الأتوبيس."
+  },
+  {
+   "title": "faire = يعمل",
+   "body": "je fais، tu fais، il/elle fait، nous faisons، vous faites، ils/elles font.\nQu'est-ce que tu fais ? = بتعمل إيه؟\nJe fais du sport = بعمل رياضة."
+  },
+  {
+   "title": "تعبيرات ثابتة",
+   "body": "faire les courses = يعمل السوق.\nfaire la cuisine = يطبخ.\nfaire du vélo = يركب عجلة.\nprendre le petit-déjeuner = يفطر.\nprendre une décision = ياخد قرار."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "prendre",
+   "ar": "ياخد / يركب",
+   "ex_de": "Je prends le bus.",
+   "ex_ar": "بركب الأتوبيس.",
+   "audio": "fr/a1/l15_w01.mp3",
+   "ex_audio": "fr/a1/l15_e01.mp3"
+  },
+  {
+   "de": "faire",
+   "ar": "يعمل",
+   "ex_de": "Qu'est-ce que tu fais ?",
+   "ex_ar": "بتعمل إيه؟",
+   "audio": "fr/a1/l15_w02.mp3",
+   "ex_audio": "fr/a1/l15_e02.mp3"
+  },
+  {
+   "de": "le bus",
+   "ar": "الأتوبيس",
+   "ex_de": "Le bus arrive.",
+   "ex_ar": "الأتوبيس وصل.",
+   "audio": "fr/a1/l15_w03.mp3",
+   "ex_audio": "fr/a1/l15_e03.mp3"
+  },
+  {
+   "de": "le métro",
+   "ar": "المترو",
+   "ex_de": "Je prends le métro.",
+   "ex_ar": "بركب المترو.",
+   "audio": "fr/a1/l15_w04.mp3",
+   "ex_audio": "fr/a1/l15_e04.mp3"
+  },
+  {
+   "de": "faire les courses",
+   "ar": "يعمل السوق",
+   "ex_de": "Samedi, je fais les courses.",
+   "ex_ar": "السبت بعمل السوق.",
+   "audio": "fr/a1/l15_w05.mp3",
+   "ex_audio": "fr/a1/l15_e05.mp3"
+  },
+  {
+   "de": "faire la cuisine",
+   "ar": "يطبخ",
+   "ex_de": "Ma mère fait la cuisine.",
+   "ex_ar": "أمي بتطبخ.",
+   "audio": "fr/a1/l15_w06.mp3",
+   "ex_audio": "fr/a1/l15_e06.mp3"
+  },
+  {
+   "de": "le sport",
+   "ar": "الرياضة",
+   "ex_de": "Je fais du sport.",
+   "ex_ar": "بعمل رياضة.",
+   "audio": "fr/a1/l15_w07.mp3",
+   "ex_audio": "fr/a1/l15_e07.mp3"
+  },
+  {
+   "de": "le petit-déjeuner",
+   "ar": "الفطار",
+   "ex_de": "Je prends le petit-déjeuner à sept heures.",
+   "ex_ar": "بفطر الساعة سبعة.",
+   "audio": "fr/a1/l15_w08.mp3",
+   "ex_audio": "fr/a1/l15_e08.mp3"
+  },
+  {
+   "de": "le travail",
+   "ar": "الشغل",
+   "ex_de": "Il fait son travail.",
+   "ex_ar": "هو بيعمل شغله.",
+   "audio": "fr/a1/l15_w09.mp3",
+   "ex_audio": "fr/a1/l15_e09.mp3"
+  },
+  {
+   "de": "occupé",
+   "ar": "مشغول",
+   "ex_de": "Je suis occupé aujourd'hui.",
+   "ex_ar": "أنا مشغول النهاردة.",
+   "audio": "fr/a1/l15_w10.mp3",
+   "ex_audio": "fr/a1/l15_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je prends un café, s'il vous plaît.",
+   "ar": "هاخد قهوة لو سمحت.",
+   "audio": "fr/a1/l15_s01.mp3"
+  },
+  {
+   "de": "Qu'est-ce que tu fais ce soir ?",
+   "ar": "بتعمل إيه بالليل؟",
+   "audio": "fr/a1/l15_s02.mp3"
+  },
+  {
+   "de": "Nous faisons les courses le samedi.",
+   "ar": "بنعمل السوق يوم السبت.",
+   "audio": "fr/a1/l15_s03.mp3"
+  },
+  {
+   "de": "Elle prend le métro tous les jours.",
+   "ar": "هي بتركب المترو كل يوم.",
+   "audio": "fr/a1/l15_s04.mp3"
+  },
+  {
+   "de": "Ils font du sport le matin.",
+   "ar": "هم بيعملوا رياضة الصبح.",
+   "audio": "fr/a1/l15_s05.mp3"
+  },
+  {
+   "de": "Je fais la cuisine le dimanche.",
+   "ar": "بطبخ يوم الحد.",
+   "audio": "fr/a1/l15_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Le week-end",
+  "de": "Le samedi matin, je fais les courses au marché. Après, je prends le bus et je vais chez mon frère. Le dimanche, nous faisons la cuisine ensemble et nous prenons le thé. Le soir, je fais du sport.",
+  "ar": "السبت الصبح بعمل السوق. بعد كده بركب الأتوبيس وبروح عند أخويا. الحد بنطبخ مع بعض وبنشرب شاي. بالليل بعمل رياضة.",
+  "notes": [
+   "ensemble = مع بعض.",
+   "tous les jours = كل يوم."
+  ],
+  "audio": "fr/a1/l15_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: je ___ (prendre)",
+   "answer": "prends",
+   "hint": "je prends"
+  },
+  {
+   "prompt": "صرّف: nous ___ (faire)",
+   "answer": "faisons",
+   "hint": "nous faisons"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: بركب المترو",
+   "answer": "je prends le métro",
+   "hint": "prendre le métro"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: بتعمل إيه؟",
+   "answer": "qu'est-ce que tu fais",
+   "hint": "Qu'est-ce que ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "ils مع الفعل faire =",
+   "options": [
+    "font",
+    "faites",
+    "faisons",
+    "faire"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى prendre le bus؟",
+   "options": [
+    "يمشي",
+    "يركب الأتوبيس",
+    "يشتري أتوبيس",
+    "يوقف الأتوبيس"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l15_w05.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "vous مع الفعل faire =",
+   "options": [
+    "faites",
+    "font",
+    "fais",
+    "faisez"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: بعمل رياضة",
+   "answer": "je fais du sport"
+  },
+  {
+   "type": "mcq",
+   "q": "faire la cuisine معناها:",
+   "options": [
+    "يعمل السوق",
+    "يطبخ",
+    "يغسل",
+    "ياكل"
+   ],
+   "a": 1
+  }
+ ]
+}

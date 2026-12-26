@@ -1,0 +1,224 @@
+{
+ "id": "fr-a1-l11",
+ "level": "A1",
+ "num": 11,
+ "title": "الفعل aller وحروف المكان",
+ "goal": "تقول رايح فين: للسوق، لباريس، عند الدكتور.",
+ "explain": [
+  {
+   "title": "aller = يروح",
+   "body": "je vais، tu vas، il/elle va، nous allons، vous allez، ils/elles vont.\nJe vais au marché = بروح السوق.\nفعل شاذ، مش زي الأفعال العادية اللي بتخلص بـ -er."
+  },
+  {
+   "title": "à + المكان",
+   "body": "à + le = au (au marché، au travail).\nà + les = aux (aux toilettes).\nà + la = à la (à la maison، à la gare).\nà + l' = à l' (à l'école).\nمدن ودول: à Paris، en France، en Égypte."
+  },
+  {
+   "title": "chez = عند",
+   "body": "chez + شخص: chez le médecin (عند الدكتور)، chez moi (عندي في البيت)، chez Ahmed.\nchez + حاجة بتشتغل: chez le coiffeur (عند الحلاق)."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "aller",
+   "ar": "يروح",
+   "ex_de": "Je vais au marché.",
+   "ex_ar": "بروح السوق.",
+   "audio": "fr/a1/l11_w01.mp3",
+   "ex_audio": "fr/a1/l11_e01.mp3"
+  },
+  {
+   "de": "le marché",
+   "ar": "السوق",
+   "ex_de": "Le marché est loin.",
+   "ex_ar": "السوق بعيد.",
+   "audio": "fr/a1/l11_w02.mp3",
+   "ex_audio": "fr/a1/l11_e02.mp3"
+  },
+  {
+   "de": "le travail",
+   "ar": "الشغل",
+   "ex_de": "Je vais au travail.",
+   "ex_ar": "بروح الشغل.",
+   "audio": "fr/a1/l11_w03.mp3",
+   "ex_audio": "fr/a1/l11_e03.mp3"
+  },
+  {
+   "de": "la gare",
+   "ar": "المحطة",
+   "ex_de": "Elle va à la gare.",
+   "ex_ar": "هي رايحة المحطة.",
+   "audio": "fr/a1/l11_w04.mp3",
+   "ex_audio": "fr/a1/l11_e04.mp3"
+  },
+  {
+   "de": "l'école",
+   "ar": "المدرسة",
+   "ex_de": "Les enfants vont à l'école.",
+   "ex_ar": "الأطفال بيروحوا المدرسة.",
+   "audio": "fr/a1/l11_w05.mp3",
+   "ex_audio": "fr/a1/l11_e05.mp3"
+  },
+  {
+   "de": "chez",
+   "ar": "عند",
+   "ex_de": "Je vais chez le médecin.",
+   "ex_ar": "بروح عند الدكتور.",
+   "audio": "fr/a1/l11_w06.mp3",
+   "ex_audio": "fr/a1/l11_e06.mp3"
+  },
+  {
+   "de": "à",
+   "ar": "في / إلى",
+   "ex_de": "Nous allons à Paris.",
+   "ex_ar": "إحنا رايحين باريس.",
+   "audio": "fr/a1/l11_w07.mp3",
+   "ex_audio": "fr/a1/l11_e07.mp3"
+  },
+  {
+   "de": "en",
+   "ar": "في (بلد مؤنث)",
+   "ex_de": "Il va en France.",
+   "ex_ar": "هو رايح فرنسا.",
+   "audio": "fr/a1/l11_w08.mp3",
+   "ex_audio": "fr/a1/l11_e08.mp3"
+  },
+  {
+   "de": "la maison",
+   "ar": "البيت",
+   "ex_de": "Je vais à la maison.",
+   "ex_ar": "بروح البيت.",
+   "audio": "fr/a1/l11_w09.mp3",
+   "ex_audio": "fr/a1/l11_e09.mp3"
+  },
+  {
+   "de": "loin",
+   "ar": "بعيد",
+   "ex_de": "C'est loin d'ici.",
+   "ex_ar": "ده بعيد من هنا.",
+   "audio": "fr/a1/l11_w10.mp3",
+   "ex_audio": "fr/a1/l11_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Où vas-tu ?",
+   "ar": "رايح فين؟",
+   "audio": "fr/a1/l11_s01.mp3"
+  },
+  {
+   "de": "Je vais au travail à huit heures.",
+   "ar": "بروح الشغل الساعة تمانية.",
+   "audio": "fr/a1/l11_s02.mp3"
+  },
+  {
+   "de": "Nous allons en Égypte en juillet.",
+   "ar": "إحنا رايحين مصر في يوليو.",
+   "audio": "fr/a1/l11_s03.mp3"
+  },
+  {
+   "de": "Elle va chez sa mère.",
+   "ar": "هي رايحة عند مامتها.",
+   "audio": "fr/a1/l11_s04.mp3"
+  },
+  {
+   "de": "Vous allez à la gare ?",
+   "ar": "حضرتك رايح المحطة؟",
+   "audio": "fr/a1/l11_s05.mp3"
+  },
+  {
+   "de": "Ils vont à l'école à pied.",
+   "ar": "هم بيروحوا المدرسة على رجلهم.",
+   "audio": "fr/a1/l11_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Le samedi de Karim",
+  "de": "Le samedi, Karim va au marché le matin. Après, il va au travail. À midi, il va chez sa mère. Le soir, il va à la maison à huit heures.",
+  "ar": "يوم السبت كريم بيروح السوق الصبح. بعد كده بيروح الشغل. الضهر بيروح عند مامته. بالليل بيرجع البيت الساعة تمانية.",
+  "notes": [
+   "après = بعد كده.",
+   "le soir = بالليل.",
+   "à pied = على الرجلين."
+  ],
+  "audio": "fr/a1/l11_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: je ___ (aller)",
+   "answer": "vais",
+   "hint": "فعل شاذ"
+  },
+  {
+   "prompt": "صرّف: nous ___ (aller)",
+   "answer": "allons",
+   "hint": "nous allons"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: بروح السوق (à + le = ?)",
+   "answer": "je vais au marché",
+   "hint": "au = à + le"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: إحنا رايحين فرنسا",
+   "answer": "nous allons en France",
+   "hint": "en France"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "il مع الفعل aller =",
+   "options": [
+    "va",
+    "vas",
+    "vais",
+    "vont"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "à + le =",
+   "options": [
+    "à le",
+    "au",
+    "aux",
+    "al"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l11_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تقول «عند الدكتور»؟",
+   "options": [
+    "au médecin",
+    "chez le médecin",
+    "à le médecin",
+    "en médecin"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: هو رايح باريس",
+   "answer": "il va à Paris"
+  },
+  {
+   "type": "mcq",
+   "q": "vous مع الفعل aller =",
+   "options": [
+    "allez",
+    "allons",
+    "vont",
+    "vas"
+   ],
+   "a": 0
+  }
+ ]
+}

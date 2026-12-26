@@ -1,0 +1,224 @@
+{
+ "id": "fr-a1-l20",
+ "level": "A1",
+ "num": 20,
+ "title": "صيغة الأمر: Impératif",
+ "goal": "تقول اعمل كذا: اسمع، تعالى، اكتب، ما تعملش.",
+ "explain": [
+  {
+   "title": "التكوين",
+   "body": "بناخد تصريف الفعل مع tu أو nous أو vous ونشيل الضمير.\nparler: Parle ! (اتكلم) Parlons ! (خلينا نتكلم) Parlez ! (اتكلموا).\nمع أفعال -er بنشيل الـ s من تصريف tu: Tu parles ثم Parle !"
+  },
+  {
+   "title": "أفعال شاذة",
+   "body": "être: Sois ! Soyez !\navoir: Aie ! Ayez !\naller: Va ! Allons ! Allez !\nfaire: Fais ! Faisons ! Faites !\nsavoir: Sache !"
+  },
+  {
+   "title": "النفي والأدب",
+   "body": "النفي: Ne parle pas ! (ماتتكلمش).\nلو عايز تكون مؤدب: استخدم الاستفهام بدل الأمر: Vous pouvez m'aider ? = ممكن تساعدني؟\nوبتحط s'il vous plaît في الآخر."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "écoute",
+   "ar": "اسمع",
+   "ex_de": "Écoute bien !",
+   "ex_ar": "اسمع كويس!",
+   "audio": "fr/a1/l20_w01.mp3",
+   "ex_audio": "fr/a1/l20_e01.mp3"
+  },
+  {
+   "de": "viens",
+   "ar": "تعالى",
+   "ex_de": "Viens ici !",
+   "ex_ar": "تعالى هنا!",
+   "audio": "fr/a1/l20_w02.mp3",
+   "ex_audio": "fr/a1/l20_e02.mp3"
+  },
+  {
+   "de": "va",
+   "ar": "روح",
+   "ex_de": "Va à la maison !",
+   "ex_ar": "روح البيت!",
+   "audio": "fr/a1/l20_w03.mp3",
+   "ex_audio": "fr/a1/l20_e03.mp3"
+  },
+  {
+   "de": "prends",
+   "ar": "خد",
+   "ex_de": "Prends ce livre.",
+   "ex_ar": "خد الكتاب ده.",
+   "audio": "fr/a1/l20_w04.mp3",
+   "ex_audio": "fr/a1/l20_e04.mp3"
+  },
+  {
+   "de": "fais",
+   "ar": "اعمل",
+   "ex_de": "Fais tes devoirs.",
+   "ex_ar": "اعمل واجبك.",
+   "audio": "fr/a1/l20_w05.mp3",
+   "ex_audio": "fr/a1/l20_e05.mp3"
+  },
+  {
+   "de": "attends",
+   "ar": "استنى",
+   "ex_de": "Attends un moment !",
+   "ex_ar": "استنى لحظة!",
+   "audio": "fr/a1/l20_w06.mp3",
+   "ex_audio": "fr/a1/l20_e06.mp3"
+  },
+  {
+   "de": "répète",
+   "ar": "كرر",
+   "ex_de": "Répète après moi.",
+   "ex_ar": "كرر ورايا.",
+   "audio": "fr/a1/l20_w07.mp3",
+   "ex_audio": "fr/a1/l20_e07.mp3"
+  },
+  {
+   "de": "les devoirs",
+   "ar": "الواجب",
+   "ex_de": "Je fais mes devoirs.",
+   "ex_ar": "بعمل واجبي.",
+   "audio": "fr/a1/l20_w08.mp3",
+   "ex_audio": "fr/a1/l20_e08.mp3"
+  },
+  {
+   "de": "tout de suite",
+   "ar": "على طول",
+   "ex_de": "Viens tout de suite !",
+   "ex_ar": "تعالى على طول!",
+   "audio": "fr/a1/l20_w09.mp3",
+   "ex_audio": "fr/a1/l20_e09.mp3"
+  },
+  {
+   "de": "doucement",
+   "ar": "بالراحة",
+   "ex_de": "Parle doucement, s'il te plaît.",
+   "ex_ar": "اتكلم بالراحة لو سمحت.",
+   "audio": "fr/a1/l20_w10.mp3",
+   "ex_audio": "fr/a1/l20_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Écoute et répète, s'il te plaît.",
+   "ar": "اسمع وكرر لو سمحت.",
+   "audio": "fr/a1/l20_s01.mp3"
+  },
+  {
+   "de": "Viens ici tout de suite !",
+   "ar": "تعالى هنا على طول!",
+   "audio": "fr/a1/l20_s02.mp3"
+  },
+  {
+   "de": "Ne parle pas si vite.",
+   "ar": "ماتتكلمش بسرعة كده.",
+   "audio": "fr/a1/l20_s03.mp3"
+  },
+  {
+   "de": "Fais tes devoirs avant le dîner.",
+   "ar": "اعمل واجبك قبل العشا.",
+   "audio": "fr/a1/l20_s04.mp3"
+  },
+  {
+   "de": "Parlons français ensemble.",
+   "ar": "خلينا نتكلم فرنساوي مع بعض.",
+   "audio": "fr/a1/l20_s05.mp3"
+  },
+  {
+   "de": "Entrez, s'il vous plaît.",
+   "ar": "اتفضلوا ادخلوا.",
+   "audio": "fr/a1/l20_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "En classe",
+  "de": "Le professeur dit : Écoutez bien et répétez après moi. Ouvrez vos livres à la page dix. Ne parlez pas, s'il vous plaît. Faites l'exercice et attendez la correction. Ahmed, viens au tableau !",
+  "ar": "المدرس بيقول: اسمعوا كويس وكرروا ورايا. افتحوا كتبكم صفحة عشرة. ماتتكلموش لو سمحت. اعملوا التمرين واستنوا التصحيح. أحمد، تعالى السبورة!",
+  "notes": [
+   "ouvrez = افتحوا.",
+   "le tableau = السبورة.",
+   "la page = الصفحة."
+  ],
+  "audio": "fr/a1/l20_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "أمر مع tu من parler =",
+   "answer": "parle",
+   "hint": "من غير s"
+  },
+  {
+   "prompt": "أمر مع vous من écouter =",
+   "answer": "écoutez",
+   "hint": "vous écoutez"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: تعالى هنا",
+   "answer": "viens ici",
+   "hint": "venir شاذ"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: ماتتكلمش",
+   "answer": "ne parle pas",
+   "hint": "ne ... pas"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "أمر مع tu من manger =",
+   "options": [
+    "manges",
+    "mange",
+    "mangez",
+    "mangé"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى attends؟",
+   "options": [
+    "استنى",
+    "امشي",
+    "اتكلم",
+    "اكتب"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l20_w04.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "أمر مع vous من aller =",
+   "options": [
+    "allez",
+    "allons",
+    "va",
+    "vas"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: اسمع كويس",
+   "answer": "écoute bien"
+  },
+  {
+   "type": "mcq",
+   "q": "النفي في الأمر =",
+   "options": [
+    "Ne + فعل + pas",
+    "فعل + pas",
+    "Ne + pas + فعل",
+    "Pas + فعل"
+   ],
+   "a": 0
+  }
+ ]
+}

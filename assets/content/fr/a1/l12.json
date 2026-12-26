@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l12",
+ "level": "A1",
+ "num": 12,
+ "title": "الملكية: mon, ton, son",
+ "goal": "تقول بتاعي وبتاعك وبتاعه، وتتكلم عن أهلك.",
+ "explain": [
+  {
+   "title": "الملكية مع المفرد",
+   "body": "mon (مذكر) / ma (مؤنث) / mes (جمع) = بتاعي.\nton / ta / tes = بتاعك.\nson / sa / ses = بتاعه أو بتاعها.\nخد بالك: son/sa بيتحددوا بجنس الكلمة اللي بعدهم، مش بجنس صاحبها."
+  },
+  {
+   "title": "مع الجمع",
+   "body": "notre / nos = بتاعنا.\nvotre / vos = بتاعكم أو بتاع حضرتك.\nleur / leurs = بتاعهم.\nNotre maison = بيتنا. Leurs enfants = عيالهم."
+  },
+  {
+   "title": "الأهل",
+   "body": "mon père = أبوي، ma mère = أمي، mon frère = أخويا، ma sœur = أختي، mes parents = أهلي، mon mari = جوزي، ma femme = مراتي، mon fils = ابني، ma fille = بنتي."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "mon père",
+   "ar": "أبوي",
+   "ex_de": "Mon père travaille ici.",
+   "ex_ar": "أبوي بيشتغل هنا.",
+   "audio": "fr/a1/l12_w01.mp3",
+   "ex_audio": "fr/a1/l12_e01.mp3"
+  },
+  {
+   "de": "ma mère",
+   "ar": "أمي",
+   "ex_de": "Ma mère parle français.",
+   "ex_ar": "أمي بتتكلم فرنساوي.",
+   "audio": "fr/a1/l12_w02.mp3",
+   "ex_audio": "fr/a1/l12_e02.mp3"
+  },
+  {
+   "de": "mon frère",
+   "ar": "أخويا",
+   "ex_de": "Mon frère habite à Paris.",
+   "ex_ar": "أخويا ساكن في باريس.",
+   "audio": "fr/a1/l12_w03.mp3",
+   "ex_audio": "fr/a1/l12_e03.mp3"
+  },
+  {
+   "de": "ma sœur",
+   "ar": "أختي",
+   "ex_de": "Ma sœur étudie la médecine.",
+   "ex_ar": "أختي بتدرس طب.",
+   "audio": "fr/a1/l12_w04.mp3",
+   "ex_audio": "fr/a1/l12_e04.mp3"
+  },
+  {
+   "de": "mes parents",
+   "ar": "أهلي",
+   "ex_de": "Mes parents habitent au Caire.",
+   "ex_ar": "أهلي ساكنين في القاهرة.",
+   "audio": "fr/a1/l12_w05.mp3",
+   "ex_audio": "fr/a1/l12_e05.mp3"
+  },
+  {
+   "de": "ma femme",
+   "ar": "مراتي",
+   "ex_de": "Ma femme travaille beaucoup.",
+   "ex_ar": "مراتي بتشتغل كتير.",
+   "audio": "fr/a1/l12_w06.mp3",
+   "ex_audio": "fr/a1/l12_e06.mp3"
+  },
+  {
+   "de": "mon fils",
+   "ar": "ابني",
+   "ex_de": "Mon fils a cinq ans.",
+   "ex_ar": "ابني عنده خمس سنين.",
+   "audio": "fr/a1/l12_w07.mp3",
+   "ex_audio": "fr/a1/l12_e07.mp3"
+  },
+  {
+   "de": "ma fille",
+   "ar": "بنتي",
+   "ex_de": "Ma fille aime les livres.",
+   "ex_ar": "بنتي بتحب الكتب.",
+   "audio": "fr/a1/l12_w08.mp3",
+   "ex_audio": "fr/a1/l12_e08.mp3"
+  },
+  {
+   "de": "notre",
+   "ar": "بتاعنا",
+   "ex_de": "Notre maison est petite.",
+   "ex_ar": "بيتنا صغير.",
+   "audio": "fr/a1/l12_w09.mp3",
+   "ex_audio": "fr/a1/l12_e09.mp3"
+  },
+  {
+   "de": "leur",
+   "ar": "بتاعهم",
+   "ex_de": "Leur voiture est nouvelle.",
+   "ex_ar": "عربيتهم جديدة.",
+   "audio": "fr/a1/l12_w10.mp3",
+   "ex_audio": "fr/a1/l12_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Mon père est professeur.",
+   "ar": "أبوي مدرس.",
+   "audio": "fr/a1/l12_s01.mp3"
+  },
+  {
+   "de": "Ma mère aime le café.",
+   "ar": "أمي بتحب القهوة.",
+   "audio": "fr/a1/l12_s02.mp3"
+  },
+  {
+   "de": "Mes parents habitent en Égypte.",
+   "ar": "أهلي ساكنين في مصر.",
+   "audio": "fr/a1/l12_s03.mp3"
+  },
+  {
+   "de": "Notre maison est près d'ici.",
+   "ar": "بيتنا قريب من هنا.",
+   "audio": "fr/a1/l12_s04.mp3"
+  },
+  {
+   "de": "Leurs enfants vont à l'école.",
+   "ar": "عيالهم بيروحوا المدرسة.",
+   "audio": "fr/a1/l12_s05.mp3"
+  },
+  {
+   "de": "C'est ma sœur, elle s'appelle Sara.",
+   "ar": "دي أختي، اسمها سارة.",
+   "audio": "fr/a1/l12_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ma famille",
+  "de": "Je m'appelle Mona. Mon père est médecin et ma mère est professeur. Mon frère habite à Paris avec sa femme. Mes parents habitent au Caire. Notre maison est grande et nous sommes contents.",
+  "ar": "اسمي منى. أبوي دكتور وأمي مدرسة. أخويا ساكن في باريس مع مراته. أهلي ساكنين في القاهرة. بيتنا كبير وإحنا مبسوطين.",
+  "notes": [
+   "près de = قريب من.",
+   "avec = مع."
+  ],
+  "audio": "fr/a1/l12_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: ___ mère (بتاعي، مؤنث)",
+   "answer": "ma",
+   "hint": "m..."
+  },
+  {
+   "prompt": "كمّل: ___ frère (بتاعك، مذكر)",
+   "answer": "ton",
+   "hint": "t..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: بيتنا كبير",
+   "answer": "notre maison est grande",
+   "hint": "Notre maison ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أهلي ساكنين في مصر",
+   "answer": "mes parents habitent en Égypte",
+   "hint": "Mes parents ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه الأداة الصح: ___ sœur (بتاعي)؟",
+   "options": [
+    "mon",
+    "ma",
+    "mes",
+    "ton"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى mes parents؟",
+   "options": [
+    "أبوي",
+    "أمي",
+    "أهلي",
+    "عيالي"
+   ],
+   "a": 2
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l12_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "leur + جمع =",
+   "options": [
+    "leur",
+    "leurs",
+    "leure",
+    "leurs'"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: ابني عنده خمس سنين",
+   "answer": "mon fils a cinq ans"
+  },
+  {
+   "type": "mcq",
+   "q": "ma معناها:",
+   "options": [
+    "بتاعي (مذكر)",
+    "بتاعي (مؤنث)",
+    "بتاعك",
+    "بتاعهم"
+   ],
+   "a": 1
+  }
+ ]
+}

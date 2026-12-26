@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l17",
+ "level": "A1",
+ "num": 17,
+ "title": "الماضي المركب مع avoir",
+ "goal": "تحكي عن حاجة عملتها امبارح: أكلت، شفت، سمعت.",
+ "explain": [
+  {
+   "title": "التكوين",
+   "body": "الفعل المساعد avoir + اسم المفعول (participe passé).\nJ'ai mangé = أكلت.\nIl a fini = هو خلص.\nالأفعال اللي بتخلص بـ -er بتاخد é: parler → parlé."
+  },
+  {
+   "title": "اسم المفعول",
+   "body": "-er → é (mangé).\n-ir → i (fini).\n-re → u (vendu).\nكتير شاذين: fait (faire)، pris (prendre)، vu (voir)، bu (boire)، eu (avoir)، été (être)."
+  },
+  {
+   "title": "ملاحظة مهمة",
+   "body": "مع avoir، اسم المفعول مبيتطابقش مع الفاعل في أغلب الحالات: Elle a mangé (مش mangée).\nالنفي: Je n'ai pas mangé."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "manger",
+   "ar": "ياكل",
+   "ex_de": "J'ai mangé à midi.",
+   "ex_ar": "أكلت الضهر.",
+   "audio": "fr/a1/l17_w01.mp3",
+   "ex_audio": "fr/a1/l17_e01.mp3"
+  },
+  {
+   "de": "travailler",
+   "ar": "يشتغل",
+   "ex_de": "J'ai travaillé hier.",
+   "ex_ar": "اشتغلت امبارح.",
+   "audio": "fr/a1/l17_w02.mp3",
+   "ex_audio": "fr/a1/l17_e02.mp3"
+  },
+  {
+   "de": "regarder",
+   "ar": "يبص / يشاهد",
+   "ex_de": "J'ai regardé un film.",
+   "ex_ar": "شفت فيلم.",
+   "audio": "fr/a1/l17_w03.mp3",
+   "ex_audio": "fr/a1/l17_e03.mp3"
+  },
+  {
+   "de": "écouter",
+   "ar": "يسمع",
+   "ex_de": "J'ai écouté la radio.",
+   "ex_ar": "سمعت الراديو.",
+   "audio": "fr/a1/l17_w04.mp3",
+   "ex_audio": "fr/a1/l17_e04.mp3"
+  },
+  {
+   "de": "parler",
+   "ar": "يتكلم",
+   "ex_de": "J'ai parlé avec mon ami.",
+   "ex_ar": "اتكلمت مع صاحبي.",
+   "audio": "fr/a1/l17_w05.mp3",
+   "ex_audio": "fr/a1/l17_e05.mp3"
+  },
+  {
+   "de": "hier",
+   "ar": "امبارح",
+   "ex_de": "Hier, j'ai travaillé.",
+   "ex_ar": "امبارح اشتغلت.",
+   "audio": "fr/a1/l17_w06.mp3",
+   "ex_audio": "fr/a1/l17_e06.mp3"
+  },
+  {
+   "de": "déjà",
+   "ar": "خلاص",
+   "ex_de": "J'ai déjà fini.",
+   "ex_ar": "أنا خلاص خلصت.",
+   "audio": "fr/a1/l17_w07.mp3",
+   "ex_audio": "fr/a1/l17_e07.mp3"
+  },
+  {
+   "de": "le film",
+   "ar": "الفيلم",
+   "ex_de": "Le film était bon.",
+   "ex_ar": "الفيلم كان حلو.",
+   "audio": "fr/a1/l17_w08.mp3",
+   "ex_audio": "fr/a1/l17_e08.mp3"
+  },
+  {
+   "de": "l'ami",
+   "ar": "الصاحب",
+   "ex_de": "Mon ami habite ici.",
+   "ex_ar": "صاحبي ساكن هنا.",
+   "audio": "fr/a1/l17_w09.mp3",
+   "ex_audio": "fr/a1/l17_e09.mp3"
+  },
+  {
+   "de": "beaucoup",
+   "ar": "كتير",
+   "ex_de": "J'ai beaucoup travaillé.",
+   "ex_ar": "اشتغلت كتير.",
+   "audio": "fr/a1/l17_w10.mp3",
+   "ex_audio": "fr/a1/l17_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Hier, j'ai mangé au restaurant.",
+   "ar": "امبارح أكلت في المطعم.",
+   "audio": "fr/a1/l17_s01.mp3"
+  },
+  {
+   "de": "J'ai regardé un film français.",
+   "ar": "شفت فيلم فرنساوي.",
+   "audio": "fr/a1/l17_s02.mp3"
+  },
+  {
+   "de": "Elle a travaillé toute la journée.",
+   "ar": "هي اشتغلت اليوم كله.",
+   "audio": "fr/a1/l17_s03.mp3"
+  },
+  {
+   "de": "Nous avons parlé pendant une heure.",
+   "ar": "اتكلمنا لمدة ساعة.",
+   "audio": "fr/a1/l17_s04.mp3"
+  },
+  {
+   "de": "Je n'ai pas compris.",
+   "ar": "أنا مش فهمت.",
+   "audio": "fr/a1/l17_s05.mp3"
+  },
+  {
+   "de": "Tu as déjà fini ?",
+   "ar": "أنت خلصت خلاص؟",
+   "audio": "fr/a1/l17_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Hier",
+  "de": "Hier, je me suis levé à sept heures. J'ai pris le petit-déjeuner. J'ai travaillé de huit heures à quatre heures. Après, j'ai regardé un film et j'ai écouté de la musique. Le soir, j'ai parlé avec ma famille.",
+  "ar": "امبارح صحيت الساعة سبعة. فطرت. اشتغلت من تمانية لأربعة. بعد كده شفت فيلم وسمعت موسيقى. بالليل اتكلمت مع أهلي.",
+  "notes": [
+   "toute la journée = اليوم كله.",
+   "pendant = لمدة."
+  ],
+  "audio": "fr/a1/l17_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اسم المفعول من manger =",
+   "answer": "mangé",
+   "hint": "من -er لـ é"
+  },
+  {
+   "prompt": "اسم المفعول من finir =",
+   "answer": "fini",
+   "hint": "من -ir لـ i"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أكلت الضهر",
+   "answer": "j'ai mangé à midi",
+   "hint": "avoir + mangé"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أنا مش فهمت",
+   "answer": "je n'ai pas compris",
+   "hint": "ne ... pas حول الفعل المساعد"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الماضي المركب من parler (أنا) =",
+   "options": [
+    "j'ai parlé",
+    "je suis parlé",
+    "je parle",
+    "j'ai parle"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "اسم المفعول من faire =",
+   "options": [
+    "fairé",
+    "fait",
+    "faisu",
+    "faisé"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l17_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تقول «هي اشتغلت»؟",
+   "options": [
+    "Elle a travaillé",
+    "Elle a travaillée",
+    "Elle est travaillé",
+    "Elle travaillé"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: شفت فيلم",
+   "answer": "j'ai regardé un film"
+  },
+  {
+   "type": "mcq",
+   "q": "hier معناها:",
+   "options": [
+    "بكرة",
+    "امبارح",
+    "النهاردة",
+    "دلوقتي"
+   ],
+   "a": 1
+  }
+ ]
+}

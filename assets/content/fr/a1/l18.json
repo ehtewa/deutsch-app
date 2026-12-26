@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l18",
+ "level": "A1",
+ "num": 18,
+ "title": "الماضي المركب مع être",
+ "goal": "تحكي عن حركة ورواح وجية: رحت، جيت، خرجت.",
+ "explain": [
+  {
+   "title": "الأفعال اللي بتاخد être",
+   "body": "مجموعة صغيرة من أفعال الحركة: aller (راح)، venir (جه)، arriver (وصل)، partir (مشي)، entrer (دخل)، sortir (خرج)، monter، descendre، rester (فضل)، tomber (وقع).\nمع être، اسم المفعول بيتطابق مع الفاعل: Elle est allée."
+  },
+  {
+   "title": "التطابق",
+   "body": "مذكر مفرد: allé.\nمؤنث مفرد: allée (بزيادة e).\nمذكر جمع: allés (بزيادة s).\nمؤنث جمع: allées (es)."
+  },
+  {
+   "title": "أمثلة",
+   "body": "Je suis allé au marché = رحت السوق.\nElle est arrivée à huit heures = هي وصلت الساعة تمانية.\nNous sommes partis tôt = إحنا مشينا بدري."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "aller",
+   "ar": "يروح",
+   "ex_de": "Je suis allé au travail.",
+   "ex_ar": "رحت الشغل.",
+   "audio": "fr/a1/l18_w01.mp3",
+   "ex_audio": "fr/a1/l18_e01.mp3"
+  },
+  {
+   "de": "venir",
+   "ar": "يجي",
+   "ex_de": "Elle est venue hier.",
+   "ex_ar": "هي جت امبارح.",
+   "audio": "fr/a1/l18_w02.mp3",
+   "ex_audio": "fr/a1/l18_e02.mp3"
+  },
+  {
+   "de": "arriver",
+   "ar": "يوصل",
+   "ex_de": "Ils sont arrivés à midi.",
+   "ex_ar": "هم وصلوا الضهر.",
+   "audio": "fr/a1/l18_w03.mp3",
+   "ex_audio": "fr/a1/l18_e03.mp3"
+  },
+  {
+   "de": "partir",
+   "ar": "يمشي",
+   "ex_de": "Nous sommes partis tôt.",
+   "ex_ar": "إحنا مشينا بدري.",
+   "audio": "fr/a1/l18_w04.mp3",
+   "ex_audio": "fr/a1/l18_e04.mp3"
+  },
+  {
+   "de": "sortir",
+   "ar": "يخرج",
+   "ex_de": "Je suis sorti le soir.",
+   "ex_ar": "خرجت بالليل.",
+   "audio": "fr/a1/l18_w05.mp3",
+   "ex_audio": "fr/a1/l18_e05.mp3"
+  },
+  {
+   "de": "rester",
+   "ar": "يفضل",
+   "ex_de": "Elle est restée à la maison.",
+   "ex_ar": "هي فضلت في البيت.",
+   "audio": "fr/a1/l18_w06.mp3",
+   "ex_audio": "fr/a1/l18_e06.mp3"
+  },
+  {
+   "de": "tomber",
+   "ar": "يقع",
+   "ex_de": "Il est tombé.",
+   "ex_ar": "هو وقع.",
+   "audio": "fr/a1/l18_w07.mp3",
+   "ex_audio": "fr/a1/l18_e07.mp3"
+  },
+  {
+   "de": "entrer",
+   "ar": "يدخل",
+   "ex_de": "Je suis entré dans la salle.",
+   "ex_ar": "دخلت القاعة.",
+   "audio": "fr/a1/l18_w08.mp3",
+   "ex_audio": "fr/a1/l18_e08.mp3"
+  },
+  {
+   "de": "la salle",
+   "ar": "القاعة",
+   "ex_de": "La salle est grande.",
+   "ex_ar": "القاعة كبيرة.",
+   "audio": "fr/a1/l18_w09.mp3",
+   "ex_audio": "fr/a1/l18_e09.mp3"
+  },
+  {
+   "de": "tôt",
+   "ar": "بدري",
+   "ex_de": "Il est parti tôt.",
+   "ex_ar": "هو مشي بدري.",
+   "audio": "fr/a1/l18_w10.mp3",
+   "ex_audio": "fr/a1/l18_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je suis allé au marché hier.",
+   "ar": "رحت السوق امبارح.",
+   "audio": "fr/a1/l18_s01.mp3"
+  },
+  {
+   "de": "Elle est arrivée à la gare.",
+   "ar": "هي وصلت المحطة.",
+   "audio": "fr/a1/l18_s02.mp3"
+  },
+  {
+   "de": "Nous sommes sortis ensemble.",
+   "ar": "خرجنا مع بعض.",
+   "audio": "fr/a1/l18_s03.mp3"
+  },
+  {
+   "de": "Ils sont partis très tôt.",
+   "ar": "هم مشيوا بدري جداً.",
+   "audio": "fr/a1/l18_s04.mp3"
+  },
+  {
+   "de": "Tu es resté à la maison ?",
+   "ar": "أنت فضلت في البيت؟",
+   "audio": "fr/a1/l18_s05.mp3"
+  },
+  {
+   "de": "Elles sont venues avec moi.",
+   "ar": "هم (بنات) جوا معايا.",
+   "audio": "fr/a1/l18_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Le voyage",
+  "de": "Hier, ma femme est allée à la gare à sept heures. Elle est arrivée à Alexandrie à dix heures. Mon frère est venu avec elle. Ils sont restés deux jours et ils sont partis le dimanche.",
+  "ar": "امبارح مراتي راحت المحطة الساعة سبعة. وصلت الإسكندرية الساعة عشرة. أخويا جه معاها. فضلوا يومين ومشيوا يوم الحد.",
+  "notes": [
+   "avec moi = معايا.",
+   "deux jours = يومين."
+  ],
+  "audio": "fr/a1/l18_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: رحت السوق (aller، أنا مذكر)",
+   "answer": "je suis allé au marché",
+   "hint": "être + allé"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: هي وصلت (arriver)",
+   "answer": "elle est arrivée",
+   "hint": "تطابق: +e"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: إحنا مشينا",
+   "answer": "nous sommes partis",
+   "hint": "تطابق: +s"
+  },
+  {
+   "prompt": "صرّف: ils ___ (aller) au cinéma",
+   "answer": "sont allés",
+   "hint": "sont + allés"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الفعل اللي بياخد être =",
+   "options": [
+    "manger",
+    "aller",
+    "parler",
+    "regarder"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«هي راحت» =",
+   "options": [
+    "Elle a allé",
+    "Elle est allée",
+    "Elle est allé",
+    "Elle a allée"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l18_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "«هم (رجالة) وصلوا» =",
+   "options": [
+    "Ils sont arrivés",
+    "Ils ont arrivé",
+    "Ils sont arrivé",
+    "Ils ont arrivés"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: خرجت بالليل",
+   "answer": "je suis sorti le soir"
+  },
+  {
+   "type": "mcq",
+   "q": "rester معناها:",
+   "options": [
+    "يخرج",
+    "يفضل",
+    "يوقع",
+    "يدخل"
+   ],
+   "a": 1
+  }
+ ]
+}

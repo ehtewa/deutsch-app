@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l13",
+ "level": "A1",
+ "num": 13,
+ "title": "الساعة والوقت",
+ "goal": "تسأل عن الوقت وتقول الساعة كام وتحدد ميعاد.",
+ "explain": [
+  {
+   "title": "السؤال",
+   "body": "Quelle heure est-il ? = الساعة كام؟\nVous avez l'heure ? = عندك الوقت؟"
+  },
+  {
+   "title": "الرد",
+   "body": "Il est trois heures = الساعة تلاتة.\nIl est trois heures et quart = تلاتة وربع.\nIl est trois heures et demie = تلاتة ونص.\nIl est quatre heures moins le quart = أربعة إلا ربع.\nmidi = الضهر، minuit = نص الليل."
+  },
+  {
+   "title": "المواعيد",
+   "body": "à huit heures = الساعة تمانية.\nà neuf heures du matin = تمانية الصبح.\nà six heures du soir = ستة بالليل.\nvers huit heures = حوالي تمانية."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "l'heure",
+   "ar": "الساعة (الوقت)",
+   "ex_de": "Quelle heure est-il ?",
+   "ex_ar": "الساعة كام؟",
+   "audio": "fr/a1/l13_w01.mp3",
+   "ex_audio": "fr/a1/l13_e01.mp3"
+  },
+  {
+   "de": "midi",
+   "ar": "الضهر",
+   "ex_de": "Il est midi.",
+   "ex_ar": "الساعة الضهر.",
+   "audio": "fr/a1/l13_w02.mp3",
+   "ex_audio": "fr/a1/l13_e02.mp3"
+  },
+  {
+   "de": "minuit",
+   "ar": "نص الليل",
+   "ex_de": "Il est minuit.",
+   "ex_ar": "الساعة نص الليل.",
+   "audio": "fr/a1/l13_w03.mp3",
+   "ex_audio": "fr/a1/l13_e03.mp3"
+  },
+  {
+   "de": "le matin",
+   "ar": "الصبح",
+   "ex_de": "Je travaille le matin.",
+   "ex_ar": "بشتغل الصبح.",
+   "audio": "fr/a1/l13_w04.mp3",
+   "ex_audio": "fr/a1/l13_e04.mp3"
+  },
+  {
+   "de": "l'après-midi",
+   "ar": "بعد الضهر",
+   "ex_de": "Il travaille l'après-midi.",
+   "ex_ar": "بيشتغل بعد الضهر.",
+   "audio": "fr/a1/l13_w05.mp3",
+   "ex_audio": "fr/a1/l13_e05.mp3"
+  },
+  {
+   "de": "le soir",
+   "ar": "بالليل",
+   "ex_de": "Le soir, j'étudie.",
+   "ex_ar": "بالليل بدرس.",
+   "audio": "fr/a1/l13_w06.mp3",
+   "ex_audio": "fr/a1/l13_e06.mp3"
+  },
+  {
+   "de": "et quart",
+   "ar": "وربع",
+   "ex_de": "Il est sept heures et quart.",
+   "ex_ar": "الساعة سبعة وربع.",
+   "audio": "fr/a1/l13_w07.mp3",
+   "ex_audio": "fr/a1/l13_e07.mp3"
+  },
+  {
+   "de": "et demie",
+   "ar": "ونص",
+   "ex_de": "Il est huit heures et demie.",
+   "ex_ar": "الساعة تمانية ونص.",
+   "audio": "fr/a1/l13_w08.mp3",
+   "ex_audio": "fr/a1/l13_e08.mp3"
+  },
+  {
+   "de": "moins le quart",
+   "ar": "إلا ربع",
+   "ex_de": "Il est neuf heures moins le quart.",
+   "ex_ar": "الساعة تسعة إلا ربع.",
+   "audio": "fr/a1/l13_w09.mp3",
+   "ex_audio": "fr/a1/l13_e09.mp3"
+  },
+  {
+   "de": "tôt",
+   "ar": "بدري",
+   "ex_de": "Il se lève tôt.",
+   "ex_ar": "بيصحى بدري.",
+   "audio": "fr/a1/l13_w10.mp3",
+   "ex_audio": "fr/a1/l13_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Quelle heure est-il ?",
+   "ar": "الساعة كام؟",
+   "audio": "fr/a1/l13_s01.mp3"
+  },
+  {
+   "de": "Il est huit heures et demie.",
+   "ar": "الساعة تمانية ونص.",
+   "audio": "fr/a1/l13_s02.mp3"
+  },
+  {
+   "de": "Le cours commence à neuf heures.",
+   "ar": "الدرس بيبدأ الساعة تسعة.",
+   "audio": "fr/a1/l13_s03.mp3"
+  },
+  {
+   "de": "Je travaille de huit heures à cinq heures.",
+   "ar": "بشتغل من تمانية لخمسة.",
+   "audio": "fr/a1/l13_s04.mp3"
+  },
+  {
+   "de": "Il est midi, allons manger.",
+   "ar": "الساعة الضهر، يلا ناكل.",
+   "audio": "fr/a1/l13_s05.mp3"
+  },
+  {
+   "de": "Tu es libre ce soir ?",
+   "ar": "أنت فاضي بالليل؟",
+   "audio": "fr/a1/l13_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ma journée",
+  "de": "Je me lève à sept heures. Je prends le petit-déjeuner à sept heures et demie. Je vais au travail à huit heures. À midi, je mange avec mes collègues. Le soir, j'étudie le français de huit heures à neuf heures.",
+  "ar": "بصحى الساعة سبعة. بفطر الساعة سبعة ونص. بروح الشغل الساعة تمانية. الضهر باكل مع زمايلي. بالليل بدرس فرنساوي من تمانية لتسعة.",
+  "notes": [
+   "je me lève = بصحى.",
+   "les collègues = الزمايل."
+  ],
+  "audio": "fr/a1/l13_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: الساعة تلاتة",
+   "answer": "il est trois heures",
+   "hint": "Il est ... heures"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الساعة خمسة وربع",
+   "answer": "il est cinq heures et quart",
+   "hint": "et quart"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الساعة سبعة إلا ربع",
+   "answer": "il est sept heures moins le quart",
+   "hint": "moins le quart"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الساعة كام؟",
+   "answer": "quelle heure est-il",
+   "hint": "Quelle heure ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«الساعة تمانية ونص» =",
+   "options": [
+    "Il est huit heures et quart",
+    "Il est huit heures et demie",
+    "Il est huit heures moins le quart",
+    "Il est neuf heures"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى midi؟",
+   "options": [
+    "نص الليل",
+    "الضهر",
+    "الصبح",
+    "بالليل"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الوقت اللي سمعته إيه؟",
+   "audio": "fr/a1/l13_w07.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "moins le quart معناها:",
+   "options": [
+    "وربع",
+    "ونص",
+    "إلا ربع",
+    "بالظبط"
+   ],
+   "a": 2
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: الساعة تسعة",
+   "answer": "il est neuf heures"
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تسأل عن الوقت؟",
+   "options": [
+    "Quel jour est-il ?",
+    "Quelle heure est-il ?",
+    "Quel temps fait-il ?",
+    "Où est l'heure ?"
+   ],
+   "a": 1
+  }
+ ]
+}

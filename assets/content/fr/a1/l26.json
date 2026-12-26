@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l26",
+ "level": "A1",
+ "num": 26,
+ "title": "المقارنة والتفضيل",
+ "goal": "تقول أكبر، أصغر، أحسن، والأحسن خالص.",
+ "explain": [
+  {
+   "title": "المقارنة",
+   "body": "plus + صفة + que = أكتر من.\nmoins + صفة + que = أقل من.\naussi + صفة + que = زي.\nAhmed est plus grand que Karim = أحمد أطول من كريم."
+  },
+  {
+   "title": "صفات شاذة",
+   "body": "bon → meilleur (أحسن).\nmauvais → pire (أوحش).\nCe livre est meilleur que l'autre = الكتاب ده أحسن من التاني."
+  },
+  {
+   "title": "التفضيل",
+   "body": "le plus / la plus = الأكتر.\nle moins / la moins = الأقل.\nC'est le meilleur restaurant = ده أحسن مطعم.\nC'est la plus belle ville = دي أجمل مدينة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "plus",
+   "ar": "أكتر",
+   "ex_de": "Il est plus grand que moi.",
+   "ex_ar": "هو أطول مني.",
+   "audio": "fr/a1/l26_w01.mp3",
+   "ex_audio": "fr/a1/l26_e01.mp3"
+  },
+  {
+   "de": "moins",
+   "ar": "أقل",
+   "ex_de": "Elle est moins fatiguée.",
+   "ex_ar": "هي أقل تعب.",
+   "audio": "fr/a1/l26_w02.mp3",
+   "ex_audio": "fr/a1/l26_e02.mp3"
+  },
+  {
+   "de": "aussi",
+   "ar": "زي / كمان",
+   "ex_de": "Il est aussi grand que moi.",
+   "ex_ar": "هو زي طولي.",
+   "audio": "fr/a1/l26_w03.mp3",
+   "ex_audio": "fr/a1/l26_e03.mp3"
+  },
+  {
+   "de": "meilleur",
+   "ar": "أحسن",
+   "ex_de": "C'est le meilleur café.",
+   "ex_ar": "ده أحسن قهوة.",
+   "audio": "fr/a1/l26_w04.mp3",
+   "ex_audio": "fr/a1/l26_e04.mp3"
+  },
+  {
+   "de": "grand",
+   "ar": "كبير / طويل",
+   "ex_de": "C'est un grand appartement.",
+   "ex_ar": "دي شقة كبيرة.",
+   "audio": "fr/a1/l26_w05.mp3",
+   "ex_audio": "fr/a1/l26_e05.mp3"
+  },
+  {
+   "de": "petit",
+   "ar": "صغير",
+   "ex_de": "La chambre est petite.",
+   "ex_ar": "الأوضة صغيرة.",
+   "audio": "fr/a1/l26_w06.mp3",
+   "ex_audio": "fr/a1/l26_e06.mp3"
+  },
+  {
+   "de": "cher",
+   "ar": "غالي",
+   "ex_de": "Ce magasin est plus cher.",
+   "ex_ar": "المحل ده أغلى.",
+   "audio": "fr/a1/l26_w07.mp3",
+   "ex_audio": "fr/a1/l26_e07.mp3"
+  },
+  {
+   "de": "facile",
+   "ar": "سهل",
+   "ex_de": "Le français est plus facile.",
+   "ex_ar": "الفرنساوي أسهل.",
+   "audio": "fr/a1/l26_w08.mp3",
+   "ex_audio": "fr/a1/l26_e08.mp3"
+  },
+  {
+   "de": "difficile",
+   "ar": "صعب",
+   "ex_de": "C'est difficile, mais intéressant.",
+   "ex_ar": "ده صعب، بس ممتع.",
+   "audio": "fr/a1/l26_w09.mp3",
+   "ex_audio": "fr/a1/l26_e09.mp3"
+  },
+  {
+   "de": "le meilleur",
+   "ar": "الأحسن",
+   "ex_de": "C'est le meilleur choix.",
+   "ex_ar": "ده أحسن اختيار.",
+   "audio": "fr/a1/l26_w10.mp3",
+   "ex_audio": "fr/a1/l26_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Le métro est plus rapide que le bus.",
+   "ar": "المترو أسرع من الأتوبيس.",
+   "audio": "fr/a1/l26_s01.mp3"
+  },
+  {
+   "de": "Ce restaurant est moins cher.",
+   "ar": "المطعم ده أرخص.",
+   "audio": "fr/a1/l26_s02.mp3"
+  },
+  {
+   "de": "Ma sœur est aussi grande que moi.",
+   "ar": "أختي زي طولي.",
+   "audio": "fr/a1/l26_s03.mp3"
+  },
+  {
+   "de": "C'est le meilleur livre de l'année.",
+   "ar": "ده أحسن كتاب في السنة.",
+   "audio": "fr/a1/l26_s04.mp3"
+  },
+  {
+   "de": "Le français est plus difficile que l'anglais.",
+   "ar": "الفرنساوي أصعب من الإنجليزي.",
+   "audio": "fr/a1/l26_s05.mp3"
+  },
+  {
+   "de": "C'est la plus belle ville du pays.",
+   "ar": "دي أجمل مدينة في البلد.",
+   "audio": "fr/a1/l26_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Deux appartements",
+  "de": "J'ai visité deux appartements. Le premier est plus grand, mais il est plus cher. Le deuxième est plus petit et moins cher. Il est aussi près du métro. Pour moi, le deuxième est le meilleur choix.",
+  "ar": "زرت شقتين. الأولى أكبر، بس أغلى. التانية أصغر وأرخص. وكمان قريبة من المترو. بالنسبالي التانية أحسن اختيار.",
+  "notes": [
+   "le premier = الأول.",
+   "le choix = الاختيار."
+  ],
+  "audio": "fr/a1/l26_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: أطول من",
+   "answer": "plus grand que",
+   "hint": "plus ... que"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أرخص من",
+   "answer": "moins cher que",
+   "hint": "moins ... que"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: ده أحسن كتاب",
+   "answer": "c'est le meilleur livre",
+   "hint": "le meilleur"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: زي طولي",
+   "answer": "aussi grand que moi",
+   "hint": "aussi ... que"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«أسرع من» =",
+   "options": [
+    "plus rapide que",
+    "moins rapide que",
+    "aussi rapide que",
+    "rapide plus que"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "صفة bon في المقارنة =",
+   "options": [
+    "plus bon",
+    "meilleur",
+    "bon plus",
+    "le bon"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l26_w02.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "«الأجمل» =",
+   "options": [
+    "plus belle",
+    "la plus belle",
+    "belle plus",
+    "la belle"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: ده أصعب",
+   "answer": "c'est plus difficile"
+  },
+  {
+   "type": "mcq",
+   "q": "moins cher معناها:",
+   "options": [
+    "أغلى",
+    "أرخص",
+    "زي السعر",
+    "غالي أوي"
+   ],
+   "a": 1
+  }
+ ]
+}

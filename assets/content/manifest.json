@@ -4,7 +4,7 @@
   {
    "code": "fr",
    "title": "الفرنسي",
-   "flag": "",
+   "flag": "🇫🇷",
    "ready": true,
    "levels": [
     {
@@ -94,90 +94,90 @@
       {
        "id": "fr-a1-l11",
        "num": 11,
-       "title": "الفعل aller وحروف الجر",
-       "goal": "تقول رايح فين: à، au، en، chez.",
+       "title": "الفعل aller وحروف المكان",
+       "goal": "تقول رايح فين: للسوق، لباريس، عند الدكتور.",
        "file": "fr/a1/l11.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l12",
        "num": 12,
        "title": "الملكية: mon, ton, son",
-       "goal": "تقول بتاعي وبتاعك وبتاعه.",
+       "goal": "تقول بتاعي وبتاعك وبتاعه، وتتكلم عن أهلك.",
        "file": "fr/a1/l12.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l13",
        "num": 13,
        "title": "الساعة والوقت",
-       "goal": "تسأل عن الوقت وتقول الساعة كام.",
+       "goal": "تسأل عن الوقت وتقول الساعة كام وتحدد ميعاد.",
        "file": "fr/a1/l13.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l14",
        "num": 14,
        "title": "أيام الأسبوع والشهور",
-       "goal": "تحدد ميعاد: يوم التلات الساعة ٥.",
+       "goal": "تحدد ميعاد: يوم التلات، في يوليو، الأسبوع الجاي.",
        "file": "fr/a1/l14.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l15",
        "num": 15,
-       "title": "الأفعال الشاذة: prendre, faire",
-       "goal": "أفعال كتير الاستخدام وبتتصرف بشكل مختلف.",
+       "title": "أفعال شاذة كتير الاستخدام: prendre و faire",
+       "goal": "تقول بتاخد إيه وبتعمل إيه، وهم أهم فعلين بعد être و avoir.",
        "file": "fr/a1/l15.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l16",
        "num": 16,
-       "title": "الماضي القريب",
-       "goal": "تحكي عن حاجة لسه عملتها.",
+       "title": "الماضي القريب: je viens de",
+       "goal": "تحكي عن حاجة لسه خلصت دلوقتي.",
        "file": "fr/a1/l16.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l17",
        "num": 17,
        "title": "الماضي المركب مع avoir",
-       "goal": "تحكي عن حاجة عملتها امبارح.",
+       "goal": "تحكي عن حاجة عملتها امبارح: أكلت، شفت، سمعت.",
        "file": "fr/a1/l17.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l18",
        "num": 18,
        "title": "الماضي المركب مع être",
-       "goal": "الأفعال اللي بتتحرك بتاخد être.",
+       "goal": "تحكي عن حركة ورواح وجية: رحت، جيت، خرجت.",
        "file": "fr/a1/l18.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l19",
        "num": 19,
        "title": "المستقبل القريب: aller + مصدر",
-       "goal": "تحكي عن اللي هتعمله بكرة.",
+       "goal": "تحكي عن اللي هتعمله بكرة والأسبوع الجاي.",
        "file": "fr/a1/l19.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l20",
        "num": 20,
-       "title": "الأمر: Impératif",
-       "goal": "تقول اعمل كذا: Viens ! Écoute !",
+       "title": "صيغة الأمر: Impératif",
+       "goal": "تقول اعمل كذا: اسمع، تعالى، اكتب، ما تعملش.",
        "file": "fr/a1/l20.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l21",
        "num": 21,
        "title": "التسوق والملابس",
-       "goal": "تشتري هدوم وتسأل عن المقاس واللون.",
+       "goal": "تشتري هدوم وتسأل عن المقاس واللون والسعر.",
        "file": "fr/a1/l21.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l22",
@@ -185,71 +185,71 @@
        "title": "المواصلات والسؤال عن الطريق",
        "goal": "تسأل إزاي تروح مكان وتفهم الرد.",
        "file": "fr/a1/l22.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l23",
        "num": 23,
        "title": "عند الدكتور",
-       "goal": "تشرح إنك تعبان وتفهم الدكتور.",
+       "goal": "تشرح إنك تعبان وتفهم الدكتور وتشتري دوا.",
        "file": "fr/a1/l23.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l24",
        "num": 24,
        "title": "السكن والإيجار",
-       "goal": "تتكلم عن شقتك وتفهم إعلان سكن.",
+       "goal": "تتكلم عن شقتك وتفهم إعلان سكن وتتفق مع صاحب الشقة.",
        "file": "fr/a1/l24.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l25",
        "num": 25,
        "title": "حروف الجر المكانية",
-       "goal": "sur, sous, dans, devant, derrière.",
+       "goal": "تقول فوق وتحت وجنب وقصاد وجوه.",
        "file": "fr/a1/l25.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l26",
        "num": 26,
        "title": "المقارنة والتفضيل",
-       "goal": "تقول أكبر، أحسن، الأكبر.",
+       "goal": "تقول أكبر، أصغر، أحسن، والأحسن خالص.",
        "file": "fr/a1/l26.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l27",
        "num": 27,
        "title": "الضمائر المفعولية",
-       "goal": "me, te, le, la, nous, vous, les.",
+       "goal": "تقول: شفته، كلمتها، بعتلك، قلتلهم.",
        "file": "fr/a1/l27.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l28",
        "num": 28,
-       "title": "الجمل الموصولة: qui, que",
-       "goal": "تربط جملتين بوصف.",
+       "title": "الجمل الموصولة: qui و que",
+       "goal": "تربط جملتين وتوصف حد أو حاجة.",
        "file": "fr/a1/l28.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l29",
        "num": 29,
        "title": "العمل والسيرة",
-       "goal": "تتكلم عن شغلك وخبرتك.",
+       "goal": "تتكلم عن شغلك وخبرتك وتقدم على وظيفة.",
        "file": "fr/a1/l29.json",
-       "available": false
+       "available": true
       },
       {
        "id": "fr-a1-l30",
        "num": 30,
        "title": "مراجعة A1 وامتحان المستوى",
-       "goal": "تراجع كل حاجة وتختبر نفسك في امتحان كامل.",
+       "goal": "تراجع كل اللي خدته وتختبر نفسك في امتحان كامل.",
        "file": "fr/a1/l30.json",
-       "available": false
+       "available": true
       }
      ]
     },
@@ -268,7 +268,7 @@
   {
    "code": "de",
    "title": "الألماني",
-   "flag": "",
+   "flag": "🇩🇪",
    "ready": false,
    "levels": [
     {
@@ -276,7 +276,7 @@
      "title": "A1 — من الصفر",
      "lessons": [
       {
-       "id": "de-a1-l01",
+       "id": "de-de-a1-l01",
        "num": 1,
        "title": "الحروف والنطق",
        "goal": "تعرف تنطق أي كلمة ألمانية من غير ما تكون شفتها قبل كده.",
@@ -284,7 +284,7 @@
        "available": false
       },
       {
-       "id": "de-a1-l02",
+       "id": "de-de-a1-l02",
        "num": 2,
        "title": "التحيات والتعريف بالنفس",
        "goal": "تسلّم على أي حد وتعرف نفسك وتسأله عن اسمه وحاله.",
@@ -292,7 +292,7 @@
        "available": false
       },
       {
-       "id": "de-a1-l03",
+       "id": "de-de-a1-l03",
        "num": 3,
        "title": "الأرقام من ٠ لـ ٢٠",
        "goal": "تعد لحد ٢٠ وتقول سنك ورقم تليفونك.",
@@ -300,7 +300,7 @@
        "available": false
       },
       {
-       "id": "de-a1-l04",
+       "id": "de-de-a1-l04",
        "num": 4,
        "title": "الأسعار والأرقام الكبيرة",
        "goal": "تسأل عن السعر وتفهم الأرقام لحد ١٠٠٠ في السوق والمطعم.",
@@ -308,7 +308,7 @@
        "available": false
       },
       {
-       "id": "de-a1-l05",
+       "id": "de-de-a1-l05",
        "num": 5,
        "title": "الضمائر وتصريف الفعل في المضارع",
        "goal": "تعمل جملة كاملة بنفسك: أنا بتكلم، أنت بتشرب، هو بيلعب.",
@@ -316,7 +316,7 @@
        "available": false
       },
       {
-       "id": "de-a1-l06",
+       "id": "de-de-a1-l06",
        "num": 6,
        "title": "أدوات الاستفهام",
        "goal": "تسأل أي سؤال: مين، إيه، فين، إمتى، ليه، إزاي، وكام.",
@@ -324,7 +324,7 @@
        "available": false
       },
       {
-       "id": "de-a1-l07",
+       "id": "de-de-a1-l07",
        "num": 7,
        "title": "الفعلين sein و haben",
        "goal": "تقول أنا كويس، أنا تعبان، عندي وقت، معنديش فلوس.",
@@ -332,7 +332,7 @@
        "available": false
       },
       {
-       "id": "de-a1-l08",
+       "id": "de-de-a1-l08",
        "num": 8,
        "title": "Nominativ وأدوات التعريف",
        "goal": "تعرف تقول «الكتاب» و«الطفل» و«المرأة» بالشكل الصح، وتعرف جنس الكلمة.",
@@ -340,7 +340,7 @@
        "available": false
       },
       {
-       "id": "de-a1-l09",
+       "id": "de-de-a1-l09",
        "num": 9,
        "title": "Akkusativ (المفعول به)",
        "goal": "تعرف تقول «أنا عايز القهوة» و«عندي كتاب» بالأداة الصح.",
@@ -348,7 +348,7 @@
        "available": false
       },
       {
-       "id": "de-a1-l10",
+       "id": "de-de-a1-l10",
        "num": 10,
        "title": "في القهوة والمطعم",
        "goal": "تطلب أكل وشرب، تسأل عن الحساب، وتتعامل مع الجرسون بثقة.",
