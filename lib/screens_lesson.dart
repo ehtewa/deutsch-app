@@ -263,6 +263,28 @@ class _LessonScreenState extends State<LessonScreen> {
   }
 }
 
+
+/// Accepts answers typed without accents, in any case, and without punctuation.
+String normalizeAnswer(String s) {
+  var t = s.toLowerCase().trim();
+  const map = {
+    'à': 'a', 'â': 'a', 'ä': 'a', 'á': 'a', 'ã': 'a',
+    'é': 'e', 'è': 'e', 'ê': 'e', 'ë': 'e',
+    'î': 'i', 'ï': 'i', 'í': 'i',
+    'ô': 'o', 'ö': 'o', 'ó': 'o', 'õ': 'o',
+    'ù': 'u', 'û': 'u', 'ü': 'u', 'ú': 'u',
+    'ç': 'c', 'ñ': 'n', 'œ': 'oe', 'æ': 'ae', 'ß': 'ss',
+  };
+  final sb = StringBuffer();
+  for (final ch in t.split('')) {
+    sb.write(map[ch] ?? ch);
+  }
+  t = sb.toString();
+  t = t.replaceAll(RegExp(r"[.,!?;:'\u2019]"), ' ');
+  t = t.replaceAll(RegExp(r'\s+'), ' ').trim();
+  return t;
+}
+
 class _StepTitle extends StatelessWidget {
   final String title;
   final String sub;
@@ -346,15 +368,7 @@ class _WritingCardState extends State<_WritingCard> {
   final ctrl = TextEditingController();
   bool? correct;
 
-  String _norm(String s) => s
-      .toLowerCase()
-      .replaceAll('ä', 'ae')
-      .replaceAll('ö', 'oe')
-      .replaceAll('ü', 'ue')
-      .replaceAll('ß', 'ss')
-      .replaceAll(RegExp(r'[.,!?;:]'), '')
-      .replaceAll(RegExp(r'\s+'), ' ')
-      .trim();
+  String _norm(String s) => normalizeAnswer(s);
 
   @override
   void dispose() {
@@ -530,7 +544,7 @@ class _QuizViewState extends State<_QuizView> {
                   FilledButton(
                     style: FilledButton.styleFrom(backgroundColor: kGreen),
                     onPressed: () {
-                      final ok = ctrl.text.trim().toLowerCase() == (q.answerText ?? '').trim().toLowerCase();
+                      final ok = normalizeAnswer(ctrl.text) == normalizeAnswer(q.answerText ?? '');
                       _answer(ok, q);
                     },
                     child: const Text('اتأكد'),
