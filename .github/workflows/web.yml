@@ -10,21 +10,31 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: subposito/flutter-action@v2
+      - uses: subosito/flutter-action@v2
         with:
           flutter-version: '3.35.7'
           channel: stable
           cache: true
       - run: flutter pub get
-      - run: flutter build web --release --base-href /
+      - run: flutter build web --release --base-href /app/
+      - name: Assemble site
+        run: |
+          mkdir -p site_out
+          cp -r build/web site_out/app
+          cp site/index.html site_out/index.html
+      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: build/web
+          path: site_out
   deploy:
     needs: build
     runs-on: ubuntu-latest
