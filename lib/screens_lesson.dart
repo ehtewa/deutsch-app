@@ -238,7 +238,7 @@ class _LessonScreenState extends State<LessonScreen> {
         ];
       case 4:
         return [
-          const _StepTitle('الكتابة', 'اكتب الإجابة بالألماني وبعدين اتأكد.'),
+          const _StepTitle('الكتابة', 'اكتب الإجابة بالفرنساوي وبعدين اتأكد.'),
           for (var i = 0; i < l.writing.length; i++)
             Padding(
               padding: const EdgeInsets.only(bottom: 10),
@@ -381,7 +381,7 @@ class _WritingCardState extends State<_WritingCard> {
               controller: ctrl,
               textDirection: TextDirection.ltr,
               decoration: InputDecoration(
-                hintText: 'Deine Antwort',
+                hintText: 'Votre réponse',
                 filled: true,
                 fillColor: const Color(0xFFF4F2EC),
                 border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide.none),
@@ -518,7 +518,7 @@ class _QuizViewState extends State<_QuizView> {
                     controller: ctrl,
                     textDirection: TextDirection.ltr,
                     decoration: InputDecoration(
-                      hintText: 'Schreib auf Deutsch',
+                      hintText: 'Écrivez en français',
                       filled: true,
                       fillColor: const Color(0xFFF4F2EC),
                       border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide.none),

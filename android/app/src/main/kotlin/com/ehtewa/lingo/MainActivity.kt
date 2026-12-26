@@ -1,4 +1,4 @@
-package com.ehtewa.deutsch_app
+package com.ehtewa.lingo
 
 import io.flutter.embedding.android.FlutterActivity
 

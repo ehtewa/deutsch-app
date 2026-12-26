@@ -26,7 +26,7 @@ class NotifService {
       await impl?.createNotificationChannel(const AndroidNotificationChannel(
         'daily_lesson',
         'درس يومي',
-        description: 'تنبيه بدرس الألماني اليومي',
+        description: 'تنبيه بدرس اللغات اليومي',
         importance: Importance.high,
       ));
       _ready = true;
@@ -48,13 +48,13 @@ class NotifService {
       await _plugin.zonedSchedule(
         1,
         'درس النهاردة مستنيك',
-        '١٠ دقايق ألماني وخلاص. افتح وابدأ.',
+        '١٠ دقايق وخلاص. افتح وابدأ.',
         when,
         const NotificationDetails(
           android: AndroidNotificationDetails(
             'daily_lesson',
             'درس يومي',
-            channelDescription: 'تنبيه بدرس الألماني اليومي',
+            channelDescription: 'تنبيه بدرس اللغات اليومي',
             importance: Importance.high,
             priority: Priority.high,
           ),

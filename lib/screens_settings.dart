@@ -101,7 +101,7 @@ class SettingsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 18),
             const Center(
-              child: Text('تعلّم الألماني • النسخة 1.0.0', style: TextStyle(fontSize: 12, color: Colors.black38)),
+              child: Text('لغاتي • النسخة 1.0.0', style: TextStyle(fontSize: 12, color: Colors.black38)),
             ),
           ],
         ),

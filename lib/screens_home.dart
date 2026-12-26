@@ -49,7 +49,7 @@ class HomeScreen extends StatelessWidget {
                       Padding(
                         padding: const EdgeInsets.only(left: 8),
                         child: ChoiceChip(
-                          label: Text('${l.flag} ${l.title}', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: l.code == s.lang ? Colors.white : kInk)),
+                          label: Text(l.ready ? l.title : '${l.title} (قريباً)', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: l.code == s.lang ? Colors.white : kInk)),
                           selected: l.code == s.lang,
                           selectedColor: kGreen,
                           backgroundColor: Colors.white,
@@ -59,7 +59,18 @@ class HomeScreen extends StatelessWidget {
                   ],
                 ),
                 const SizedBox(height: 16),
-                if (next != null)
+                if (s.language?.ready == false)
+                  SectionCard(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('مسار ${s.language!.title} لسه مقفول', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
+                        const SizedBox(height: 6),
+                        const Text('شغّالين عليه وهينزل بعد الفرنساوي. الفرنساوي جاهز من فوق.', style: TextStyle(fontSize: 13, color: Colors.black54, height: 1.7)),
+                      ],
+                    ),
+                  )
+                else if (next != null)
                   SectionCard(
                     color: kGreen,
                     padding: const EdgeInsets.all(20),

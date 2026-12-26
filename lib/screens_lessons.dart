@@ -17,6 +17,13 @@ class LessonsScreen extends StatelessWidget {
         body: ListView(
           padding: const EdgeInsets.fromLTRB(18, 8, 18, 28),
           children: [
+            if (s.language?.ready == false)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 12),
+                child: SectionCard(
+                  child: Text('مسار ${s.language!.title} لسه مقفول وهيفتح بعد الفرنساوي.', style: const TextStyle(fontSize: 13, height: 1.7)),
+                ),
+              ),
             for (final lv in s.levels.where((lv) => lv.lessons.isNotEmpty)) ...[
               Padding(
                 padding: const EdgeInsets.symmetric(vertical: 10),
