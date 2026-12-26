@@ -26,7 +26,7 @@ class DeutschApp extends StatelessWidget {
       scaffoldBackgroundColor: kSand,
     );
     return MaterialApp(
-      title: 'تعلّم الألماني',
+      title: 'لغاتي',
       debugShowCheckedModeBanner: false,
       theme: base.copyWith(
         textTheme: base.textTheme.apply(bodyColor: kInk, displayColor: kInk),
