@@ -152,7 +152,7 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                       const SizedBox(height: 6),
-                      for (final lv in s.levels)
+                      for (final lv in s.levels.where((lv) => lv.lessons.isNotEmpty))
                         Padding(
                           padding: const EdgeInsets.only(bottom: 12),
                           child: LevelBar(

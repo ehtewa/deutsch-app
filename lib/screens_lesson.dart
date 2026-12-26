@@ -146,11 +146,20 @@ class _LessonScreenState extends State<LessonScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         PlayButton(path: v.audio, size: 38),
                         const SizedBox(width: 10),
-                        Expanded(child: DeText(v.de, size: 19, weight: FontWeight.w700)),
-                        Text(v.ar, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              DeText(v.de, size: 19, weight: FontWeight.w700),
+                              const SizedBox(height: 3),
+                              Text(v.ar, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: Colors.black87)),
+                            ],
+                          ),
+                        ),
                       ],
                     ),
                     if (v.exDe != null) ...[

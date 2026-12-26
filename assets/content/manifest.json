@@ -4,7 +4,7 @@
   {
    "code": "fr",
    "title": "الفرنسي",
-   "flag": "🇫🇷",
+   "flag": "",
    "ready": true,
    "levels": [
     {
@@ -268,7 +268,7 @@
   {
    "code": "de",
    "title": "الألماني",
-   "flag": "🇩🇪",
+   "flag": "",
    "ready": false,
    "levels": [
     {

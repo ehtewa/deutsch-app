@@ -95,7 +95,7 @@ class LevelBar extends StatelessWidget {
           children: [
             Text(label, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15, color: kInk)),
             const Spacer(),
-            Text('$done / $total', style: const TextStyle(fontSize: 13, color: Colors.black54)),
+            Text('$done من $total', style: const TextStyle(fontSize: 13, color: Colors.black54)),
           ],
         ),
         const SizedBox(height: 8),
