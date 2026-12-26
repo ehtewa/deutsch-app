@@ -20,10 +20,10 @@
  ],
  "vocab": [
   {
-   "de": "aller + verbe",
-   "ar": "هيعمل",
-   "ex_de": "Je vais étudier.",
-   "ex_ar": "هدرس.",
+   "de": "prochain",
+   "ar": "الجاي",
+   "ex_de": "Le mois prochain, je commence.",
+   "ex_ar": "الشهر الجاي هبدأ.",
    "audio": "fr/a1/l19_w01.mp3",
    "ex_audio": "fr/a1/l19_e01.mp3"
   },
