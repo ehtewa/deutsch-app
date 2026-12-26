@@ -41,6 +41,7 @@ class AppState extends ChangeNotifier {
   final Set<String> completedLessons = {};
   final Set<String> quizPassed = {};
   final List<String> streakDays = [];
+  String lang = 'fr';
   String reminderTime = '20:00';
   bool reminderOn = true;
   String voiceSpeed = '1.0';
@@ -79,6 +80,7 @@ class AppState extends ChangeNotifier {
     streakDays
       ..clear()
       ..addAll((_prefs?.getStringList('streak') ?? []));
+    lang = _prefs?.getString('lang') ?? (manifest?.languages.isNotEmpty == true ? manifest!.languages.first.code : 'fr');
     reminderTime = _prefs?.getString('reminderTime') ?? '20:00';
     reminderOn = _prefs?.getBool('reminderOn') ?? true;
     voiceSpeed = _prefs?.getString('voiceSpeed') ?? '1.0';
@@ -127,13 +129,15 @@ class AppState extends ChangeNotifier {
       final dir = await getApplicationDocumentsDirectory();
       final ldir = Directory('${dir.path}/lessons');
       await ldir.create(recursive: true);
-      for (final level in remote.levels) {
+      for (final lg in remote.languages) {
+        for (final level in lg.levels) {
         for (final l in level.lessons) {
           if (!l.available) continue;
           final f = File('${ldir.path}/${l.file}');
           if (await f.exists()) continue;
           final r = await http.get(Uri.parse('${kRemoteBase}${l.file}')).timeout(const Duration(seconds: 20));
           if (r.statusCode == 200) await f.writeAsBytes(r.bodyBytes);
+        }
         }
       }
       manifest = remote;
@@ -144,9 +148,27 @@ class AppState extends ChangeNotifier {
     }
   }
 
+  List<LanguageMeta> get languages => manifest?.languages ?? <LanguageMeta>[];
+
+  LanguageMeta? get language {
+    final ls = languages;
+    for (final l in ls) {
+      if (l.code == lang) return l;
+    }
+    return ls.isEmpty ? null : ls.first;
+  }
+
+  List<LevelMeta> get levels => language?.levels ?? <LevelMeta>[];
+
+  Future<void> setLang(String code) async {
+    lang = code;
+    await _prefs?.setString('lang', code);
+    notifyListeners();
+  }
+
   List<LessonMeta> get allLessons {
     final out = <LessonMeta>[];
-    for (final lv in manifest?.levels ?? <LevelMeta>[]) {
+    for (final lv in levels) {
       out.addAll(lv.lessons.where((l) => l.available));
     }
     out.sort((a, b) => a.num.compareTo(b.num));

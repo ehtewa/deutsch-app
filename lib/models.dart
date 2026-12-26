@@ -149,12 +149,28 @@ class LevelMeta {
       );
 }
 
+class LanguageMeta {
+  final String code;
+  final String title;
+  final String flag;
+  final bool ready;
+  final List<LevelMeta> levels;
+  const LanguageMeta({required this.code, required this.title, this.flag = '', this.ready = true, required this.levels});
+  factory LanguageMeta.fromJson(Map<String, dynamic> j) => LanguageMeta(
+        code: j['code'] as String,
+        title: j['title'] as String,
+        flag: (j['flag'] ?? '') as String,
+        ready: (j['ready'] ?? true) as bool,
+        levels: ((j['levels'] ?? []) as List).map((e) => LevelMeta.fromJson(e as Map<String, dynamic>)).toList(),
+      );
+}
+
 class Manifest {
   final int version;
-  final List<LevelMeta> levels;
-  const Manifest({required this.version, required this.levels});
+  final List<LanguageMeta> languages;
+  const Manifest({required this.version, required this.languages});
   factory Manifest.fromJson(Map<String, dynamic> j) => Manifest(
         version: (j['version'] ?? 1) as int,
-        levels: ((j['levels'] ?? []) as List).map((e) => LevelMeta.fromJson(e as Map<String, dynamic>)).toList(),
+        languages: ((j['languages'] ?? []) as List).map((e) => LanguageMeta.fromJson(e as Map<String, dynamic>)).toList(),
       );
 }

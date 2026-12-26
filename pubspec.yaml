@@ -16,7 +16,7 @@ dependencies:
   flutter_local_notifications: ^17.2.3
   timezone: ^0.9.4
   http: ^1.2.2
-  record: ^5.1.2
+  record: ^6.2.1
   path_provider: ^2.1.4
 
 dev_dependencies:
@@ -28,8 +28,10 @@ flutter:
   uses-material-design: true
   assets:
     - assets/content/manifest.json
-    - assets/content/a1/
-    - assets/audio/a1/
+    - assets/content/fr/a1/
+    - assets/content/de/a1/
+    - assets/audio/fr/a1/
+    - assets/audio/de/a1/
   fonts:
     - family: Cairo
       fonts:

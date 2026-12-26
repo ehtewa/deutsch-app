@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l03",
+ "level": "A1",
+ "num": 3,
+ "title": "الأرقام من ٠ لـ ٢٠",
+ "goal": "تعد لحد ٢٠ وتقول سنك ورقمك.",
+ "explain": [
+  {
+   "title": "من ٠ لـ ١٠",
+   "body": "0 zéro، 1 un، 2 deux، 3 trois، 4 quatre، 5 cinq، 6 six، 7 sept، 8 huit، 9 neuf، 10 dix.\nخد بالك: cinq بتتنطق «سانك»، و six أحياناً «سيس»."
+  },
+  {
+   "title": "من ١١ لـ ١٦",
+   "body": "11 onze، 12 douze، 13 treize، 14 quatorze، 15 quinze، 16 seize. دول لازم حفظ، مش قاعدة."
+  },
+  {
+   "title": "من ١٧ لـ ٢٠",
+   "body": "17 dix-sept (عشرة وسبعة)، 18 dix-huit، 19 dix-neuf، 20 vingt (بتتنطق «ڤان»).\nالفرنساوي بيجمع الأرقام: ١٧ = عشرة + سبعة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "zéro",
+   "ar": "صفر",
+   "ex_de": "Zéro degré, il fait froid.",
+   "ex_ar": "صفر درجة، الجو برد.",
+   "audio": "fr/a1/l03_w01.mp3",
+   "ex_audio": "fr/a1/l03_e01.mp3"
+  },
+  {
+   "de": "un",
+   "ar": "واحد",
+   "ex_de": "J'ai un frère.",
+   "ex_ar": "عندي أخ واحد.",
+   "audio": "fr/a1/l03_w02.mp3",
+   "ex_audio": "fr/a1/l03_e02.mp3"
+  },
+  {
+   "de": "deux",
+   "ar": "اتنين",
+   "ex_de": "Deux cafés, s'il vous plaît.",
+   "ex_ar": "اتنين قهوة لو سمحت.",
+   "audio": "fr/a1/l03_w03.mp3",
+   "ex_audio": "fr/a1/l03_e03.mp3"
+  },
+  {
+   "de": "trois",
+   "ar": "تلاتة",
+   "ex_de": "J'ai trois livres.",
+   "ex_ar": "عندي تلات كتب.",
+   "audio": "fr/a1/l03_w04.mp3",
+   "ex_audio": "fr/a1/l03_e04.mp3"
+  },
+  {
+   "de": "cinq",
+   "ar": "خمسة",
+   "ex_de": "Cinq minutes, s'il vous plaît.",
+   "ex_ar": "خمس دقايق لو سمحت.",
+   "audio": "fr/a1/l03_w05.mp3",
+   "ex_audio": "fr/a1/l03_e05.mp3"
+  },
+  {
+   "de": "dix",
+   "ar": "عشرة",
+   "ex_de": "Dix euros.",
+   "ex_ar": "عشرة يورو.",
+   "audio": "fr/a1/l03_w06.mp3",
+   "ex_audio": "fr/a1/l03_e06.mp3"
+  },
+  {
+   "de": "onze",
+   "ar": "حداشر",
+   "ex_de": "Il est onze heures.",
+   "ex_ar": "الساعة حداشر.",
+   "audio": "fr/a1/l03_w07.mp3",
+   "ex_audio": "fr/a1/l03_e07.mp3"
+  },
+  {
+   "de": "douze",
+   "ar": "اتناشر",
+   "ex_de": "Douze mois dans une année.",
+   "ex_ar": "اتناشر شهر في السنة.",
+   "audio": "fr/a1/l03_w08.mp3",
+   "ex_audio": "fr/a1/l03_e08.mp3"
+  },
+  {
+   "de": "vingt",
+   "ar": "عشرين",
+   "ex_de": "J'ai vingt ans.",
+   "ex_ar": "عندي عشرين سنة.",
+   "audio": "fr/a1/l03_w09.mp3",
+   "ex_audio": "fr/a1/l03_e09.mp3"
+  },
+  {
+   "de": "le nombre",
+   "ar": "الرقم",
+   "ex_de": "Ce nombre est grand.",
+   "ex_ar": "الرقم ده كبير.",
+   "audio": "fr/a1/l03_w10.mp3",
+   "ex_audio": "fr/a1/l03_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "J'ai trente-cinq ans.",
+   "ar": "عندي خمسة وتلاتين سنة.",
+   "audio": "fr/a1/l03_s01.mp3"
+  },
+  {
+   "de": "Mon numéro est zéro un sept.",
+   "ar": "رقمي صفر واحد سبعة.",
+   "audio": "fr/a1/l03_s02.mp3"
+  },
+  {
+   "de": "Combien de livres as-tu ?",
+   "ar": "عندك كام كتاب؟",
+   "audio": "fr/a1/l03_s03.mp3"
+  },
+  {
+   "de": "Ça coûte douze euros.",
+   "ar": "ده بيتكلف اتناشر يورو.",
+   "audio": "fr/a1/l03_s04.mp3"
+  },
+  {
+   "de": "J'ai deux enfants.",
+   "ar": "عندي طفلين.",
+   "audio": "fr/a1/l03_s05.mp3"
+  },
+  {
+   "de": "Nous sommes quatre personnes.",
+   "ar": "إحنا أربع أشخاص.",
+   "audio": "fr/a1/l03_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ma famille",
+  "de": "Je m'appelle Karim. J'ai vingt-huit ans. Ma femme a vingt-six ans. Nous avons deux enfants. Mon fils a trois ans et ma fille a un an.",
+  "ar": "اسمي كريم. عندي تمانية وعشرين سنة. مراتي عندها ستة وعشرين. عندنا طفلين. ابني عنده تلاتة وبنتي عندها سنة.",
+  "notes": [
+   "j'ai = عندي (من avoir).",
+   "ma femme = مراتي، mon fils = ابني، ma fille = بنتي."
+  ],
+  "audio": "fr/a1/l03_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب الرقم ٧ بالفرنساوي",
+   "answer": "sept",
+   "hint": "s...t"
+  },
+  {
+   "prompt": "اكتب الرقم ١٥ بالفرنساوي",
+   "answer": "quinze",
+   "hint": "q...e"
+  },
+  {
+   "prompt": "اكتب الرقم ١٨ بالفرنساوي",
+   "answer": "dix-huit",
+   "hint": "dix-..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: عندي ٣٠ سنة (trente)",
+   "answer": "j'ai trente ans",
+   "hint": "J'ai ... ans"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه ١٤ بالفرنساوي؟",
+   "options": [
+    "quarante",
+    "quatorze",
+    "quatre",
+    "quinze"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه ١٩ بالفرنساوي؟",
+   "options": [
+    "dix-neuf",
+    "neuf",
+    "dix-neuf-dix",
+    "vingt"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الرقم اللي سمعته إيه؟",
+   "audio": "fr/a1/l03_w07.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى le nombre؟",
+   "options": [
+    "الوقت",
+    "الرقم",
+    "السنة",
+    "السعر"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب الرقم ١٦ بالفرنساوي",
+   "answer": "seize"
+  },
+  {
+   "type": "mcq",
+   "q": "عندي ٣٥ سنة بالفرنساوي =",
+   "options": [
+    "J'ai trente-cinq ans",
+    "Je suis trente-cinq",
+    "J'ai trente et cinq",
+    "Je suis trente-cinq ans"
+   ],
+   "a": 0
+  }
+ ]
+}

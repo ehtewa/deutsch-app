@@ -1,261 +1,523 @@
 {
- "version": 1,
- "levels": [
+ "version": 2,
+ "languages": [
   {
-   "code": "A1",
-   "title": "A1 — من الصفر",
-   "lessons": [
+   "code": "fr",
+   "title": "الفرنسي",
+   "flag": "🇫🇷",
+   "ready": true,
+   "levels": [
     {
-     "id": "a1-l01",
-     "num": 1,
-     "title": "الحروف والنطق",
-     "goal": "تعرف تنطق أي كلمة ألمانية من غير ما تكون شفتها قبل كده.",
-     "file": "a1/l01.json",
-     "available": true
+     "code": "A1",
+     "title": "A1 — من الصفر",
+     "lessons": [
+      {
+       "id": "fr-a1-l01",
+       "num": 1,
+       "title": "الحروف والنطق",
+       "goal": "تنطق أي كلمة فرنساوي وتقرا الحروف والعلامات اللي فوقها.",
+       "file": "fr/a1/l01.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l02",
+       "num": 2,
+       "title": "التحيات والتعريف بالنفس",
+       "goal": "تسلّم على أي حد وتعرف نفسك وتسأله عن اسمه وحاله.",
+       "file": "fr/a1/l02.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l03",
+       "num": 3,
+       "title": "الأرقام من ٠ لـ ٢٠",
+       "goal": "تعد لحد ٢٠ وتقول سنك ورقمك.",
+       "file": "fr/a1/l03.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l04",
+       "num": 4,
+       "title": "الأسعار والأرقام الكبيرة",
+       "goal": "تسأل عن السعر وتفهم الأرقام لحد ١٠٠٠ في السوق.",
+       "file": "fr/a1/l04.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l05",
+       "num": 5,
+       "title": "الضمائر وتصريف الأفعال",
+       "goal": "تعمل جملة كاملة: أنا بتكلم، أنت بتسكن، هو بيشتغل.",
+       "file": "fr/a1/l05.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l06",
+       "num": 6,
+       "title": "أدوات الاستفهام",
+       "goal": "تسأل أي سؤال: مين، إيه، فين، إمتى، ليه، إزاي، وكام.",
+       "file": "fr/a1/l06.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l07",
+       "num": 7,
+       "title": "الفعلين être و avoir",
+       "goal": "تقول أنا كويس، أنا تعبان، عندي وقت، معنديش فلوس.",
+       "file": "fr/a1/l07.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l08",
+       "num": 8,
+       "title": "أدوات التعريف والجنس",
+       "goal": "تعرف تقول «الكتاب» و«المدرسة» بالشكل الصح، وتعرف مذكر ولا مؤنث.",
+       "file": "fr/a1/l08.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l09",
+       "num": 9,
+       "title": "النفي: ne ... pas",
+       "goal": "تنفي أي جملة: أنا مش فاهم، معنديش وقت، مش عايز.",
+       "file": "fr/a1/l09.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l10",
+       "num": 10,
+       "title": "في المقهى والمطعم",
+       "goal": "تطلب أكل وشرب، تسأل عن الحساب، وتتعامل مع الجرسون بثقة.",
+       "file": "fr/a1/l10.json",
+       "available": true
+      },
+      {
+       "id": "fr-a1-l11",
+       "num": 11,
+       "title": "الفعل aller وحروف الجر",
+       "goal": "تقول رايح فين: à، au، en، chez.",
+       "file": "fr/a1/l11.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l12",
+       "num": 12,
+       "title": "الملكية: mon, ton, son",
+       "goal": "تقول بتاعي وبتاعك وبتاعه.",
+       "file": "fr/a1/l12.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l13",
+       "num": 13,
+       "title": "الساعة والوقت",
+       "goal": "تسأل عن الوقت وتقول الساعة كام.",
+       "file": "fr/a1/l13.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l14",
+       "num": 14,
+       "title": "أيام الأسبوع والشهور",
+       "goal": "تحدد ميعاد: يوم التلات الساعة ٥.",
+       "file": "fr/a1/l14.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l15",
+       "num": 15,
+       "title": "الأفعال الشاذة: prendre, faire",
+       "goal": "أفعال كتير الاستخدام وبتتصرف بشكل مختلف.",
+       "file": "fr/a1/l15.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l16",
+       "num": 16,
+       "title": "الماضي القريب",
+       "goal": "تحكي عن حاجة لسه عملتها.",
+       "file": "fr/a1/l16.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l17",
+       "num": 17,
+       "title": "الماضي المركب مع avoir",
+       "goal": "تحكي عن حاجة عملتها امبارح.",
+       "file": "fr/a1/l17.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l18",
+       "num": 18,
+       "title": "الماضي المركب مع être",
+       "goal": "الأفعال اللي بتتحرك بتاخد être.",
+       "file": "fr/a1/l18.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l19",
+       "num": 19,
+       "title": "المستقبل القريب: aller + مصدر",
+       "goal": "تحكي عن اللي هتعمله بكرة.",
+       "file": "fr/a1/l19.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l20",
+       "num": 20,
+       "title": "الأمر: Impératif",
+       "goal": "تقول اعمل كذا: Viens ! Écoute !",
+       "file": "fr/a1/l20.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l21",
+       "num": 21,
+       "title": "التسوق والملابس",
+       "goal": "تشتري هدوم وتسأل عن المقاس واللون.",
+       "file": "fr/a1/l21.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l22",
+       "num": 22,
+       "title": "المواصلات والسؤال عن الطريق",
+       "goal": "تسأل إزاي تروح مكان وتفهم الرد.",
+       "file": "fr/a1/l22.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l23",
+       "num": 23,
+       "title": "عند الدكتور",
+       "goal": "تشرح إنك تعبان وتفهم الدكتور.",
+       "file": "fr/a1/l23.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l24",
+       "num": 24,
+       "title": "السكن والإيجار",
+       "goal": "تتكلم عن شقتك وتفهم إعلان سكن.",
+       "file": "fr/a1/l24.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l25",
+       "num": 25,
+       "title": "حروف الجر المكانية",
+       "goal": "sur, sous, dans, devant, derrière.",
+       "file": "fr/a1/l25.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l26",
+       "num": 26,
+       "title": "المقارنة والتفضيل",
+       "goal": "تقول أكبر، أحسن، الأكبر.",
+       "file": "fr/a1/l26.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l27",
+       "num": 27,
+       "title": "الضمائر المفعولية",
+       "goal": "me, te, le, la, nous, vous, les.",
+       "file": "fr/a1/l27.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l28",
+       "num": 28,
+       "title": "الجمل الموصولة: qui, que",
+       "goal": "تربط جملتين بوصف.",
+       "file": "fr/a1/l28.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l29",
+       "num": 29,
+       "title": "العمل والسيرة",
+       "goal": "تتكلم عن شغلك وخبرتك.",
+       "file": "fr/a1/l29.json",
+       "available": false
+      },
+      {
+       "id": "fr-a1-l30",
+       "num": 30,
+       "title": "مراجعة A1 وامتحان المستوى",
+       "goal": "تراجع كل حاجة وتختبر نفسك في امتحان كامل.",
+       "file": "fr/a1/l30.json",
+       "available": false
+      }
+     ]
     },
     {
-     "id": "a1-l02",
-     "num": 2,
-     "title": "التحيات والتعريف بالنفس",
-     "goal": "تسلّم على أي حد وتعرف نفسك وتسأله عن اسمه وحاله.",
-     "file": "a1/l02.json",
-     "available": true
+     "code": "A2",
+     "title": "A2 — متوسط أول",
+     "lessons": []
     },
     {
-     "id": "a1-l03",
-     "num": 3,
-     "title": "الأرقام من ٠ لـ ٢٠",
-     "goal": "تعد لحد ٢٠ وتقول سنك ورقم تليفونك.",
-     "file": "a1/l03.json",
-     "available": true
-    },
-    {
-     "id": "a1-l04",
-     "num": 4,
-     "title": "الأسعار والأرقام الكبيرة",
-     "goal": "تسأل عن السعر وتفهم الأرقام لحد ١٠٠٠ في السوق والمطعم.",
-     "file": "a1/l04.json",
-     "available": true
-    },
-    {
-     "id": "a1-l05",
-     "num": 5,
-     "title": "الضمائر وتصريف الفعل في المضارع",
-     "goal": "تعمل جملة كاملة بنفسك: أنا بتكلم، أنت بتشرب، هو بيلعب.",
-     "file": "a1/l05.json",
-     "available": true
-    },
-    {
-     "id": "a1-l06",
-     "num": 6,
-     "title": "أدوات الاستفهام",
-     "goal": "تسأل أي سؤال: مين، إيه، فين، إمتى، ليه، إزاي، وكام.",
-     "file": "a1/l06.json",
-     "available": true
-    },
-    {
-     "id": "a1-l07",
-     "num": 7,
-     "title": "الفعلين sein و haben",
-     "goal": "تقول أنا كويس، أنا تعبان، عندي وقت، معنديش فلوس.",
-     "file": "a1/l07.json",
-     "available": true
-    },
-    {
-     "id": "a1-l08",
-     "num": 8,
-     "title": "Nominativ وأدوات التعريف",
-     "goal": "تعرف تقول «الكتاب» و«الطفل» و«المرأة» بالشكل الصح، وتعرف جنس الكلمة.",
-     "file": "a1/l08.json",
-     "available": true
-    },
-    {
-     "id": "a1-l09",
-     "num": 9,
-     "title": "Akkusativ (المفعول به)",
-     "goal": "تعرف تقول «أنا عايز القهوة» و«عندي كتاب» بالأداة الصح.",
-     "file": "a1/l09.json",
-     "available": true
-    },
-    {
-     "id": "a1-l10",
-     "num": 10,
-     "title": "في القهوة والمطعم",
-     "goal": "تطلب أكل وشرب، تسأل عن الحساب، وتتعامل مع الجرسون بثقة.",
-     "file": "a1/l10.json",
-     "available": true
-    },
-    {
-     "id": "a1-l11",
-     "num": 11,
-     "title": "Dativ: المفعول غير المباشر",
-     "goal": "تقول لمين وبتعمل إيه لمين: أعطي الكتاب للولد.",
-     "file": "a1/l11.json",
-     "available": false
-    },
-    {
-     "id": "a1-l12",
-     "num": 12,
-     "title": "ضمائر الملكية",
-     "goal": "تقول بتاعي وبتاعك: mein, dein, sein, ihr.",
-     "file": "a1/l12.json",
-     "available": false
-    },
-    {
-     "id": "a1-l13",
-     "num": 13,
-     "title": "الساعة والوقت",
-     "goal": "تسأل عن الوقت وتقول الساعة كام بالطريقة الألمانية.",
-     "file": "a1/l13.json",
-     "available": false
-    },
-    {
-     "id": "a1-l14",
-     "num": 14,
-     "title": "أيام الأسبوع والشهور",
-     "goal": "تحدد ميعاد: يوم التلات الساعة ٥.",
-     "file": "a1/l14.json",
-     "available": false
-    },
-    {
-     "id": "a1-l15",
-     "num": 15,
-     "title": "الأفعال المنفصلة",
-     "goal": "أفعال بتتقسم لجزئين زي aufstehen و einkaufen.",
-     "file": "a1/l15.json",
-     "available": false
-    },
-    {
-     "id": "a1-l16",
-     "num": 16,
-     "title": "الأفعال الشاذة",
-     "goal": "fahren, essen, nehmen, sprechen: تصريف مختلف.",
-     "file": "a1/l16.json",
-     "available": false
-    },
-    {
-     "id": "a1-l17",
-     "num": 17,
-     "title": "الماضي مع haben",
-     "goal": "تحكي عن حاجة عملتها امبارح.",
-     "file": "a1/l17.json",
-     "available": false
-    },
-    {
-     "id": "a1-l18",
-     "num": 18,
-     "title": "الماضي مع sein",
-     "goal": "الأفعال اللي بتتحرك أو بتتغير بتاخد sein.",
-     "file": "a1/l18.json",
-     "available": false
-    },
-    {
-     "id": "a1-l19",
-     "num": 19,
-     "title": "الأفعال المساعدة",
-     "goal": "können, müssen, wollen, dürfen, sollen.",
-     "file": "a1/l19.json",
-     "available": false
-    },
-    {
-     "id": "a1-l20",
-     "num": 20,
-     "title": "صيغة الأمر",
-     "goal": "تقول اعمل كذا: Komm! Iss! Mach das!",
-     "file": "a1/l20.json",
-     "available": false
-    },
-    {
-     "id": "a1-l21",
-     "num": 21,
-     "title": "التسوق والملابس",
-     "goal": "تشتري هدوم وتسأل عن المقاس واللون.",
-     "file": "a1/l21.json",
-     "available": false
-    },
-    {
-     "id": "a1-l22",
-     "num": 22,
-     "title": "المواصلات والسؤال عن الطريق",
-     "goal": "تسأل إزاي تروح مكان وتفهم الرد.",
-     "file": "a1/l22.json",
-     "available": false
-    },
-    {
-     "id": "a1-l23",
-     "num": 23,
-     "title": "عند الدكتور",
-     "goal": "تشرح إنك تعبان وتفهم الدكتور.",
-     "file": "a1/l23.json",
-     "available": false
-    },
-    {
-     "id": "a1-l24",
-     "num": 24,
-     "title": "السكن والإيجار",
-     "goal": "تتكلم عن شقتك وتفهم إعلان سكن.",
-     "file": "a1/l24.json",
-     "available": false
-    },
-    {
-     "id": "a1-l25",
-     "num": 25,
-     "title": "حروف الجر المكانية",
-     "goal": "in, an, auf, neben, zwischen.",
-     "file": "a1/l25.json",
-     "available": false
-    },
-    {
-     "id": "a1-l26",
-     "num": 26,
-     "title": "النفي: nicht و kein",
-     "goal": "تنفي الجملة أو الاسم صح.",
-     "file": "a1/l26.json",
-     "available": false
-    },
-    {
-     "id": "a1-l27",
-     "num": 27,
-     "title": "المقارنة والتفضيل",
-     "goal": "تقول أكبر، أحسن، الأكبر.",
-     "file": "a1/l27.json",
-     "available": false
-    },
-    {
-     "id": "a1-l28",
-     "num": 28,
-     "title": "الجمل الثانوية: weil و dass",
-     "goal": "تربط جملتين وتفسر السبب.",
-     "file": "a1/l28.json",
-     "available": false
-    },
-    {
-     "id": "a1-l29",
-     "num": 29,
-     "title": "العمل والسيرة",
-     "goal": "تتكلم عن شغلك وخبرتك.",
-     "file": "a1/l29.json",
-     "available": false
-    },
-    {
-     "id": "a1-l30",
-     "num": 30,
-     "title": "مراجعة A1 وامتحان المستوى",
-     "goal": "تراجع كل حاجة وتختبر نفسك في امتحان كامل.",
-     "file": "a1/l30.json",
-     "available": false
+     "code": "B1",
+     "title": "B1 — متوسط",
+     "lessons": []
     }
    ]
   },
   {
-   "code": "A2",
-   "title": "A2 — متوسط أول",
-   "lessons": []
-  },
-  {
-   "code": "B1",
-   "title": "B1 — متوسط",
-   "lessons": []
+   "code": "de",
+   "title": "الألماني",
+   "flag": "🇩🇪",
+   "ready": false,
+   "levels": [
+    {
+     "code": "A1",
+     "title": "A1 — من الصفر",
+     "lessons": [
+      {
+       "id": "de-a1-l01",
+       "num": 1,
+       "title": "الحروف والنطق",
+       "goal": "تعرف تنطق أي كلمة ألمانية من غير ما تكون شفتها قبل كده.",
+       "file": "de/a1/l01.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l02",
+       "num": 2,
+       "title": "التحيات والتعريف بالنفس",
+       "goal": "تسلّم على أي حد وتعرف نفسك وتسأله عن اسمه وحاله.",
+       "file": "de/a1/l02.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l03",
+       "num": 3,
+       "title": "الأرقام من ٠ لـ ٢٠",
+       "goal": "تعد لحد ٢٠ وتقول سنك ورقم تليفونك.",
+       "file": "de/a1/l03.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l04",
+       "num": 4,
+       "title": "الأسعار والأرقام الكبيرة",
+       "goal": "تسأل عن السعر وتفهم الأرقام لحد ١٠٠٠ في السوق والمطعم.",
+       "file": "de/a1/l04.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l05",
+       "num": 5,
+       "title": "الضمائر وتصريف الفعل في المضارع",
+       "goal": "تعمل جملة كاملة بنفسك: أنا بتكلم، أنت بتشرب، هو بيلعب.",
+       "file": "de/a1/l05.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l06",
+       "num": 6,
+       "title": "أدوات الاستفهام",
+       "goal": "تسأل أي سؤال: مين، إيه، فين، إمتى، ليه، إزاي، وكام.",
+       "file": "de/a1/l06.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l07",
+       "num": 7,
+       "title": "الفعلين sein و haben",
+       "goal": "تقول أنا كويس، أنا تعبان، عندي وقت، معنديش فلوس.",
+       "file": "de/a1/l07.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l08",
+       "num": 8,
+       "title": "Nominativ وأدوات التعريف",
+       "goal": "تعرف تقول «الكتاب» و«الطفل» و«المرأة» بالشكل الصح، وتعرف جنس الكلمة.",
+       "file": "de/a1/l08.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l09",
+       "num": 9,
+       "title": "Akkusativ (المفعول به)",
+       "goal": "تعرف تقول «أنا عايز القهوة» و«عندي كتاب» بالأداة الصح.",
+       "file": "de/a1/l09.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l10",
+       "num": 10,
+       "title": "في القهوة والمطعم",
+       "goal": "تطلب أكل وشرب، تسأل عن الحساب، وتتعامل مع الجرسون بثقة.",
+       "file": "de/a1/l10.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l11",
+       "num": 11,
+       "title": "درس 11",
+       "goal": "",
+       "file": "de/a1/l11.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l12",
+       "num": 12,
+       "title": "درس 12",
+       "goal": "",
+       "file": "de/a1/l12.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l13",
+       "num": 13,
+       "title": "درس 13",
+       "goal": "",
+       "file": "de/a1/l13.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l14",
+       "num": 14,
+       "title": "درس 14",
+       "goal": "",
+       "file": "de/a1/l14.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l15",
+       "num": 15,
+       "title": "درس 15",
+       "goal": "",
+       "file": "de/a1/l15.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l16",
+       "num": 16,
+       "title": "درس 16",
+       "goal": "",
+       "file": "de/a1/l16.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l17",
+       "num": 17,
+       "title": "درس 17",
+       "goal": "",
+       "file": "de/a1/l17.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l18",
+       "num": 18,
+       "title": "درس 18",
+       "goal": "",
+       "file": "de/a1/l18.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l19",
+       "num": 19,
+       "title": "درس 19",
+       "goal": "",
+       "file": "de/a1/l19.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l20",
+       "num": 20,
+       "title": "درس 20",
+       "goal": "",
+       "file": "de/a1/l20.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l21",
+       "num": 21,
+       "title": "درس 21",
+       "goal": "",
+       "file": "de/a1/l21.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l22",
+       "num": 22,
+       "title": "درس 22",
+       "goal": "",
+       "file": "de/a1/l22.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l23",
+       "num": 23,
+       "title": "درس 23",
+       "goal": "",
+       "file": "de/a1/l23.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l24",
+       "num": 24,
+       "title": "درس 24",
+       "goal": "",
+       "file": "de/a1/l24.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l25",
+       "num": 25,
+       "title": "درس 25",
+       "goal": "",
+       "file": "de/a1/l25.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l26",
+       "num": 26,
+       "title": "درس 26",
+       "goal": "",
+       "file": "de/a1/l26.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l27",
+       "num": 27,
+       "title": "درس 27",
+       "goal": "",
+       "file": "de/a1/l27.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l28",
+       "num": 28,
+       "title": "درس 28",
+       "goal": "",
+       "file": "de/a1/l28.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l29",
+       "num": 29,
+       "title": "درس 29",
+       "goal": "",
+       "file": "de/a1/l29.json",
+       "available": false
+      },
+      {
+       "id": "de-a1-l30",
+       "num": 30,
+       "title": "درس 30",
+       "goal": "",
+       "file": "de/a1/l30.json",
+       "available": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }

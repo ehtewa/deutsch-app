@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l01",
+ "level": "A1",
+ "num": 1,
+ "title": "الحروف والنطق",
+ "goal": "تنطق أي كلمة فرنساوي وتقرا الحروف والعلامات اللي فوقها.",
+ "explain": [
+  {
+   "title": "الأبجدية",
+   "body": "الفرنساوي فيه ٢٦ حرف زي الإنجليزي. الحروف اللي بتتكتب ومبتتنطقش في آخر الكلمة كتير (e, s, t, d, x) زي petit (بتنطق بتي) و vous (بتنطق ڤو)."
+  },
+  {
+   "title": "العلامات (les accents)",
+   "body": "é = إيه مقفولة زي café.\nè و ê = إيه مفتوحة زي père.\nà و ù = بتغير النطق بس.\nç = س زي ça (قبل a, o, u).\nالحرف اللي عليه علامة معناه إنه بيتنطق، مش ساكت."
+  },
+  {
+   "title": "أصوات مهمة",
+   "body": "ou = او زي bonjour.\nu = صوت بين «إي» و«او» (لف الشفايف) زي tu.\noi = وا زي toi.\nai = إيه زي mais.\neu = أو زي deux.\nch = ش زي chat.\nqu = ك زي quatre.\ngn = ني زي espagnol.\nh = مبتتنطقش خالص."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "bonjour",
+   "ar": "صباح الخير / نهارك سعيد",
+   "ex_de": "Bonjour, madame !",
+   "ex_ar": "صباح الخير يا مدام!",
+   "audio": "fr/a1/l01_w01.mp3",
+   "ex_audio": "fr/a1/l01_e01.mp3"
+  },
+  {
+   "de": "le mot",
+   "ar": "الكلمة",
+   "ex_de": "Ce mot est facile.",
+   "ex_ar": "الكلمة دي سهلة.",
+   "audio": "fr/a1/l01_w02.mp3",
+   "ex_audio": "fr/a1/l01_e02.mp3"
+  },
+  {
+   "de": "la lettre",
+   "ar": "الحرف",
+   "ex_de": "La lettre A est une voyelle.",
+   "ex_ar": "حرف A حرف متحرك.",
+   "audio": "fr/a1/l01_w03.mp3",
+   "ex_audio": "fr/a1/l01_e03.mp3"
+  },
+  {
+   "de": "parler",
+   "ar": "يتكلم",
+   "ex_de": "Je parle français.",
+   "ex_ar": "أنا بتكلم فرنساوي.",
+   "audio": "fr/a1/l01_w04.mp3",
+   "ex_audio": "fr/a1/l01_e04.mp3"
+  },
+  {
+   "de": "écouter",
+   "ar": "يسمع",
+   "ex_de": "J'écoute la radio.",
+   "ex_ar": "بسمع الراديو.",
+   "audio": "fr/a1/l01_w05.mp3",
+   "ex_audio": "fr/a1/l01_e05.mp3"
+  },
+  {
+   "de": "écrire",
+   "ar": "يكتب",
+   "ex_de": "J'écris mon nom.",
+   "ex_ar": "بكتب اسمي.",
+   "audio": "fr/a1/l01_w06.mp3",
+   "ex_audio": "fr/a1/l01_e06.mp3"
+  },
+  {
+   "de": "lire",
+   "ar": "يقرا",
+   "ex_de": "Je lis un livre.",
+   "ex_ar": "بقرا كتاب.",
+   "audio": "fr/a1/l01_w07.mp3",
+   "ex_audio": "fr/a1/l01_e07.mp3"
+  },
+  {
+   "de": "la langue",
+   "ar": "اللغة",
+   "ex_de": "Le français est une belle langue.",
+   "ex_ar": "الفرنساوي لغة جميلة.",
+   "audio": "fr/a1/l01_w08.mp3",
+   "ex_audio": "fr/a1/l01_e08.mp3"
+  },
+  {
+   "de": "oui",
+   "ar": "أيوه",
+   "ex_de": "Oui, je comprends.",
+   "ex_ar": "أيوه، أنا فاهم.",
+   "audio": "fr/a1/l01_w09.mp3",
+   "ex_audio": "fr/a1/l01_e09.mp3"
+  },
+  {
+   "de": "non",
+   "ar": "لأ",
+   "ex_de": "Non, je ne comprends pas.",
+   "ex_ar": "لأ، أنا مش فاهم.",
+   "audio": "fr/a1/l01_w10.mp3",
+   "ex_audio": "fr/a1/l01_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Comment ça s'écrit ?",
+   "ar": "بتتكتب إزاي؟",
+   "audio": "fr/a1/l01_s01.mp3"
+  },
+  {
+   "de": "Parlez lentement, s'il vous plaît.",
+   "ar": "اتكلم بالراحة لو سمحت.",
+   "audio": "fr/a1/l01_s02.mp3"
+  },
+  {
+   "de": "Je ne comprends pas.",
+   "ar": "أنا مش فاهم.",
+   "audio": "fr/a1/l01_s03.mp3"
+  },
+  {
+   "de": "Comment ça se prononce ?",
+   "ar": "بتتنطق إزاي؟",
+   "audio": "fr/a1/l01_s04.mp3"
+  },
+  {
+   "de": "Répétez, s'il vous plaît.",
+   "ar": "كرر لو سمحت.",
+   "audio": "fr/a1/l01_s05.mp3"
+  },
+  {
+   "de": "C'est bien !",
+   "ar": "ده كويس!",
+   "audio": "fr/a1/l01_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mon premier jour",
+  "de": "Bonjour ! Je m'appelle Ahmed. J'apprends le français. J'écoute, je parle et j'écris. Ce n'est pas facile, mais c'est intéressant.",
+  "ar": "أهلاً! أنا اسمي أحمد. بتعلم فرنساوي. بسمع، بتكلم وبكتب. مش سهل، بس ممتع.",
+  "notes": [
+   "j'apprends = بتعلم (من apprendre).",
+   "ce n'est pas = ده مش."
+  ],
+  "audio": "fr/a1/l01_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: كتاب",
+   "answer": "livre",
+   "hint": "l...e"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: مدرسة",
+   "answer": "école",
+   "hint": "فيها é"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أنا",
+   "answer": "je",
+   "hint": "حرفين"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: اسم",
+   "answer": "nom",
+   "hint": "n...m"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إزاي بننطق ch في chat؟",
+   "options": [
+    "ك",
+    "ش",
+    "خ",
+    "تش"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى le mot؟",
+   "options": [
+    "الحرف",
+    "الكلمة",
+    "اللغة",
+    "الجملة"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "حرف h في أول الكلمة بيتنطق إزاي؟",
+   "options": [
+    "ه",
+    "خ",
+    "مبتتنطقش",
+    "ش"
+   ],
+   "a": 2
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "fr/a1/l01_w05.mp3"
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: أنا أسمع",
+   "answer": "j'écoute"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى oui؟",
+   "options": [
+    "لأ",
+    "أيوه",
+    "شكراً",
+    "باي"
+   ],
+   "a": 1
+  }
+ ]
+}

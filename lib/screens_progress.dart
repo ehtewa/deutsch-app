@@ -32,7 +32,7 @@ class ProgressScreen extends StatelessWidget {
                 children: [
                   const Text('المستويات', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
                   const SizedBox(height: 14),
-                  for (final lv in s.manifest?.levels ?? <LevelMeta>[])
+                  for (final lv in s.levels)
                     Padding(
                       padding: const EdgeInsets.only(bottom: 14),
                       child: LevelBar(

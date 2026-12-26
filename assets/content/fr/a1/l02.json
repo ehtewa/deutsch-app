@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l02",
+ "level": "A1",
+ "num": 2,
+ "title": "التحيات والتعريف بالنفس",
+ "goal": "تسلّم على أي حد وتعرف نفسك وتسأله عن اسمه وحاله.",
+ "explain": [
+  {
+   "title": "التحيات",
+   "body": "Bonjour = نهارك سعيد (الصبح والنهار).\nBonsoir = مساء الخير (بعد المغرب).\nSalut = هاي (بين الأصحاب بس).\nAu revoir = مع السلامة.\nÀ bientôt = أشوفك قريب.\nMerci = شكراً."
+  },
+  {
+   "title": "تعرف بنفسك",
+   "body": "Je m'appelle Ahmed = اسمي أحمد.\nJe suis Ahmed = أنا أحمد.\nJe viens d'Égypte = أنا من مصر.\nJ'habite au Caire = ساكن في القاهرة.\nJ'ai 35 ans = عندي ٣٥ سنة."
+  },
+  {
+   "title": "تسأل عن حد",
+   "body": "Comment tu t'appelles ? = اسمك إيه؟ (ودّي)\nComment vous appelez-vous ? = اسم حضرتك إيه؟ (رسمي)\nComment ça va ? = إزيك؟\nD'où venez-vous ? = حضرتك منين؟\nEnchanté(e) = تشرّفت."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "bonjour",
+   "ar": "نهارك سعيد",
+   "ex_de": "Bonjour, comment allez-vous ?",
+   "ex_ar": "نهارك سعيد، إزيك؟",
+   "audio": "fr/a1/l02_w01.mp3",
+   "ex_audio": "fr/a1/l02_e01.mp3"
+  },
+  {
+   "de": "bonsoir",
+   "ar": "مساء الخير",
+   "ex_de": "Bonsoir, madame.",
+   "ex_ar": "مساء الخير يا مدام.",
+   "audio": "fr/a1/l02_w02.mp3",
+   "ex_audio": "fr/a1/l02_e02.mp3"
+  },
+  {
+   "de": "salut",
+   "ar": "هاي / باي (بين الأصحاب)",
+   "ex_de": "Salut, ça va ?",
+   "ex_ar": "هاي، إزيك؟",
+   "audio": "fr/a1/l02_w03.mp3",
+   "ex_audio": "fr/a1/l02_e03.mp3"
+  },
+  {
+   "de": "au revoir",
+   "ar": "مع السلامة",
+   "ex_de": "Au revoir, à demain !",
+   "ex_ar": "مع السلامة، لبكرة!",
+   "audio": "fr/a1/l02_w04.mp3",
+   "ex_audio": "fr/a1/l02_e04.mp3"
+  },
+  {
+   "de": "merci",
+   "ar": "شكراً",
+   "ex_de": "Merci beaucoup.",
+   "ex_ar": "شكراً جزيلاً.",
+   "audio": "fr/a1/l02_w05.mp3",
+   "ex_audio": "fr/a1/l02_e05.mp3"
+  },
+  {
+   "de": "s'il vous plaît",
+   "ar": "لو سمحت",
+   "ex_de": "Un café, s'il vous plaît.",
+   "ex_ar": "قهوة لو سمحت.",
+   "audio": "fr/a1/l02_w06.mp3",
+   "ex_audio": "fr/a1/l02_e06.mp3"
+  },
+  {
+   "de": "je m'appelle",
+   "ar": "اسمي",
+   "ex_de": "Je m'appelle Ahmed.",
+   "ex_ar": "اسمي أحمد.",
+   "audio": "fr/a1/l02_w07.mp3",
+   "ex_audio": "fr/a1/l02_e07.mp3"
+  },
+  {
+   "de": "j'habite",
+   "ar": "أنا ساكن",
+   "ex_de": "J'habite au Caire.",
+   "ex_ar": "ساكن في القاهرة.",
+   "audio": "fr/a1/l02_w08.mp3",
+   "ex_audio": "fr/a1/l02_e08.mp3"
+  },
+  {
+   "de": "enchanté",
+   "ar": "تشرّفت",
+   "ex_de": "Enchanté de vous connaître.",
+   "ex_ar": "تشرّفت بمعرفتك.",
+   "audio": "fr/a1/l02_w09.mp3",
+   "ex_audio": "fr/a1/l02_e09.mp3"
+  },
+  {
+   "de": "ça va",
+   "ar": "إزيك / تمام",
+   "ex_de": "Ça va bien, merci.",
+   "ex_ar": "تمام، شكراً.",
+   "audio": "fr/a1/l02_w10.mp3",
+   "ex_audio": "fr/a1/l02_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Bonjour, comment ça va ?",
+   "ar": "صباح الخير، إزيك؟",
+   "audio": "fr/a1/l02_s01.mp3"
+  },
+  {
+   "de": "Ça va bien, merci.",
+   "ar": "تمام، شكراً.",
+   "audio": "fr/a1/l02_s02.mp3"
+  },
+  {
+   "de": "Comment vous appelez-vous ?",
+   "ar": "اسم حضرتك إيه؟",
+   "audio": "fr/a1/l02_s03.mp3"
+  },
+  {
+   "de": "Je m'appelle Ahmed et je viens d'Égypte.",
+   "ar": "اسمي أحمد وأنا من مصر.",
+   "audio": "fr/a1/l02_s04.mp3"
+  },
+  {
+   "de": "D'où venez-vous ?",
+   "ar": "حضرتك منين؟",
+   "audio": "fr/a1/l02_s05.mp3"
+  },
+  {
+   "de": "Enchanté de vous connaître.",
+   "ar": "تشرّفت بمعرفتك.",
+   "audio": "fr/a1/l02_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Au cours de français",
+  "de": "Bonjour ! Je m'appelle Sara. Je viens d'Espagne et j'habite à Paris. J'apprends le français. Le professeur s'appelle Monsieur Dupont. Il dit : Bonjour, comment allez-vous ? Nous répondons : Ça va bien, merci !",
+  "ar": "أهلاً! أنا اسمي سارة. أنا من إسبانيا وساكنة في باريس. بتعلم فرنساوي. المدرس اسمه مستر دوبون. بيقول: نهارك سعيد، إزيكم؟ إحنا بنرد: تمام، شكراً!",
+  "notes": [
+   "le professeur = المدرس.",
+   "nous = إحنا."
+  ],
+  "audio": "fr/a1/l02_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: اسمي أحمد",
+   "answer": "je m'appelle Ahmed",
+   "hint": "Je m'appelle ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أنا من مصر",
+   "answer": "je viens d'Égypte",
+   "hint": "Je viens d'..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: مساء الخير",
+   "answer": "bonsoir",
+   "hint": "b...r"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: إزيك؟ (ودّي)",
+   "answer": "ça va",
+   "hint": "ça ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى Bonsoir؟",
+   "options": [
+    "صباح الخير",
+    "مساء الخير",
+    "باي",
+    "شكراً"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "تقول إيه الساعة ٩ الصبح؟",
+   "options": [
+    "Bonsoir",
+    "Bonjour",
+    "Au revoir",
+    "Salut"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "إيه التحية اللي سمعتها؟",
+   "audio": "fr/a1/l02_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تسأل حد رسمي عن اسمه؟",
+   "options": [
+    "Comment tu t'appelles ?",
+    "Comment vous appelez-vous ?",
+    "Qui es-tu ?",
+    "Qu'est-ce que c'est ?"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: تمام، شكراً",
+   "answer": "ça va bien, merci"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى D'où venez-vous ?",
+   "options": [
+    "حضرتك منين؟",
+    "اسم حضرتك إيه؟",
+    "إزيك؟",
+    "عندك كام سنة؟"
+   ],
+   "a": 0
+  }
+ ]
+}

@@ -17,7 +17,7 @@ class LessonsScreen extends StatelessWidget {
         body: ListView(
           padding: const EdgeInsets.fromLTRB(18, 8, 18, 28),
           children: [
-            for (final lv in s.manifest?.levels ?? <LevelMeta>[]) ...[
+            for (final lv in s.levels) ...[
               Padding(
                 padding: const EdgeInsets.symmetric(vertical: 10),
                 child: Text(lv.title, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),

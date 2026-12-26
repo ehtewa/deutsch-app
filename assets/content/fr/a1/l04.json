@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l04",
+ "level": "A1",
+ "num": 4,
+ "title": "الأسعار والأرقام الكبيرة",
+ "goal": "تسأل عن السعر وتفهم الأرقام لحد ١٠٠٠ في السوق.",
+ "explain": [
+  {
+   "title": "العشرات",
+   "body": "30 trente، 40 quarante، 50 cinquante، 60 soixante، 70 soixante-dix (ستين وعشرة)، 80 quatre-vingts (أربع عشرينات)، 90 quatre-vingt-dix، 100 cent، 1000 mille."
+  },
+  {
+   "title": "الأرقام المركبة",
+   "body": "21 vingt et un، 22 vingt-deux، 45 quarante-cinq، 99 quatre-vingt-dix-neuf.\n٧٠ و٨٠ و٩٠ غريبة شوية: الفرنساوي بيحسب ٧٠ = ٦٠+١٠، و٨٠ = ٤×٢٠، و٩٠ = ٤×٢٠+١٠."
+  },
+  {
+   "title": "السعر",
+   "body": "Combien ça coûte ? = ده بكام؟\nC'est combien ? = بكام؟\nC'est trop cher = ده غالي أوي.\nC'est pas cher = ده رخيص.\nJe voudrais payer = عايز أدفع."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "combien",
+   "ar": "كام",
+   "ex_de": "Combien ça coûte ?",
+   "ex_ar": "ده بكام؟",
+   "audio": "fr/a1/l04_w01.mp3",
+   "ex_audio": "fr/a1/l04_e01.mp3"
+  },
+  {
+   "de": "coûter",
+   "ar": "يكلف",
+   "ex_de": "Ça coûte dix euros.",
+   "ex_ar": "ده بعشرة يورو.",
+   "audio": "fr/a1/l04_w02.mp3",
+   "ex_audio": "fr/a1/l04_e02.mp3"
+  },
+  {
+   "de": "cher",
+   "ar": "غالي",
+   "ex_de": "C'est trop cher.",
+   "ex_ar": "ده غالي أوي.",
+   "audio": "fr/a1/l04_w03.mp3",
+   "ex_audio": "fr/a1/l04_e03.mp3"
+  },
+  {
+   "de": "pas cher",
+   "ar": "رخيص",
+   "ex_de": "Le pain n'est pas cher.",
+   "ex_ar": "العيش رخيص.",
+   "audio": "fr/a1/l04_w04.mp3",
+   "ex_audio": "fr/a1/l04_e04.mp3"
+  },
+  {
+   "de": "l'argent",
+   "ar": "الفلوس",
+   "ex_de": "Je n'ai pas d'argent.",
+   "ex_ar": "معنديش فلوس.",
+   "audio": "fr/a1/l04_w05.mp3",
+   "ex_audio": "fr/a1/l04_e05.mp3"
+  },
+  {
+   "de": "payer",
+   "ar": "يدفع",
+   "ex_de": "Je voudrais payer.",
+   "ex_ar": "عايز أدفع.",
+   "audio": "fr/a1/l04_w06.mp3",
+   "ex_audio": "fr/a1/l04_e06.mp3"
+  },
+  {
+   "de": "l'addition",
+   "ar": "الحساب",
+   "ex_de": "L'addition, s'il vous plaît.",
+   "ex_ar": "الحساب لو سمحت.",
+   "audio": "fr/a1/l04_w07.mp3",
+   "ex_audio": "fr/a1/l04_e07.mp3"
+  },
+  {
+   "de": "le marché",
+   "ar": "السوق",
+   "ex_de": "Je vais au marché.",
+   "ex_ar": "بروح السوق.",
+   "audio": "fr/a1/l04_w08.mp3",
+   "ex_audio": "fr/a1/l04_e08.mp3"
+  },
+  {
+   "de": "la carte",
+   "ar": "الكارت",
+   "ex_de": "Je paie par carte.",
+   "ex_ar": "بدفع بالكارت.",
+   "audio": "fr/a1/l04_w09.mp3",
+   "ex_audio": "fr/a1/l04_e09.mp3"
+  },
+  {
+   "de": "gratuit",
+   "ar": "مجاني",
+   "ex_de": "C'est gratuit.",
+   "ex_ar": "ده مجاني.",
+   "audio": "fr/a1/l04_w10.mp3",
+   "ex_audio": "fr/a1/l04_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Combien ça coûte, s'il vous plaît ?",
+   "ar": "ده بكام لو سمحت؟",
+   "audio": "fr/a1/l04_s01.mp3"
+  },
+  {
+   "de": "Ça coûte vingt-quatre euros.",
+   "ar": "ده بـ ٢٤ يورو.",
+   "audio": "fr/a1/l04_s02.mp3"
+  },
+  {
+   "de": "C'est trop cher pour moi.",
+   "ar": "ده غالي عليّا.",
+   "audio": "fr/a1/l04_s03.mp3"
+  },
+  {
+   "de": "Vous avez quelque chose de moins cher ?",
+   "ar": "عندك حاجة أرخص؟",
+   "audio": "fr/a1/l04_s04.mp3"
+  },
+  {
+   "de": "Je paie par carte.",
+   "ar": "بدفع بالكارت.",
+   "audio": "fr/a1/l04_s05.mp3"
+  },
+  {
+   "de": "L'addition, s'il vous plaît.",
+   "ar": "الحساب لو سمحت.",
+   "audio": "fr/a1/l04_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Au marché",
+  "de": "Au marché, un kilo de tomates coûte trois euros. Un kilo de pommes de terre coûte deux euros cinquante. J'achète des tomates, des pommes de terre et du pain. Ça fait neuf euros. Je paie à la caisse.",
+  "ar": "في السوق كيلو الطماطم بتلات يورو. كيلو البطاطس بـ ٢ يورو وخمسين. بشتري طماطم وبطاطس وعيش. الإجمالي تسعة يورو. بدفع عند الكاشير.",
+  "notes": [
+   "un kilo de = كيلو من.",
+   "ça fait = يطلع/الإجمالي."
+  ],
+  "audio": "fr/a1/l04_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: ٤٥",
+   "answer": "quarante-cinq",
+   "hint": "quarante-..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: ٩٩",
+   "answer": "quatre-vingt-dix-neuf",
+   "hint": "4×20+10+9"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: ده بكام؟",
+   "answer": "combien ça coûte",
+   "hint": "Combien ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: ده غالي أوي",
+   "answer": "c'est trop cher",
+   "hint": "C'est trop ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه ٧٠ بالفرنساوي؟",
+   "options": [
+    "septante",
+    "soixante-dix",
+    "septante-dix",
+    "quatre-vingts"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى cher؟",
+   "options": [
+    "رخيص",
+    "غالي",
+    "كبير",
+    "جديد"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "السعر اللي سمعته كام؟",
+   "audio": "fr/a1/l04_w02.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تقول «عايز أدفع»؟",
+   "options": [
+    "Je voudrais payer",
+    "Je voudrais manger",
+    "Je voudrais partir",
+    "Je voudrais parler"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: ٦٠",
+   "answer": "soixante"
+  },
+  {
+   "type": "mcq",
+   "q": "٨٠ =",
+   "options": [
+    "huitante",
+    "quatre-vingts",
+    "octante",
+    "quatre-vingt-dix"
+   ],
+   "a": 1
+  }
+ ]
+}

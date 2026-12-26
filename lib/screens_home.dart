@@ -42,7 +42,23 @@ class HomeScreen extends StatelessWidget {
                     ),
                   ],
                 ),
-                const SizedBox(height: 18),
+                const SizedBox(height: 14),
+                Row(
+                  children: [
+                    for (final l in s.languages)
+                      Padding(
+                        padding: const EdgeInsets.only(left: 8),
+                        child: ChoiceChip(
+                          label: Text('${l.flag} ${l.title}', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: l.code == s.lang ? Colors.white : kInk)),
+                          selected: l.code == s.lang,
+                          selectedColor: kGreen,
+                          backgroundColor: Colors.white,
+                          onSelected: (_) => s.setLang(l.code),
+                        ),
+                      ),
+                  ],
+                ),
+                const SizedBox(height: 16),
                 if (next != null)
                   SectionCard(
                     color: kGreen,
@@ -136,7 +152,7 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                       const SizedBox(height: 6),
-                      for (final lv in s.manifest?.levels ?? <LevelMeta>[])
+                      for (final lv in s.levels)
                         Padding(
                           padding: const EdgeInsets.only(bottom: 12),
                           child: LevelBar(
