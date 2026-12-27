@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l22",
+ "level": "A1",
+ "num": 22,
+ "title": "المواصلات والسؤال عن الطريق",
+ "goal": "تسأل إزاي تروح مكان وتفهم الرد.",
+ "explain": [
+  {
+   "title": "تسأل",
+   "body": "Où est la gare ? = المحطة فين؟\nComment aller au centre-ville ? = أروح وسط البلد إزاي؟\nC'est loin d'ici ? = بعيد من هنا؟"
+  },
+  {
+   "title": "تفهم الرد",
+   "body": "à droite = على اليمين.\nà gauche = على الشمال.\ntout droit = على طول.\nau bout de la rue = آخر الشارع.\nà côté de = جنب.\nen face de = قصاد."
+  },
+  {
+   "title": "المواصلات",
+   "body": "le bus، le métro، le train، le taxi، le vélo.\nprendre le bus = يركب الأتوبيس.\ndescendre à la troisième station = ينزل تالت محطة.\nun billet = تذكرة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "la gare",
+   "ar": "محطة القطر",
+   "ex_de": "La gare est près d'ici.",
+   "ex_ar": "المحطة قريبة من هنا.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e01.mp3"
+  },
+  {
+   "de": "à droite",
+   "ar": "على اليمين",
+   "ex_de": "Tournez à droite.",
+   "ex_ar": "خد يمين.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e02.mp3"
+  },
+  {
+   "de": "à gauche",
+   "ar": "على الشمال",
+   "ex_de": "La banque est à gauche.",
+   "ex_ar": "البنك على الشمال.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e03.mp3"
+  },
+  {
+   "de": "tout droit",
+   "ar": "على طول",
+   "ex_de": "Continuez tout droit.",
+   "ex_ar": "كمّل على طول.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e04.mp3"
+  },
+  {
+   "de": "loin",
+   "ar": "بعيد",
+   "ex_de": "C'est loin d'ici ?",
+   "ex_ar": "ده بعيد من هنا؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e05.mp3"
+  },
+  {
+   "de": "près",
+   "ar": "قريب",
+   "ex_de": "C'est très près.",
+   "ex_ar": "ده قريب جداً.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e06.mp3"
+  },
+  {
+   "de": "le billet",
+   "ar": "التذكرة",
+   "ex_de": "Un billet pour Paris, s'il vous plaît.",
+   "ex_ar": "تذكرة لباريس لو سمحت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e07.mp3"
+  },
+  {
+   "de": "descendre",
+   "ar": "ينزل",
+   "ex_de": "Descendez à la gare.",
+   "ex_ar": "انزل عند المحطة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e08.mp3"
+  },
+  {
+   "de": "le métro",
+   "ar": "المترو",
+   "ex_de": "Le métro est rapide.",
+   "ex_ar": "المترو سريع.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e09.mp3"
+  },
+  {
+   "de": "à pied",
+   "ar": "على الرجلين",
+   "ex_de": "J'y vais à pied.",
+   "ex_ar": "بروح على رجليّا.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Excusez-moi, où est la gare ?",
+   "ar": "لو سمحت، المحطة فين؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_s01.mp3"
+  },
+  {
+   "de": "C'est loin d'ici ?",
+   "ar": "ده بعيد من هنا؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_s02.mp3"
+  },
+  {
+   "de": "Tournez à droite, puis continuez tout droit.",
+   "ar": "خد يمين، وبعدين كمّل على طول.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_s03.mp3"
+  },
+  {
+   "de": "Je voudrais un billet pour Paris.",
+   "ar": "عايز تذكرة لباريس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_s04.mp3"
+  },
+  {
+   "de": "Où est la station de métro ?",
+   "ar": "محطة المترو فين؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_s05.mp3"
+  },
+  {
+   "de": "C'est à dix minutes à pied.",
+   "ar": "ده على عشر دقايق مشي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Je cherche la gare",
+  "de": "Excusez-moi, je cherche la gare. Ce n'est pas loin. Allez tout droit, puis tournez à gauche après la banque. La gare est en face du parc. C'est à cinq minutes à pied. Merci beaucoup !",
+  "ar": "لو سمحت، بدور على المحطة. مش بعيدة. كمّل على طول، وبعدين خد شمال بعد البنك. المحطة قصاد الجنينة. دي خمس دقايق مشي. شكراً جزيلاً!",
+  "notes": [
+   "en face de = قصاد.",
+   "le parc = الجنينة."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: على اليمين",
+   "answer": "à droite",
+   "hint": "à d..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: على طول",
+   "answer": "tout droit",
+   "hint": "tout d..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: المحطة فين؟",
+   "answer": "où est la gare",
+   "hint": "Où est ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: عايز تذكرة",
+   "answer": "je voudrais un billet",
+   "hint": "Je voudrais ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى à gauche؟",
+   "options": [
+    "على اليمين",
+    "على الشمال",
+    "على طول",
+    "آخر الشارع"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«انزل عند المحطة» =",
+   "options": [
+    "Descendez à la gare",
+    "Montez à la gare",
+    "Allez à la gare",
+    "Prenez la gare"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l22_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "le billet معناها:",
+   "options": [
+    "المحطة",
+    "التذكرة",
+    "القطر",
+    "الطريق"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: ده بعيد؟",
+   "answer": "c'est loin"
+  },
+  {
+   "type": "mcq",
+   "q": "à pied معناها:",
+   "options": [
+    "بالعربية",
+    "على الرجلين",
+    "بالأتوبيس",
+    "بسرعة"
+   ],
+   "a": 1
+  }
+ ]
+}

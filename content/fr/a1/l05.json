@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l05",
+ "level": "A1",
+ "num": 5,
+ "title": "الضمائر وتصريف الأفعال",
+ "goal": "تعمل جملة كاملة: أنا بتكلم، أنت بتسكن، هو بيشتغل.",
+ "explain": [
+  {
+   "title": "الضمائر",
+   "body": "je = أنا، tu = أنت (ودّي)، il = هو، elle = هي، nous = إحنا، vous = أنتم / حضرتك، ils = هم، elles = هن.\nقبل حرف متحرك أو h: je بيبقى j' زي j'habite."
+  },
+  {
+   "title": "تصريف أفعال -er",
+   "body": "أغلب الأفعال بتخلص بـ -er وبتتصرف بنفس الطريقة:\nparler: je parle، tu parles، il parle، nous parlons، vous parlez، ils parlent.\nاللي بيتغير هو آخر الفعل، والجذر ثابت."
+  },
+  {
+   "title": "أفعال مهمة",
+   "body": "habiter = يسكن → j'habite.\ntravailler = يشتغل → je travaille.\naimer = يحب → j'aime.\nétudier = يدرس → j'étudie.\nالفاعل لازم يكون موجود دايماً في الفرنساوي، مش زي العربي."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "je",
+   "ar": "أنا",
+   "ex_de": "J'apprends le français.",
+   "ex_ar": "بتعلم فرنساوي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e01.mp3"
+  },
+  {
+   "de": "tu",
+   "ar": "أنت",
+   "ex_de": "Tu parles bien.",
+   "ex_ar": "أنت بتتكلم كويس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e02.mp3"
+  },
+  {
+   "de": "il",
+   "ar": "هو",
+   "ex_de": "Il habite à Paris.",
+   "ex_ar": "هو ساكن في باريس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e03.mp3"
+  },
+  {
+   "de": "elle",
+   "ar": "هي",
+   "ex_de": "Elle travaille ici.",
+   "ex_ar": "هي بتشتغل هنا.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e04.mp3"
+  },
+  {
+   "de": "nous",
+   "ar": "إحنا",
+   "ex_de": "Nous parlons français.",
+   "ex_ar": "إحنا بنتكلم فرنساوي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e05.mp3"
+  },
+  {
+   "de": "habiter",
+   "ar": "يسكن",
+   "ex_de": "J'habite au Caire.",
+   "ex_ar": "ساكن في القاهرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e06.mp3"
+  },
+  {
+   "de": "travailler",
+   "ar": "يشتغل",
+   "ex_de": "Il travaille beaucoup.",
+   "ex_ar": "هو بيشتغل كتير.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e07.mp3"
+  },
+  {
+   "de": "aimer",
+   "ar": "يحب",
+   "ex_de": "J'aime le café.",
+   "ex_ar": "بحب القهوة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e08.mp3"
+  },
+  {
+   "de": "étudier",
+   "ar": "يدرس",
+   "ex_de": "Elle étudie le français.",
+   "ex_ar": "هي بتدرس فرنساوي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e09.mp3"
+  },
+  {
+   "de": "parler",
+   "ar": "يتكلم",
+   "ex_de": "Vous parlez anglais ?",
+   "ex_ar": "حضرتك بتتكلم إنجليزي؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "J'apprends le français tous les jours.",
+   "ar": "بتعلم فرنساوي كل يوم.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_s01.mp3"
+  },
+  {
+   "de": "Tu parles très bien.",
+   "ar": "أنت بتتكلم كويس جداً.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_s02.mp3"
+  },
+  {
+   "de": "Il travaille au Caire.",
+   "ar": "هو بيشتغل في القاهرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_s03.mp3"
+  },
+  {
+   "de": "Nous étudions ensemble.",
+   "ar": "إحنا بندرس مع بعض.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_s04.mp3"
+  },
+  {
+   "de": "Ils habitent à Paris.",
+   "ar": "هم ساكنين في باريس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_s05.mp3"
+  },
+  {
+   "de": "Vous parlez français ?",
+   "ar": "حضرتك بتتكلم فرنساوي؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ma journée",
+  "de": "Je m'appelle Mona. J'habite à Gizeh et je travaille au Caire. J'étudie le français le soir. Mon frère étudie aussi le français. Nous étudions ensemble et nous parlons beaucoup.",
+  "ar": "اسمي منى. ساكنة في الجيزة وبشتغل في القاهرة. بدرس فرنساوي بالليل. أخويا كمان بيدرس فرنساوي. بندرس مع بعض وبنكلم كتير.",
+  "notes": [
+   "le soir = بالليل.",
+   "aussi = كمان."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: je ___ (habiter)",
+   "answer": "habite",
+   "hint": "je + e"
+  },
+  {
+   "prompt": "صرّف: tu ___ (parler)",
+   "answer": "parles",
+   "hint": "tu + es"
+  },
+  {
+   "prompt": "صرّف: il ___ (travailler)",
+   "answer": "travaille",
+   "hint": "il + e"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: إحنا بندرس فرنساوي",
+   "answer": "nous étudions le français",
+   "hint": "Nous étudions ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "tu مع الفعل parler =",
+   "options": [
+    "parle",
+    "parles",
+    "parle",
+    "parlons"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى nous؟",
+   "options": [
+    "أنتم",
+    "إحنا",
+    "هم",
+    "حضرتك"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l05_w07.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "il مع الفعل habiter =",
+   "options": [
+    "habite",
+    "habites",
+    "habitons",
+    "habitez"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: هو بيشتغل كتير",
+   "answer": "il travaille beaucoup"
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تقول «بحب القهوة»؟",
+   "options": [
+    "J'aime le café",
+    "Tu aimes le café",
+    "J'aime café",
+    "Je aime le café"
+   ],
+   "a": 0
+  }
+ ]
+}

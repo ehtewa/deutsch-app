@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l06",
+ "level": "A1",
+ "num": 6,
+ "title": "أدوات الاستفهام",
+ "goal": "تسأل أي سؤال: مين، إيه، فين، إمتى، ليه، إزاي، وكام.",
+ "explain": [
+  {
+   "title": "الأدوات",
+   "body": "qui = مين.\nque / qu'est-ce que = إيه.\noù = فين.\nquand = إمتى.\npourquoi = ليه.\ncomment = إزاي.\ncombien = كام.\nquel/quelle = أنهي."
+  },
+  {
+   "title": "ترتيب السؤال",
+   "body": "أسهل طريقة في الكلام اليومي: الأداة + الجملة العادية:\nOù tu habites ? = أنت ساكن فين؟\nالطريقة الرسمية: الأداة + الفعل + الضمير:\nOù habitez-vous ? = حضرتك ساكن فين؟"
+  },
+  {
+   "title": "سؤال بـ نعم/لا",
+   "body": "Est-ce que ... ? = هل ... ؟\nEst-ce que tu parles français ? = بتتكلم فرنساوي؟\nالرد: Oui (أيوه) / Non (لأ).\nPourquoi ? parce que ... = ليه؟ عشان ..."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "qui",
+   "ar": "مين",
+   "ex_de": "Qui est-ce ?",
+   "ex_ar": "ده مين؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e01.mp3"
+  },
+  {
+   "de": "qu'est-ce que",
+   "ar": "إيه",
+   "ex_de": "Qu'est-ce que c'est ?",
+   "ex_ar": "ده إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e02.mp3"
+  },
+  {
+   "de": "où",
+   "ar": "فين",
+   "ex_de": "Où tu habites ?",
+   "ex_ar": "أنت ساكن فين؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e03.mp3"
+  },
+  {
+   "de": "quand",
+   "ar": "إمتى",
+   "ex_de": "Quand tu arrives ?",
+   "ex_ar": "بتوصل إمتى؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e04.mp3"
+  },
+  {
+   "de": "pourquoi",
+   "ar": "ليه",
+   "ex_de": "Pourquoi tu apprends le français ?",
+   "ex_ar": "بتتعلم فرنساوي ليه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e05.mp3"
+  },
+  {
+   "de": "comment",
+   "ar": "إزاي",
+   "ex_de": "Comment ça marche ?",
+   "ex_ar": "ده بيشتغل إزاي؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e06.mp3"
+  },
+  {
+   "de": "parce que",
+   "ar": "عشان",
+   "ex_de": "Parce que j'aime la langue.",
+   "ex_ar": "عشان بحب اللغة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e07.mp3"
+  },
+  {
+   "de": "demain",
+   "ar": "بكرة",
+   "ex_de": "Je viens demain.",
+   "ex_ar": "هاجي بكرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e08.mp3"
+  },
+  {
+   "de": "aujourd'hui",
+   "ar": "النهاردة",
+   "ex_de": "Aujourd'hui je travaille.",
+   "ex_ar": "النهاردة بشتغل.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e09.mp3"
+  },
+  {
+   "de": "le cours",
+   "ar": "الدرس / الكورس",
+   "ex_de": "Le cours commence à huit heures.",
+   "ex_ar": "الكورس بيبدأ الساعة تمانية.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Qui est-ce ?",
+   "ar": "ده مين؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_s01.mp3"
+  },
+  {
+   "de": "Où est-ce que vous habitez ?",
+   "ar": "حضرتك ساكن فين؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_s02.mp3"
+  },
+  {
+   "de": "Pourquoi tu apprends le français ?",
+   "ar": "بتتعلم فرنساوي ليه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_s03.mp3"
+  },
+  {
+   "de": "Quand commence le cours ?",
+   "ar": "الكورس بيبدأ إمتى؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_s04.mp3"
+  },
+  {
+   "de": "Comment vous appelez-vous ?",
+   "ar": "اسم حضرتك إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_s05.mp3"
+  },
+  {
+   "de": "Est-ce que tu parles anglais ?",
+   "ar": "بتتكلم إنجليزي؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Des questions en classe",
+  "de": "Le professeur demande : Qui vient d'Égypte ? Ahmed dit : Moi. Où habites-tu ? J'habite à Gizeh. Pourquoi apprends-tu le français ? Parce que je veux travailler en France. Quand étudies-tu ? J'étudie le soir.",
+  "ar": "المدرس بيسأل: مين من مصر؟ أحمد بيقول: أنا. ساكن فين؟ ساكن في الجيزة. بتتعلم فرنساوي ليه؟ عشان عايز أشتغل في فرنسا. بتدرس إمتى؟ بدرس بالليل.",
+  "notes": [
+   "moi = أنا (بعد سؤال).",
+   "je veux = عايز (من vouloir)."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب أداة الاستفهام: ___ tu habites ? (فين)",
+   "answer": "où",
+   "hint": "où"
+  },
+  {
+   "prompt": "اكتب أداة الاستفهام: ___ tu arrives ? (إمتى)",
+   "answer": "quand",
+   "hint": "q...d"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: بتتعلم فرنساوي ليه؟",
+   "answer": "pourquoi tu apprends le français",
+   "hint": "Pourquoi ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: ده إيه؟",
+   "answer": "qu'est-ce que c'est",
+   "hint": "Qu'est-ce que ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى pourquoi؟",
+   "options": [
+    "إمتى",
+    "ليه",
+    "فين",
+    "مين"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تسأل «أنت منين؟»",
+   "options": [
+    "Où tu vas ?",
+    "D'où viens-tu ?",
+    "Où tu es ?",
+    "Quand tu viens ?"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "السؤال اللي سمعته معناه إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l06_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "ترتيب السؤال الصح (رسمي):",
+   "options": [
+    "Vous habitez où ?",
+    "Où vous habitez ?",
+    "Où habitez-vous ?",
+    "Où vous habitez-vous ?"
+   ],
+   "a": 2
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: اسم حضرتك إيه؟",
+   "answer": "comment vous appelez-vous"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى aujourd'hui؟",
+   "options": [
+    "بكرة",
+    "امبارح",
+    "النهاردة",
+    "دلوقتي"
+   ],
+   "a": 2
+  }
+ ]
+}

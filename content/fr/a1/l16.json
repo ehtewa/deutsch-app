@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l16",
+ "level": "A1",
+ "num": 16,
+ "title": "الماضي القريب: je viens de",
+ "goal": "تحكي عن حاجة لسه خلصت دلوقتي.",
+ "explain": [
+  {
+   "title": "القاعدة",
+   "body": "venir de + مصدر = لسه عملت كذا.\nJe viens de manger = لسه واكل دلوقتي.\nIl vient d'arriver = لسه وصل."
+  },
+  {
+   "title": "venir = يجي",
+   "body": "je viens، tu viens، il/elle vient، nous venons، vous venez، ils/elles viennent.\nvenir de = بييجي من (مكان) أو لسه عمل (فعل)."
+  },
+  {
+   "title": "ليه مهم",
+   "body": "ده أسهل ماضي في الفرنساوي، ومش محتاج تحفظ تصريف فعل تاني. بتستخدمه في الكلام اليومي كتير: Je viens de finir = لسه خلصت."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "venir",
+   "ar": "يجي",
+   "ex_de": "Je viens de Paris.",
+   "ex_ar": "أنا جاي من باريس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e01.mp3"
+  },
+  {
+   "de": "le bureau",
+   "ar": "المكتب",
+   "ex_de": "Je travaille au bureau.",
+   "ex_ar": "بشتغل في المكتب.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e02.mp3"
+  },
+  {
+   "de": "arriver",
+   "ar": "يوصل",
+   "ex_de": "Il vient d'arriver.",
+   "ex_ar": "لسه وصل.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e03.mp3"
+  },
+  {
+   "de": "finir",
+   "ar": "يخلص",
+   "ex_de": "Je viens de finir.",
+   "ex_ar": "لسه خلصت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e04.mp3"
+  },
+  {
+   "de": "commencer",
+   "ar": "يبدأ",
+   "ex_de": "Le cours vient de commencer.",
+   "ex_ar": "الدرس لسه بدأ.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e05.mp3"
+  },
+  {
+   "de": "partir",
+   "ar": "يمشي",
+   "ex_de": "Elle vient de partir.",
+   "ex_ar": "هي لسه ماشية.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e06.mp3"
+  },
+  {
+   "de": "acheter",
+   "ar": "يشتري",
+   "ex_de": "Je viens d'acheter du pain.",
+   "ex_ar": "لسه شاري عيش.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e07.mp3"
+  },
+  {
+   "de": "téléphoner",
+   "ar": "يتكلم في التليفون",
+   "ex_de": "Il vient de téléphoner.",
+   "ex_ar": "لسه كلم في التليفون.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e08.mp3"
+  },
+  {
+   "de": "déjà",
+   "ar": "خلاص / قبل كده",
+   "ex_de": "J'ai déjà mangé.",
+   "ex_ar": "أنا خلاص أكلت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e09.mp3"
+  },
+  {
+   "de": "maintenant",
+   "ar": "دلوقتي",
+   "ex_de": "Il part maintenant.",
+   "ex_ar": "هو ماشي دلوقتي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je viens d'arriver à la maison.",
+   "ar": "لسه واصل البيت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_s01.mp3"
+  },
+  {
+   "de": "Elle vient de finir son travail.",
+   "ar": "هي لسه خلصت شغلها.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_s02.mp3"
+  },
+  {
+   "de": "Nous venons de manger.",
+   "ar": "إحنا لسه أكلنا.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_s03.mp3"
+  },
+  {
+   "de": "Ils viennent de partir.",
+   "ar": "هم لسه ماشيين.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_s04.mp3"
+  },
+  {
+   "de": "Tu viens de téléphoner ?",
+   "ar": "أنت لسه كلمت في التليفون؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_s05.mp3"
+  },
+  {
+   "de": "Le bus vient de passer.",
+   "ar": "الأتوبيس لسه عدّى.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Un coup de téléphone",
+  "de": "Allô ! Salut Karim, ça va ? Je viens d'arriver au bureau. Je viens de finir la réunion. Maintenant, je vais prendre un café. Tu viens de manger ? Non, je viens de commander un sandwich.",
+  "ar": "ألو! أهلاً كريم، إزيك؟ لسه واصل المكتب. لسه خلصت الاجتماع. دلوقتي هاخد قهوة. أنت لسه أكلت؟ لأ، لسه طالب ساندويتش.",
+  "notes": [
+   "un bureau = مكتب.",
+   "une réunion = اجتماع."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: لسه أكلت",
+   "answer": "je viens de manger",
+   "hint": "venir de + مصدر"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: لسه وصل",
+   "answer": "il vient d'arriver",
+   "hint": "de قبل متحرك = d'"
+  },
+  {
+   "prompt": "صرّف: nous ___ (venir)",
+   "answer": "venons",
+   "hint": "nous venons"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: هم لسه ماشيين",
+   "answer": "ils viennent de partir",
+   "hint": "Ils viennent de ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "venir de + فعل معناها:",
+   "options": [
+    "رايح يعمل",
+    "لسه عمل",
+    "هيعمل بكرة",
+    "مش هيعمل"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "il مع الفعل venir =",
+   "options": [
+    "vient",
+    "viens",
+    "venons",
+    "viennent"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l16_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "«لسه شاري عيش» =",
+   "options": [
+    "Je viens d'acheter du pain",
+    "Je vais acheter du pain",
+    "J'achète du pain",
+    "J'ai acheté du pain hier"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: لسه خلصت",
+   "answer": "je viens de finir"
+  },
+  {
+   "type": "mcq",
+   "q": "maintenant معناها:",
+   "options": [
+    "بكرة",
+    "دلوقتي",
+    "امبارح",
+    "بعدين"
+   ],
+   "a": 1
+  }
+ ]
+}

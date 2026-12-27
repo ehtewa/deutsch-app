@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l19",
+ "level": "A1",
+ "num": 19,
+ "title": "المستقبل القريب: aller + مصدر",
+ "goal": "تحكي عن اللي هتعمله بكرة والأسبوع الجاي.",
+ "explain": [
+  {
+   "title": "القاعدة",
+   "body": "aller (مصرّف) + مصدر = هعمل كذا.\nJe vais manger = هأكل.\nNous allons partir = هنمشي.\nأسهل طريقة للمستقبل في الكلام اليومي."
+  },
+  {
+   "title": "aller مع الضمائر",
+   "body": "je vais، tu vas، il va، nous allons، vous allez، ils vont.\nTu vas étudier ? = هتدرس؟"
+  },
+  {
+   "title": "كلمات الوقت",
+   "body": "demain = بكرة.\nla semaine prochaine = الأسبوع الجاي.\nle mois prochain = الشهر الجاي.\nbientôt = قريب.\nبتحطها في آخر الجملة: Je vais partir demain."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "prochain",
+   "ar": "الجاي",
+   "ex_de": "Le mois prochain, je commence.",
+   "ex_ar": "الشهر الجاي هبدأ.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e01.mp3"
+  },
+  {
+   "de": "demain",
+   "ar": "بكرة",
+   "ex_de": "Demain, je vais travailler.",
+   "ex_ar": "بكرة هشتغل.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e02.mp3"
+  },
+  {
+   "de": "bientôt",
+   "ar": "قريب",
+   "ex_de": "Il va arriver bientôt.",
+   "ex_ar": "هيوصل قريب.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e03.mp3"
+  },
+  {
+   "de": "étudier",
+   "ar": "يدرس",
+   "ex_de": "Je vais étudier le français.",
+   "ex_ar": "هدرس فرنساوي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e04.mp3"
+  },
+  {
+   "de": "voyager",
+   "ar": "يسافر",
+   "ex_de": "Nous allons voyager en France.",
+   "ex_ar": "إحنا هنسافر فرنسا.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e05.mp3"
+  },
+  {
+   "de": "commencer",
+   "ar": "يبدأ",
+   "ex_de": "Je vais commencer demain.",
+   "ex_ar": "هبدأ بكرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e06.mp3"
+  },
+  {
+   "de": "acheter",
+   "ar": "يشتري",
+   "ex_de": "Elle va acheter une voiture.",
+   "ex_ar": "هي هتشتري عربية.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e07.mp3"
+  },
+  {
+   "de": "rendre visite",
+   "ar": "يزور",
+   "ex_de": "Je vais rendre visite à mes parents.",
+   "ex_ar": "هزور أهلي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e08.mp3"
+  },
+  {
+   "de": "le projet",
+   "ar": "المشروع",
+   "ex_de": "Je vais commencer un projet.",
+   "ex_ar": "هبدأ مشروع.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e09.mp3"
+  },
+  {
+   "de": "ensemble",
+   "ar": "مع بعض",
+   "ex_de": "Nous allons manger ensemble.",
+   "ex_ar": "هناكل مع بعض.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Demain, je vais travailler tôt.",
+   "ar": "بكرة هشتغل بدري.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_s01.mp3"
+  },
+  {
+   "de": "Nous allons voyager en France en août.",
+   "ar": "إحنا هنسافر فرنسا في أغسطس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_s02.mp3"
+  },
+  {
+   "de": "Tu vas étudier ce soir ?",
+   "ar": "هتدرس بالليل؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_s03.mp3"
+  },
+  {
+   "de": "Elle va acheter une nouvelle voiture.",
+   "ar": "هي هتشتري عربية جديدة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_s04.mp3"
+  },
+  {
+   "de": "Je vais rendre visite à ma mère.",
+   "ar": "هزور أمي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_s05.mp3"
+  },
+  {
+   "de": "Ils vont arriver bientôt.",
+   "ar": "هم هيوصلوا قريب.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mes projets",
+  "de": "La semaine prochaine, je vais commencer un nouveau cours de français. Le soir, je vais étudier une heure. En juillet, nous allons voyager en France. Après, je vais chercher un travail à Paris.",
+  "ar": "الأسبوع الجاي هبدأ كورس فرنساوي جديد. بالليل هدرس ساعة. في يوليو إحنا هنسافر فرنسا. بعد كده هدور على شغل في باريس.",
+  "notes": [
+   "chercher = يدور على.",
+   "un nouveau cours = كورس جديد."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: هأكل",
+   "answer": "je vais manger",
+   "hint": "aller + مصدر"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: إحنا هنمشي بكرة",
+   "answer": "nous allons partir demain",
+   "hint": "aller + partir"
+  },
+  {
+   "prompt": "صرّف: ils ___ (aller) voyager",
+   "answer": "vont",
+   "hint": "ils vont"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: هتدرس؟ (ودّي)",
+   "answer": "tu vas étudier",
+   "hint": "Tu vas ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "المستقبل القريب بيتكون من:",
+   "options": [
+    "avoir + مصدر",
+    "aller + مصدر",
+    "être + مصدر",
+    "faire + مصدر"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«هي هتشتري» =",
+   "options": [
+    "Elle va acheter",
+    "Elle vas acheter",
+    "Elle a acheter",
+    "Elle est acheter"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l19_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "bientôt معناها:",
+   "options": [
+    "بعدين",
+    "قريب",
+    "بدري",
+    "أبداً"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: هنمشي قريب",
+   "answer": "nous allons partir bientôt"
+  },
+  {
+   "type": "mcq",
+   "q": "«هزور أهلي» =",
+   "options": [
+    "Je vais rendre visite à mes parents",
+    "Je visite mes parents",
+    "Je vais visite mes parents",
+    "J'ai visité mes parents"
+   ],
+   "a": 0
+  }
+ ]
+}

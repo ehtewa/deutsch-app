@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l09",
+ "level": "A1",
+ "num": 9,
+ "title": "النفي: ne ... pas",
+ "goal": "تنفي أي جملة: أنا مش فاهم، معنديش وقت، مش عايز.",
+ "explain": [
+  {
+   "title": "القاعدة",
+   "body": "النفي في الفرنساوي حاجتين حوالين الفعل: ne قبل الفعل و pas بعده.\nJe parle → Je ne parle pas.\nالفعل هو اللي في النص، مش أي كلمة تانية."
+  },
+  {
+   "title": "قبل حرف متحرك",
+   "body": "ne بيبقى n' قبل حرف متحرك أو h:\nJe n'ai pas de temps.\nIl n'habite pas ici.\nJe n'aime pas ça."
+  },
+  {
+   "title": "في الكلام اليومي",
+   "body": "الفرنساويين بيسقطوا ne في الكلام السريع:\nJe sais pas (بدل Je ne sais pas).\nفي الكتابة والمحادثة الرسمية استخدم ne ... pas كاملة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "ne ... pas",
+   "ar": "مش",
+   "ex_de": "Je ne comprends pas.",
+   "ex_ar": "أنا مش فاهم.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e01.mp3"
+  },
+  {
+   "de": "comprendre",
+   "ar": "يفهم",
+   "ex_de": "Tu comprends ?",
+   "ex_ar": "أنت فاهم؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e02.mp3"
+  },
+  {
+   "de": "travailler",
+   "ar": "يشتغل",
+   "ex_de": "Il ne travaille pas aujourd'hui.",
+   "ex_ar": "هو مش بيشتغل النهاردة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e03.mp3"
+  },
+  {
+   "de": "vouloir",
+   "ar": "يريد",
+   "ex_de": "Je ne veux pas.",
+   "ex_ar": "أنا مش عايز.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e04.mp3"
+  },
+  {
+   "de": "parler",
+   "ar": "يتكلم",
+   "ex_de": "Elle ne parle pas anglais.",
+   "ex_ar": "هي مش بتتكلم إنجليزي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e05.mp3"
+  },
+  {
+   "de": "avoir",
+   "ar": "يملك",
+   "ex_de": "Je n'ai pas de voiture.",
+   "ex_ar": "معنديش عربية.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e06.mp3"
+  },
+  {
+   "de": "jamais",
+   "ar": "أبداً",
+   "ex_de": "Je ne fume jamais.",
+   "ex_ar": "أنا مش بدخن أبداً.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e07.mp3"
+  },
+  {
+   "de": "rien",
+   "ar": "ولا حاجة",
+   "ex_de": "Je ne comprends rien.",
+   "ex_ar": "أنا مش فاهم ولا حاجة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e08.mp3"
+  },
+  {
+   "de": "personne",
+   "ar": "ولا حد",
+   "ex_de": "Il n'y a personne.",
+   "ex_ar": "مفيش حد.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e09.mp3"
+  },
+  {
+   "de": "d'accord",
+   "ar": "تمام / موافق",
+   "ex_de": "D'accord, pas de problème.",
+   "ex_ar": "تمام، مفيش مشكلة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je ne comprends pas.",
+   "ar": "أنا مش فاهم.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_s01.mp3"
+  },
+  {
+   "de": "Je n'ai pas le temps aujourd'hui.",
+   "ar": "معنديش وقت النهاردة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_s02.mp3"
+  },
+  {
+   "de": "Il ne travaille pas le vendredi.",
+   "ar": "هو مش بيشتغل يوم الجمعة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_s03.mp3"
+  },
+  {
+   "de": "Elle ne parle pas anglais.",
+   "ar": "هي مش بتتكلم إنجليزي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_s04.mp3"
+  },
+  {
+   "de": "Je ne veux pas de café, merci.",
+   "ar": "مش عايز قهوة، شكراً.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_s05.mp3"
+  },
+  {
+   "de": "Ce n'est pas difficile.",
+   "ar": "ده مش صعب.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Je ne comprends pas",
+  "de": "Au cours, le professeur parle vite. Je ne comprends pas tout. Je dis : Excusez-moi, je ne comprends pas. Il répète lentement. Maintenant je comprends. Ce n'est pas difficile, mais je n'ai pas beaucoup de temps.",
+  "ar": "في الدرس المدرس بيتكلم بسرعة. أنا مش فاهم كل حاجة. بقول: لو سمحت، أنا مش فاهم. بيكرر بالراحة. دلوقتي فهمت. ده مش صعب، بس معنديش وقت كتير.",
+  "notes": [
+   "vite = بسرعة.",
+   "beaucoup de = كتير من."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "انفي: Je parle français →",
+   "answer": "je ne parle pas français",
+   "hint": "ne ... pas حوالين الفعل"
+  },
+  {
+   "prompt": "انفي: J'ai le temps →",
+   "answer": "je n'ai pas le temps",
+   "hint": "n' قبل متحرك"
+  },
+  {
+   "prompt": "انفي: Il travaille ici →",
+   "answer": "il ne travaille pas ici",
+   "hint": "ne ... pas"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أنا مش فاهم",
+   "answer": "je ne comprends pas",
+   "hint": "Je ne ... pas"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه النفي الصح لـ Je comprends؟",
+   "options": [
+    "Je ne comprends pas",
+    "Je comprends ne pas",
+    "Je pas comprends",
+    "Ne je comprends pas"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "قبل حرف متحرك ne بتبقى:",
+   "options": [
+    "ne",
+    "n'",
+    "non",
+    "pas"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l09_w05.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى jamais؟",
+   "options": [
+    "دايماً",
+    "أبداً",
+    "أحياناً",
+    "بكرة"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: معنديش عربية",
+   "answer": "je n'ai pas de voiture"
+  },
+  {
+   "type": "mcq",
+   "q": "Ce n'est pas difficile معناها:",
+   "options": [
+    "ده صعب",
+    "ده مش صعب",
+    "ده سهل أوي",
+    "ده مش كويس"
+   ],
+   "a": 1
+  }
+ ]
+}

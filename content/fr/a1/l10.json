@@ -1,0 +1,224 @@
+{
+ "id": "fr-a1-l10",
+ "level": "A1",
+ "num": 10,
+ "title": "في المقهى والمطعم",
+ "goal": "تطلب أكل وشرب، تسأل عن الحساب، وتتعامل مع الجرسون بثقة.",
+ "explain": [
+  {
+   "title": "تطلب",
+   "body": "Je voudrais ... = عايز ... (أدب).\nJe prends ... = هاخد ...\nUn café, s'il vous plaît = قهوة لو سمحت.\nL'addition, s'il vous plaît = الحساب لو سمحت."
+  },
+  {
+   "title": "المنيو والأكل",
+   "body": "le menu = المنيو.\nQu'est-ce que vous recommandez ? = تنصحني بإيه؟\nJe ne mange pas de viande = أنا مش باكل لحمة.\nvégétarien = نباتي.\nC'est délicieux = ده لذيذ."
+  },
+  {
+   "title": "كلمات المطعم",
+   "body": "le serveur = الجرسون.\nle petit-déjeuner = الفطار.\nle déjeuner = الغدا.\nle dîner = العشا.\nEnsemble ou séparément ? = مع بعض ولا كل واحد لوحده؟"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "le menu",
+   "ar": "المنيو",
+   "ex_de": "Le menu, s'il vous plaît.",
+   "ex_ar": "المنيو لو سمحت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e01.mp3"
+  },
+  {
+   "de": "commander",
+   "ar": "يطلب",
+   "ex_de": "Je voudrais commander.",
+   "ex_ar": "عايز أطلب.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e02.mp3"
+  },
+  {
+   "de": "l'eau",
+   "ar": "المية",
+   "ex_de": "Une eau, s'il vous plaît.",
+   "ex_ar": "مية لو سمحت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e03.mp3"
+  },
+  {
+   "de": "le pain",
+   "ar": "العيش",
+   "ex_de": "Le pain est frais.",
+   "ex_ar": "العيش طازة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e04.mp3"
+  },
+  {
+   "de": "la viande",
+   "ar": "اللحمة",
+   "ex_de": "Je ne mange pas de viande.",
+   "ex_ar": "أنا مش باكل لحمة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e05.mp3"
+  },
+  {
+   "de": "le serveur",
+   "ar": "الجرسون",
+   "ex_de": "Le serveur arrive.",
+   "ex_ar": "الجرسون جاي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e06.mp3"
+  },
+  {
+   "de": "l'addition",
+   "ar": "الحساب",
+   "ex_de": "L'addition, s'il vous plaît.",
+   "ex_ar": "الحساب لو سمحت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e07.mp3"
+  },
+  {
+   "de": "délicieux",
+   "ar": "لذيذ",
+   "ex_de": "C'est délicieux !",
+   "ex_ar": "ده لذيذ!",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e08.mp3"
+  },
+  {
+   "de": "le petit-déjeuner",
+   "ar": "الفطار",
+   "ex_de": "Le petit-déjeuner est à huit heures.",
+   "ex_ar": "الفطار الساعة تمانية.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e09.mp3"
+  },
+  {
+   "de": "ensemble",
+   "ar": "مع بعض",
+   "ex_de": "Ensemble, s'il vous plaît.",
+   "ex_ar": "مع بعض لو سمحت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je voudrais un café et une eau, s'il vous plaît.",
+   "ar": "عايز قهوة ومية لو سمحت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_s01.mp3"
+  },
+  {
+   "de": "Qu'est-ce que vous recommandez ?",
+   "ar": "تنصحني بإيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_s02.mp3"
+  },
+  {
+   "de": "Je ne mange pas de viande.",
+   "ar": "أنا مش باكل لحمة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_s03.mp3"
+  },
+  {
+   "de": "C'est délicieux.",
+   "ar": "ده لذيذ.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_s04.mp3"
+  },
+  {
+   "de": "L'addition, s'il vous plaît.",
+   "ar": "الحساب لو سمحت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_s05.mp3"
+  },
+  {
+   "de": "Ensemble ou séparément ?",
+   "ar": "مع بعض ولا كل واحد لوحده؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Au restaurant",
+  "de": "Nous allons au restaurant. Le serveur apporte le menu. Je commande une salade et une eau. Ma femme voudrait du poulet et un thé. Le repas est délicieux. À la fin, je dis : L'addition, s'il vous plaît ! Nous payons ensemble.",
+  "ar": "إحنا رايحين المطعم. الجرسون بيجيب المنيو. بطلب سلطة ومية. مراتي عايزة فراخ وشاي. الأكل لذيذ. في الآخر بقول: الحساب لو سمحت! بندفع مع بعض.",
+  "notes": [
+   "au restaurant = للمطعم.",
+   "à la fin = في الآخر.",
+   "le poulet = الفراخ."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: الحساب لو سمحت",
+   "answer": "l'addition, s'il vous plaît",
+   "hint": "L'addition ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: عايز أطلب",
+   "answer": "je voudrais commander",
+   "hint": "Je voudrais ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أنا مش باكل لحمة",
+   "answer": "je ne mange pas de viande",
+   "hint": "ne ... pas de"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: مية لو سمحت",
+   "answer": "une eau, s'il vous plaît",
+   "hint": "Une eau ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى l'addition؟",
+   "options": [
+    "المنيو",
+    "الحساب",
+    "المية",
+    "الجرسون"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تطلب القهوة بأدب؟",
+   "options": [
+    "Café !",
+    "Je voudrais un café, s'il vous plaît",
+    "Donne café",
+    "Tu café"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l10_w07.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "ensemble معناها:",
+   "options": [
+    "لوحده",
+    "مع بعض",
+    "بعدين",
+    "دلوقتي"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: تنصحني بإيه؟",
+   "answer": "qu'est-ce que vous recommandez"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى délicieux؟",
+   "options": [
+    "غالي",
+    "لذيذ",
+    "كبير",
+    "بارد"
+   ],
+   "a": 1
+  }
+ ]
+}

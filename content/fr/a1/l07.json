@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l07",
+ "level": "A1",
+ "num": 7,
+ "title": "الفعلين être و avoir",
+ "goal": "تقول أنا كويس، أنا تعبان، عندي وقت، معنديش فلوس.",
+ "explain": [
+  {
+   "title": "être = يكون",
+   "body": "أهم فعل في الفرنساوي وتصريفه شاذ:\nje suis، tu es، il/elle est، nous sommes، vous êtes، ils/elles sont.\nJe suis Ahmed. Je suis fatigué."
+  },
+  {
+   "title": "avoir = يملك",
+   "body": "j'ai، tu as، il/elle a، nous avons، vous avez، ils/elles ont.\nJ'ai du temps = عندي وقت.\nTu as faim ? = أنت جعان؟"
+  },
+  {
+   "title": "استخدامات مهمة",
+   "body": "السن بـ avoir: J'ai 35 ans (مش je suis).\nالوظيفة بـ être: Je suis professeur.\nالحالة بـ être: Je suis fatigué.\nالملكية بـ avoir: J'ai une voiture."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "être",
+   "ar": "يكون",
+   "ex_de": "Je suis Ahmed.",
+   "ex_ar": "أنا أحمد.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e01.mp3"
+  },
+  {
+   "de": "avoir",
+   "ar": "يملك / عنده",
+   "ex_de": "J'ai un portable.",
+   "ex_ar": "عندي موبايل.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e02.mp3"
+  },
+  {
+   "de": "fatigué",
+   "ar": "تعبان",
+   "ex_de": "Je suis fatigué.",
+   "ex_ar": "أنا تعبان.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e03.mp3"
+  },
+  {
+   "de": "faim",
+   "ar": "جوع",
+   "ex_de": "J'ai faim.",
+   "ex_ar": "أنا جعان.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e04.mp3"
+  },
+  {
+   "de": "soif",
+   "ar": "عطش",
+   "ex_de": "Tu as soif ?",
+   "ex_ar": "أنت عطشان؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e05.mp3"
+  },
+  {
+   "de": "le temps",
+   "ar": "الوقت",
+   "ex_de": "Je n'ai pas le temps.",
+   "ex_ar": "معنديش وقت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e06.mp3"
+  },
+  {
+   "de": "malade",
+   "ar": "عيان",
+   "ex_de": "Il est malade.",
+   "ex_ar": "هو عيان.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e07.mp3"
+  },
+  {
+   "de": "content",
+   "ar": "مبسوط",
+   "ex_de": "Nous sommes contents.",
+   "ex_ar": "إحنا مبسوطين.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e08.mp3"
+  },
+  {
+   "de": "la voiture",
+   "ar": "العربية",
+   "ex_de": "Elle a une voiture.",
+   "ex_ar": "عندها عربية.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e09.mp3"
+  },
+  {
+   "de": "le professeur",
+   "ar": "المدرس",
+   "ex_de": "Je suis professeur.",
+   "ex_ar": "أنا مدرس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je suis très fatigué aujourd'hui.",
+   "ar": "أنا النهاردة تعبان جداً.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_s01.mp3"
+  },
+  {
+   "de": "Tu as le temps ?",
+   "ar": "عندك وقت؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_s02.mp3"
+  },
+  {
+   "de": "Je n'ai pas faim.",
+   "ar": "أنا مش جعان.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_s03.mp3"
+  },
+  {
+   "de": "Nous sommes à la maison.",
+   "ar": "إحنا في البيت.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_s04.mp3"
+  },
+  {
+   "de": "Elle est professeur.",
+   "ar": "هي مدرسة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_s05.mp3"
+  },
+  {
+   "de": "Je ne suis pas malade.",
+   "ar": "أنا مش عيان.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Comment ça va ?",
+  "de": "Bonjour Sara, comment ça va ? Merci, je suis fatiguée aujourd'hui, mais je ne suis pas malade. Tu as le temps pour un café ? Oui, j'ai le temps à quatre heures. J'ai aussi faim. Alors nous mangeons ensemble.",
+  "ar": "أهلاً سارة، إزيك؟ شكراً، أنا النهاردة تعبانة، بس مش عيانة. عندك وقت لفنجان قهوة؟ أيوه، عندي وقت الساعة أربعة. أنا كمان جعانة. يبقى ناكل مع بعض.",
+  "notes": [
+   "mais = بس.",
+   "à quatre heures = الساعة أربعة."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: je ___ (être)",
+   "answer": "suis",
+   "hint": "être شاذ"
+  },
+  {
+   "prompt": "صرّف: tu ___ (avoir)",
+   "answer": "as",
+   "hint": "tu as"
+  },
+  {
+   "prompt": "صرّف: il ___ (être)",
+   "answer": "est",
+   "hint": "il est"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: عندي وقت",
+   "answer": "j'ai le temps",
+   "hint": "J'ai ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "nous مع الفعل être =",
+   "options": [
+    "sommes",
+    "êtes",
+    "est",
+    "suis"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تقول «أنا جعان»؟",
+   "options": [
+    "Je suis faim",
+    "J'ai faim",
+    "Je suis faimé",
+    "J'ai la faim"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "vous مع الفعل avoir =",
+   "options": [
+    "avez",
+    "avons",
+    "as",
+    "ai"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: إحنا في البيت",
+   "answer": "nous sommes à la maison"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى malade؟",
+   "options": [
+    "مبسوط",
+    "عيان",
+    "تعبان",
+    "غالي"
+   ],
+   "a": 1
+  }
+ ]
+}

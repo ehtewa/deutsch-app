@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l08",
+ "level": "A1",
+ "num": 8,
+ "title": "أدوات التعريف والجنس",
+ "goal": "تعرف تقول «الكتاب» و«المدرسة» بالشكل الصح، وتعرف مذكر ولا مؤنث.",
+ "explain": [
+  {
+   "title": "المذكر والمؤنث",
+   "body": "le = للمذكر (le livre).\nla = للمؤنث (la table).\nl' = قبل حرف متحرك أو h (l'école، l'homme).\nles = للجمع (les livres)."
+  },
+  {
+   "title": "أدوات النكرة",
+   "body": "un = مذكر (un livre).\nune = مؤنث (une table).\ndes = جمع (des livres).\nلو بتتكلم عن حاجة مش محددة استخدم un/une، ولو محددة استخدم le/la."
+  },
+  {
+   "title": "علامات المؤنث",
+   "body": "الكلمات اللي بتخلص بـ -tion أو -té أو -ure أو -ette غالباً مؤنث (la nation، la beauté).\nاللي بيخلص بـ -ment أو -age أو -eau غالباً مذكر (le moment، le fromage).\nمفيش قاعدة كاملة، فالأفضل تتعلم الكلمة بأداتها من الأول."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "le livre",
+   "ar": "الكتاب",
+   "ex_de": "Le livre est nouveau.",
+   "ex_ar": "الكتاب جديد.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e01.mp3"
+  },
+  {
+   "de": "la table",
+   "ar": "الترابيزة",
+   "ex_de": "La table est petite.",
+   "ex_ar": "الترابيزة صغيرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e02.mp3"
+  },
+  {
+   "de": "la maison",
+   "ar": "البيت",
+   "ex_de": "La maison est vieille.",
+   "ex_ar": "البيت قديم.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e03.mp3"
+  },
+  {
+   "de": "l'école",
+   "ar": "المدرسة",
+   "ex_de": "L'école est grande.",
+   "ex_ar": "المدرسة كبيرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e04.mp3"
+  },
+  {
+   "de": "le garçon",
+   "ar": "الولد",
+   "ex_de": "Le garçon joue.",
+   "ex_ar": "الولد بيلعب.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e05.mp3"
+  },
+  {
+   "de": "la fille",
+   "ar": "البنت",
+   "ex_de": "La fille lit.",
+   "ex_ar": "البنت بتقرا.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e06.mp3"
+  },
+  {
+   "de": "l'homme",
+   "ar": "الراجل",
+   "ex_de": "L'homme travaille ici.",
+   "ex_ar": "الراجل بيشتغل هنا.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e07.mp3"
+  },
+  {
+   "de": "la femme",
+   "ar": "المرأة",
+   "ex_de": "La femme parle français.",
+   "ex_ar": "المرأة بتتكلم فرنساوي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e08.mp3"
+  },
+  {
+   "de": "la porte",
+   "ar": "الباب",
+   "ex_de": "La porte est ouverte.",
+   "ex_ar": "الباب مفتوح.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e09.mp3"
+  },
+  {
+   "de": "le café",
+   "ar": "القهوة / المقهى",
+   "ex_de": "Le café est bon.",
+   "ex_ar": "القهوة حلوة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Le garçon lit un livre.",
+   "ar": "الولد بيقرا كتاب.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_s01.mp3"
+  },
+  {
+   "de": "La femme travaille à l'école.",
+   "ar": "المرأة بتشتغل في المدرسة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_s02.mp3"
+  },
+  {
+   "de": "La maison est petite.",
+   "ar": "البيت صغير.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_s03.mp3"
+  },
+  {
+   "de": "Les livres sont sur la table.",
+   "ar": "الكتب على الترابيزة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_s04.mp3"
+  },
+  {
+   "de": "La porte n'est pas ouverte.",
+   "ar": "الباب مش مفتوح.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_s05.mp3"
+  },
+  {
+   "de": "C'est un café.",
+   "ar": "ده مقهى.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "À l'école",
+  "de": "L'école est grande. Le professeur s'appelle Monsieur Dupont. Le garçon s'appelle Ali. Ali lit un livre. La femme de Monsieur Dupont est aussi professeur. La maison est vieille, mais belle.",
+  "ar": "المدرسة كبيرة. المدرس اسمه مستر دوبون. الولد اسمه علي. علي بيقرا كتاب. مرات مستر دوبون كمان مدرسة. البيت قديم، بس جميل.",
+  "notes": [
+   "aussi = كمان.",
+   "belle = جميلة."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب أداة التعريف: ___ livre",
+   "answer": "le",
+   "hint": "مذكر"
+  },
+  {
+   "prompt": "اكتب أداة التعريف: ___ école",
+   "answer": "l'",
+   "hint": "قبل متحرك"
+  },
+  {
+   "prompt": "اكتب أداة النكرة: ___ table (مؤنث)",
+   "answer": "une",
+   "hint": "u..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الولد بيلعب",
+   "answer": "le garçon joue",
+   "hint": "Le garçon ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه الأداة الصح لـ maison؟",
+   "options": [
+    "le",
+    "la",
+    "l'",
+    "les"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه الأداة الصح لـ café؟",
+   "options": [
+    "le",
+    "la",
+    "l'",
+    "les"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l08_w05.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "الجمع بياخد أداة إيه؟",
+   "options": [
+    "le",
+    "la",
+    "les",
+    "des seulement"
+   ],
+   "a": 2
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: الراجل بيشتغل هنا",
+   "answer": "l'homme travaille ici"
+  },
+  {
+   "type": "mcq",
+   "q": "الكلمات اللي بتخلص بـ -tion غالباً:",
+   "options": [
+    "مذكر",
+    "مؤنث",
+    "جمع",
+    "مش معروف"
+   ],
+   "a": 1
+  }
+ ]
+}

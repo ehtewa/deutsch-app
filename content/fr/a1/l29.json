@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l29",
+ "level": "A1",
+ "num": 29,
+ "title": "العمل والسيرة",
+ "goal": "تتكلم عن شغلك وخبرتك وتقدم على وظيفة.",
+ "explain": [
+  {
+   "title": "المهن",
+   "body": "un professeur = مدرس.\nun ingénieur = مهندس.\nun médecin = دكتور.\nun vendeur = بياع.\nun comptable = محاسب.\nun chauffeur = سواق."
+  },
+  {
+   "title": "تتكلم عن شغلك",
+   "body": "Je travaille dans une banque = بشتغل في بنك.\nJe suis professeur depuis cinq ans = أنا مدرس من خمس سنين.\nJ'ai de l'expérience = عندي خبرة."
+  },
+  {
+   "title": "التقديم على وظيفة",
+   "body": "Je cherche un travail = بدور على شغل.\nJe voudrais postuler = عايز أقدم.\nun entretien = مقابلة.\nun CV = سيرة ذاتية.\nles horaires = مواعيد الشغل."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "le travail",
+   "ar": "الشغل",
+   "ex_de": "Je cherche un travail.",
+   "ex_ar": "بدور على شغل.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e01.mp3"
+  },
+  {
+   "de": "l'ingénieur",
+   "ar": "المهندس",
+   "ex_de": "Mon frère est ingénieur.",
+   "ex_ar": "أخويا مهندس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e02.mp3"
+  },
+  {
+   "de": "le comptable",
+   "ar": "المحاسب",
+   "ex_de": "Elle est comptable.",
+   "ex_ar": "هي محاسبة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e03.mp3"
+  },
+  {
+   "de": "l'expérience",
+   "ar": "الخبرة",
+   "ex_de": "J'ai cinq ans d'expérience.",
+   "ex_ar": "عندي خمس سنين خبرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e04.mp3"
+  },
+  {
+   "de": "l'entretien",
+   "ar": "المقابلة",
+   "ex_de": "J'ai un entretien demain.",
+   "ex_ar": "عندي مقابلة بكرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e05.mp3"
+  },
+  {
+   "de": "le CV",
+   "ar": "السيرة الذاتية",
+   "ex_de": "Envoyez votre CV.",
+   "ex_ar": "ابعت سيرتك الذاتية.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e06.mp3"
+  },
+  {
+   "de": "postuler",
+   "ar": "يقدم على وظيفة",
+   "ex_de": "Je voudrais postuler.",
+   "ex_ar": "عايز أقدم.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e07.mp3"
+  },
+  {
+   "de": "l'horaire",
+   "ar": "المواعيد",
+   "ex_de": "Les horaires sont flexibles.",
+   "ex_ar": "المواعيد مرنة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e08.mp3"
+  },
+  {
+   "de": "le salaire",
+   "ar": "المرتب",
+   "ex_de": "Le salaire est bon.",
+   "ex_ar": "المرتب كويس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e09.mp3"
+  },
+  {
+   "de": "la société",
+   "ar": "الشركة",
+   "ex_de": "Je travaille dans une société.",
+   "ex_ar": "بشتغل في شركة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je travaille dans une société au Caire.",
+   "ar": "بشتغل في شركة في القاهرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_s01.mp3"
+  },
+  {
+   "de": "Je suis comptable depuis trois ans.",
+   "ar": "أنا محاسب من تلات سنين.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_s02.mp3"
+  },
+  {
+   "de": "J'ai de l'expérience dans ce domaine.",
+   "ar": "عندي خبرة في المجال ده.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_s03.mp3"
+  },
+  {
+   "de": "Je voudrais postuler pour ce travail.",
+   "ar": "عايز أقدم على الشغل ده.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_s04.mp3"
+  },
+  {
+   "de": "J'ai un entretien lundi prochain.",
+   "ar": "عندي مقابلة الاتنين الجاي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_s05.mp3"
+  },
+  {
+   "de": "Quels sont les horaires de travail ?",
+   "ar": "مواعيد الشغل إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Une lettre de motivation",
+  "de": "Bonjour, je m'appelle Ahmed. Je cherche un travail dans une société française. J'ai cinq ans d'expérience comme comptable. Je parle arabe et anglais, et j'apprends le français. Je voudrais postuler pour le poste de comptable. Voici mon CV.",
+  "ar": "أهلاً، أنا اسمي أحمد. بدور على شغل في شركة فرنساوية. عندي خمس سنين خبرة محاسب. بتكلم عربي وإنجليزي، وبتعلم فرنساوي. عايز أقدم على وظيفة المحاسب. دي سيرتي الذاتية.",
+  "notes": [
+   "un poste = وظيفة.",
+   "comme = كـ."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: بدور على شغل",
+   "answer": "je cherche un travail",
+   "hint": "Je cherche ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: عندي خبرة",
+   "answer": "j'ai de l'expérience",
+   "hint": "J'ai de l'..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: عندي مقابلة بكرة",
+   "answer": "j'ai un entretien demain",
+   "hint": "un entretien"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: أنا محاسب",
+   "answer": "je suis comptable",
+   "hint": "être + مهنة"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى l'entretien؟",
+   "options": [
+    "الشغل",
+    "المقابلة",
+    "المرتب",
+    "السيرة"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«عندي خبرة» =",
+   "options": [
+    "J'ai de l'expérience",
+    "Je suis expérience",
+    "Je cherche expérience",
+    "J'ai expérience pas"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w04.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "postuler معناها:",
+   "options": [
+    "يشتغل",
+    "يقدم على وظيفة",
+    "يستقيل",
+    "يسافر"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: بشتغل في شركة",
+   "answer": "je travaille dans une société"
+  },
+  {
+   "type": "mcq",
+   "q": "le salaire معناها:",
+   "options": [
+    "المرتب",
+    "الشغل",
+    "السيرة",
+    "الشركة"
+   ],
+   "a": 0
+  }
+ ]
+}

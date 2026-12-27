@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l14",
+ "level": "A1",
+ "num": 14,
+ "title": "أيام الأسبوع والشهور",
+ "goal": "تحدد ميعاد: يوم التلات، في يوليو، الأسبوع الجاي.",
+ "explain": [
+  {
+   "title": "أيام الأسبوع",
+   "body": "lundi، mardi، mercredi، jeudi، vendredi، samedi، dimanche.\nكلهم مذكر ومبياخدوش أداة: lundi = يوم الاتنين.\nالأسبوع بيبدأ يوم الاتنين في فرنسا."
+  },
+  {
+   "title": "الشهور",
+   "body": "janvier، février، mars، avril، mai، juin، juillet، août، septembre، octobre، novembre، décembre.\nفي يوليو = en juillet. في مارس = en mars."
+  },
+  {
+   "title": "تحديد الميعاد",
+   "body": "aujourd'hui = النهاردة.\ndemain = بكرة.\nhier = امبارح.\nla semaine prochaine = الأسبوع الجاي.\nle mois prochain = الشهر الجاي.\nlundi prochain = الاتنين الجاي."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "lundi",
+   "ar": "الاتنين",
+   "ex_de": "Lundi, je travaille.",
+   "ex_ar": "الاتنين بشتغل.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e01.mp3"
+  },
+  {
+   "de": "mardi",
+   "ar": "التلات",
+   "ex_de": "Mardi, j'ai un cours.",
+   "ex_ar": "التلات عندي درس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e02.mp3"
+  },
+  {
+   "de": "mercredi",
+   "ar": "الأربع",
+   "ex_de": "Mercredi, je suis libre.",
+   "ex_ar": "الأربع أنا فاضي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e03.mp3"
+  },
+  {
+   "de": "jeudi",
+   "ar": "الخميس",
+   "ex_de": "Jeudi, nous mangeons ensemble.",
+   "ex_ar": "الخميس بناكل مع بعض.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e04.mp3"
+  },
+  {
+   "de": "vendredi",
+   "ar": "الجمعة",
+   "ex_de": "Vendredi, c'est le week-end.",
+   "ex_ar": "الجمعة هي الويك إند.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e05.mp3"
+  },
+  {
+   "de": "samedi",
+   "ar": "السبت",
+   "ex_de": "Samedi, je vais au marché.",
+   "ex_ar": "السبت بروح السوق.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e06.mp3"
+  },
+  {
+   "de": "dimanche",
+   "ar": "الحد",
+   "ex_de": "Dimanche, je me repose.",
+   "ex_ar": "الحد برتاح.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e07.mp3"
+  },
+  {
+   "de": "la semaine",
+   "ar": "الأسبوع",
+   "ex_de": "Cette semaine, je suis occupé.",
+   "ex_ar": "الأسبوع ده أنا مشغول.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e08.mp3"
+  },
+  {
+   "de": "le mois",
+   "ar": "الشهر",
+   "ex_de": "Le mois prochain, je commence.",
+   "ex_ar": "الشهر الجاي هبدأ.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e09.mp3"
+  },
+  {
+   "de": "l'année",
+   "ar": "السنة",
+   "ex_de": "Cette année, j'apprends le français.",
+   "ex_ar": "السنة دي بتعلم فرنساوي.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Quel jour sommes-nous ?",
+   "ar": "إحنا في أنهي يوم؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_s01.mp3"
+  },
+  {
+   "de": "Aujourd'hui, c'est lundi.",
+   "ar": "النهاردة الاتنين.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_s02.mp3"
+  },
+  {
+   "de": "Mon cours est mardi et jeudi.",
+   "ar": "درسي التلات والخميس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_s03.mp3"
+  },
+  {
+   "de": "Je vais en France en juillet.",
+   "ar": "بروح فرنسا في يوليو.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_s04.mp3"
+  },
+  {
+   "de": "La semaine prochaine, je commence un nouveau travail.",
+   "ar": "الأسبوع الجاي هبدأ شغل جديد.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_s05.mp3"
+  },
+  {
+   "de": "Dimanche, je me repose.",
+   "ar": "الحد برتاح.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ma semaine",
+  "de": "Du lundi au vendredi, je travaille. Le mercredi, j'ai un cours de français le soir. Le samedi, je vais au marché avec ma femme. Le dimanche, nous visitons mes parents. En juillet, nous allons en Égypte.",
+  "ar": "من الاتنين للجمعة بشتغل. الأربع عندي درس فرنساوي بالليل. السبت بروح السوق مع مراتي. الحد بنزور أهلي. في يوليو بنروح مصر.",
+  "notes": [
+   "du ... au ... = من ... لـ ...",
+   "visiter = يزور."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: التلات",
+   "answer": "mardi",
+   "hint": "m..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: النهاردة الاتنين",
+   "answer": "aujourd'hui, c'est lundi",
+   "hint": "Aujourd'hui ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: الأسبوع الجاي",
+   "answer": "la semaine prochaine",
+   "hint": "la semaine ..."
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: في يوليو",
+   "answer": "en juillet",
+   "hint": "en + الشهر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه يوم mercredi؟",
+   "options": [
+    "التلات",
+    "الأربع",
+    "الخميس",
+    "الجمعة"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«في يوليو» =",
+   "options": [
+    "à juillet",
+    "en juillet",
+    "au juillet",
+    "le juillet"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "اليوم اللي سمعته إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w04.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "la semaine prochaine معناها:",
+   "options": [
+    "الأسبوع اللي فات",
+    "الأسبوع الجاي",
+    "الشهر الجاي",
+    "النهاردة"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: الشهر الجاي",
+   "answer": "le mois prochain"
+  },
+  {
+   "type": "mcq",
+   "q": "dimanche معناها:",
+   "options": [
+    "السبت",
+    "الحد",
+    "الجمعة",
+    "الخميس"
+   ],
+   "a": 1
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "id": "fr-a1-l27",
+ "level": "A1",
+ "num": 27,
+ "title": "الضمائر المفعولية",
+ "goal": "تقول: شفته، كلمتها، بعتلك، قلتلهم.",
+ "explain": [
+  {
+   "title": "الضمائر",
+   "body": "me = ني/لي، te = ك/لك، le = ه (مذكر)، la = ها، nous = نا، vous = كم، les = هم.\nJe le vois = شايفه.\nJe la connais = عارفها."
+  },
+  {
+   "title": "مكانها",
+   "body": "بتيجي قبل الفعل:\nJe le mange = باكله.\nمع الماضي المركب بتيجي قبل الفعل المساعد:\nJe l'ai vu = شفته.\nمع المستقبل القريب قبل المصدر:\nJe vais le faire = هعمله."
+  },
+  {
+   "title": "أمثلة مهمة",
+   "body": "Tu m'aides ? = تساعدني؟\nJe t'appelle demain = هكلمك بكرة.\nIl nous attend = مستنينا.\nJe les connais = عارفهم."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "me",
+   "ar": "ني / لي",
+   "ex_de": "Tu m'aides ?",
+   "ex_ar": "تساعدني؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w01.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e01.mp3"
+  },
+  {
+   "de": "te",
+   "ar": "ك / لك",
+   "ex_de": "Je t'appelle demain.",
+   "ex_ar": "هكلمك بكرة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w02.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e02.mp3"
+  },
+  {
+   "de": "le",
+   "ar": "ه (مذكر)",
+   "ex_de": "Je le vois.",
+   "ex_ar": "شايفه.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w03.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e03.mp3"
+  },
+  {
+   "de": "la",
+   "ar": "ها",
+   "ex_de": "Je la connais.",
+   "ex_ar": "عارفها.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w04.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e04.mp3"
+  },
+  {
+   "de": "nous",
+   "ar": "نا",
+   "ex_de": "Il nous attend.",
+   "ex_ar": "مستنينا.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w05.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e05.mp3"
+  },
+  {
+   "de": "vous",
+   "ar": "كم",
+   "ex_de": "Je vous aide.",
+   "ex_ar": "بساعدكم.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w06.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e06.mp3"
+  },
+  {
+   "de": "les",
+   "ar": "هم",
+   "ex_de": "Je les connais.",
+   "ex_ar": "عارفهم.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w07.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e07.mp3"
+  },
+  {
+   "de": "aider",
+   "ar": "يساعد",
+   "ex_de": "Tu peux m'aider ?",
+   "ex_ar": "ممكن تساعدني؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w08.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e08.mp3"
+  },
+  {
+   "de": "appeler",
+   "ar": "يكلم بالتليفون",
+   "ex_de": "Je vais t'appeler.",
+   "ex_ar": "هكلمك.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w09.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e09.mp3"
+  },
+  {
+   "de": "attendre",
+   "ar": "يستنى",
+   "ex_de": "Je t'attends devant.",
+   "ex_ar": "مستنيك برّا.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w10.mp3",
+   "ex_audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Tu m'aides, s'il te plaît ?",
+   "ar": "تساعدني لو سمحت؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_s01.mp3"
+  },
+  {
+   "de": "Je t'appelle ce soir.",
+   "ar": "هكلمك بالليل.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_s02.mp3"
+  },
+  {
+   "de": "Je le connais bien.",
+   "ar": "أنا عارفه كويس.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_s03.mp3"
+  },
+  {
+   "de": "Je l'ai vue hier.",
+   "ar": "شفتها امبارح.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_s04.mp3"
+  },
+  {
+   "de": "Il nous attend devant la gare.",
+   "ar": "مستنينا قصاد المحطة.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_s05.mp3"
+  },
+  {
+   "de": "Je vais les inviter.",
+   "ar": "هعزمهم.",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Un message",
+  "de": "Salut Ahmed, tu es libre ce soir ? Je vais au cinéma avec Sara. Tu veux venir ? Je t'attends devant le cinéma à huit heures. Appelle-moi si tu ne peux pas venir. À bientôt !",
+  "ar": "أهلاً أحمد، أنت فاضي بالليل؟ بروح السينما مع سارة. تحب تيجي؟ مستنيك قصاد السينما الساعة تمانية. كلمني لو مش هتقدر تيجي. أشوفك قريب!",
+  "notes": [
+   "appelle-moi = كلمني.",
+   "si tu ne peux pas = لو مش قادر."
+  ],
+  "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالفرنساوي: شايفه (le)",
+   "answer": "je le vois",
+   "hint": "le قبل الفعل"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: هكلمك",
+   "answer": "je vais t'appeler",
+   "hint": "te قبل المصدر"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: شفتها",
+   "answer": "je l'ai vue",
+   "hint": "l' = la قبل متحرك"
+  },
+  {
+   "prompt": "اكتب بالفرنساوي: عارفهم",
+   "answer": "je les connais",
+   "hint": "les قبل الفعل"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«بساعدكم» =",
+   "options": [
+    "Je vous aide",
+    "Je les aide",
+    "Je nous aide",
+    "Je te aide"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الضمير le بيرجع لـ:",
+   "options": [
+    "مؤنث",
+    "مذكر مفرد",
+    "جمع",
+    "المتكلم"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l27_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "مكان الضمير في الماضي المركب:",
+   "options": [
+    "بعد اسم المفعول",
+    "قبل الفعل المساعد",
+    "آخر الجملة",
+    "مش بيستخدم"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالفرنساوي: مستنيك",
+   "answer": "je t'attends"
+  },
+  {
+   "type": "mcq",
+   "q": "«هعزمهم» =",
+   "options": [
+    "Je vais les inviter",
+    "Je vais leur inviter",
+    "Je les vais inviter",
+    "Je inviter les"
+   ],
+   "a": 0
+  }
+ ]
+}
