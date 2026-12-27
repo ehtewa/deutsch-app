@@ -190,7 +190,14 @@
   {
    "type": "listen",
    "q": "الجملة اللي سمعتها معناها إيه؟",
-   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w04.mp3"
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l29_w04.mp3",
+   "options": [
+    "الشغل",
+    "المهندس",
+    "المحاسب",
+    "الخبرة"
+   ],
+   "a": 3
   },
   {
    "type": "mcq",

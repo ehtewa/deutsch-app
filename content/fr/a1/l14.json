@@ -190,7 +190,14 @@
   {
    "type": "listen",
    "q": "اليوم اللي سمعته إيه؟",
-   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w04.mp3"
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l14_w04.mp3",
+   "options": [
+    "التلات",
+    "الأربع",
+    "الخميس",
+    "الاتنين"
+   ],
+   "a": 2
   },
   {
    "type": "mcq",

@@ -146,7 +146,7 @@
   {
    "prompt": "صرّف: je ___ (être)",
    "answer": "suis",
-   "hint": "être شاذ"
+   "hint": "فعل شاذ، تصريفه مختلف"
   },
   {
    "prompt": "صرّف: tu ___ (avoir)",
@@ -190,7 +190,14 @@
   {
    "type": "listen",
    "q": "الجملة اللي سمعتها معناها إيه؟",
-   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w03.mp3"
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l07_w03.mp3",
+   "options": [
+    "جوع",
+    "تعبان",
+    "يكون",
+    "يملك / عنده"
+   ],
+   "a": 1
   },
   {
    "type": "mcq",

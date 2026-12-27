@@ -190,7 +190,14 @@
   {
    "type": "listen",
    "q": "الجملة اللي سمعتها معناها إيه؟",
-   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l17_w03.mp3"
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l17_w03.mp3",
+   "options": [
+    "ياكل",
+    "يشتغل",
+    "يسمع",
+    "يبص / يشاهد"
+   ],
+   "a": 3
   },
   {
    "type": "mcq",

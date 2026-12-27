@@ -190,7 +190,14 @@
   {
    "type": "listen",
    "q": "الجملة اللي سمعتها معناها إيه؟",
-   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l18_w03.mp3"
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l18_w03.mp3",
+   "options": [
+    "يجي",
+    "يمشي",
+    "يوصل",
+    "يروح"
+   ],
+   "a": 2
   },
   {
    "type": "mcq",

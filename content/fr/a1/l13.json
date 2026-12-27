@@ -190,7 +190,14 @@
   {
    "type": "listen",
    "q": "الوقت اللي سمعته إيه؟",
-   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l13_w07.mp3"
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l13_w07.mp3",
+   "options": [
+    "الساعة (الوقت)",
+    "الضهر",
+    "نص الليل",
+    "وربع"
+   ],
+   "a": 3
   },
   {
    "type": "mcq",

@@ -190,7 +190,14 @@
   {
    "type": "listen",
    "q": "الجملة اللي سمعتها معناها إيه؟",
-   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l15_w05.mp3"
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l15_w05.mp3",
+   "options": [
+    "الأتوبيس",
+    "يعمل السوق",
+    "ياخد / يركب",
+    "يعمل"
+   ],
+   "a": 1
   },
   {
    "type": "mcq",

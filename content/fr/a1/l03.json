@@ -190,7 +190,14 @@
   {
    "type": "listen",
    "q": "الرقم اللي سمعته إيه؟",
-   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l03_w07.mp3"
+   "audio": "https://raw.githubusercontent.com/ehtewa/deutsch-app/main/assets/audio/fr/a1/l03_w07.mp3",
+   "options": [
+    "اتنين",
+    "حداشر",
+    "صفر",
+    "واحد"
+   ],
+   "a": 1
   },
   {
    "type": "mcq",
