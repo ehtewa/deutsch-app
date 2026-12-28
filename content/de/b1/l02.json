@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l02",
+ "level": "B1",
+ "num": 2,
+ "title": "المجهول في كل الأزمنة",
+ "goal": "تقول: بيتبني، اتبنى، واتبنى خلاص.",
+ "explain": [
+  {
+   "title": "المضارع والماضي",
+   "body": "المضارع: werden + اسم المفعول.\nDas Haus wird gebaut = البيت بيتبني.\nالماضي: wurde + اسم المفعول.\nDas Haus wurde 1990 gebaut = البيت اتبنى سنة ١٩٩٠."
+  },
+  {
+   "title": "الماضي التام",
+   "body": "sein + اسم المفعول + worden.\nDas Haus ist gebaut worden = البيت اتبنى (خلاص).\nDie Arbeit ist gemacht worden = الشغل اتعمل.\nخد بالك: worden مش geworden."
+  },
+  {
+   "title": "مع الأفعال المساعدة",
+   "body": "Modalverb + اسم المفعول + werden.\nDas Haus muss gebaut werden = البيت لازم يتبني.\nDie Arbeit kann morgen gemacht werden = الشغل ينفع يتعمل بكرة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "gebaut werden",
+   "ar": "يتبني",
+   "ex_de": "Das Haus wird gebaut.",
+   "ex_ar": "البيت بيتبني.",
+   "audio": "de/b1/l02_w01.mp3",
+   "ex_audio": "de/b1/l02_e01.mp3"
+  },
+  {
+   "de": "wurde",
+   "ar": "اتعمل (ماضي مجهول)",
+   "ex_de": "Das Haus wurde 1990 gebaut.",
+   "ex_ar": "البيت اتبنى سنة ١٩٩٠.",
+   "audio": "de/b1/l02_w02.mp3",
+   "ex_audio": "de/b1/l02_e02.mp3"
+  },
+  {
+   "de": "worden",
+   "ar": "بقى (في الماضي التام)",
+   "ex_de": "Das Haus ist gebaut worden.",
+   "ex_ar": "البيت اتبنى خلاص.",
+   "audio": "de/b1/l02_w03.mp3",
+   "ex_audio": "de/b1/l02_e03.mp3"
+  },
+  {
+   "de": "reparieren",
+   "ar": "يصلح",
+   "ex_de": "Das Auto wird repariert.",
+   "ex_ar": "العربية بتتصلح.",
+   "audio": "de/b1/l02_w04.mp3",
+   "ex_audio": "de/b1/l02_e04.mp3"
+  },
+  {
+   "de": "erklären",
+   "ar": "يشرح",
+   "ex_de": "Das wird später erklärt.",
+   "ex_ar": "ده هيتشرح بعدين.",
+   "audio": "de/b1/l02_w05.mp3",
+   "ex_audio": "de/b1/l02_e05.mp3"
+  },
+  {
+   "de": "verkaufen",
+   "ar": "يبيع",
+   "ex_de": "Das Auto wurde verkauft.",
+   "ex_ar": "العربية اتباعت.",
+   "audio": "de/b1/l02_w06.mp3",
+   "ex_audio": "de/b1/l02_e06.mp3"
+  },
+  {
+   "de": "die Firma",
+   "ar": "الشركة",
+   "ex_de": "Die Firma wurde 2005 gegründet.",
+   "ex_ar": "الشركة اتأسست سنة ٢٠٠٥.",
+   "audio": "de/b1/l02_w07.mp3",
+   "ex_audio": "de/b1/l02_e07.mp3"
+  },
+  {
+   "de": "gründen",
+   "ar": "يؤسس",
+   "ex_de": "Er hat eine Firma gegründet.",
+   "ex_ar": "هو أسس شركة.",
+   "audio": "de/b1/l02_w08.mp3",
+   "ex_audio": "de/b1/l02_e08.mp3"
+  },
+  {
+   "de": "die Straße",
+   "ar": "الشارع",
+   "ex_de": "Die Straße wird repariert.",
+   "ex_ar": "الشارع بيتصلح.",
+   "audio": "de/b1/l02_w09.mp3",
+   "ex_audio": "de/b1/l02_e09.mp3"
+  },
+  {
+   "de": "morgen",
+   "ar": "بكرة",
+   "ex_de": "Morgen wird gearbeitet.",
+   "ex_ar": "بكرة فيه شغل.",
+   "audio": "de/b1/l02_w10.mp3",
+   "ex_audio": "de/b1/l02_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Das Haus wird gebaut.",
+   "ar": "البيت بيتبني.",
+   "audio": "de/b1/l02_s01.mp3"
+  },
+  {
+   "de": "Das Haus wurde 1990 gebaut.",
+   "ar": "البيت اتبنى سنة ١٩٩٠.",
+   "audio": "de/b1/l02_s02.mp3"
+  },
+  {
+   "de": "Das Haus ist gebaut worden.",
+   "ar": "البيت اتبنى خلاص.",
+   "audio": "de/b1/l02_s03.mp3"
+  },
+  {
+   "de": "Das Auto muss repariert werden.",
+   "ar": "العربية لازم تتصلح.",
+   "audio": "de/b1/l02_s04.mp3"
+  },
+  {
+   "de": "Die Firma wurde 2005 gegründet.",
+   "ar": "الشركة اتأسست سنة ٢٠٠٥.",
+   "audio": "de/b1/l02_s05.mp3"
+  },
+  {
+   "de": "Hier wird nicht geraucht.",
+   "ar": "هنا مفيش تدخين.",
+   "audio": "de/b1/l02_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Eine neue Schule",
+  "de": "In meinem Viertel wird eine neue Schule gebaut. Sie wurde letztes Jahr geplant und jetzt wird jeden Tag gearbeitet. Die Schule soll im September fertig sein. Die alten Klassenräume wurden schon renoviert. Die neuen Bücher sind bestellt worden. Alle Eltern freuen sich.",
+  "ar": "في حيّي بيتبني مدرسة جديدة. اتخططت السنة اللي فاتت ودلوقتي فيه شغل كل يوم. المفروض المدرسة تخلص في سبتمبر. الفصول القديمة اتجددت خلاص. الكتب الجديدة اتطلبت. كل الأهل مبسوطين.",
+  "notes": [
+   "das Viertel = الحي.",
+   "planen = يخطط.",
+   "fertig sein = يخلص."
+  ],
+  "audio": "de/b1/l02_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: البيت بيتبني",
+   "answer": "Das Haus wird gebaut",
+   "hint": "wird + gebaut"
+  },
+  {
+   "prompt": "اكتب بالألماني: البيت اتبنى سنة ١٩٩٠",
+   "answer": "Das Haus wurde 1990 gebaut",
+   "hint": "wurde + gebaut"
+  },
+  {
+   "prompt": "اكتب بالألماني: العربية لازم تتصلح",
+   "answer": "Das Auto muss repariert werden",
+   "hint": "muss ... werden"
+  },
+  {
+   "prompt": "كمّل: Das Haus ist gebaut ___.",
+   "answer": "worden",
+   "hint": "مش geworden"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "المجهول في الماضي =",
+   "options": [
+    "wurde + اسم المفعول",
+    "wird + اسم المفعول",
+    "war + المصدر",
+    "hat + اسم المفعول"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«البيت اتبنى خلاص» =",
+   "options": [
+    "Das Haus ist gebaut worden",
+    "Das Haus ist gebaut geworden",
+    "Das Haus wurde gebaut worden",
+    "Das Haus wird gebaut"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l02_w04.mp3",
+   "options": [
+    "اتعمل (ماضي مجهول)",
+    "بقى (في الماضي التام)",
+    "يصلح",
+    "يتبني"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«العربية لازم تتصلح» =",
+   "options": [
+    "Das Auto muss repariert werden",
+    "Das Auto muss reparieren",
+    "Das Auto wird reparieren müssen",
+    "Das Auto muss repariert sein"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: الشركة اتأسست سنة ٢٠٠٥",
+   "answer": "Die Firma wurde 2005 gegründet"
+  },
+  {
+   "type": "mcq",
+   "q": "في المجهول مع الفعل المساعد، اسم المفعول بييجي معاه:",
+   "options": [
+    "werden",
+    "worden",
+    "geworden",
+    "wurde"
+   ],
+   "a": 0
+  }
+ ]
+}

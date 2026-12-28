@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l06",
+ "level": "B1",
+ "num": 6,
+ "title": "أفعال مع حروف جر: darauf و worauf",
+ "goal": "تربط الفعل بالحرف الصح، وتقول «عليه» و«على إيه».",
+ "explain": [
+  {
+   "title": "الضمائر الظرفية",
+   "body": "لو الحرف بيرجع لحاجة مش شخص، بنستخدم da + حرف:\ndarauf = عليه / على ده.\ndarüber = عنه.\ndamit = بيه.\ndavon = منه.\nIch warte darauf = مستنيه (على ده).\nIch freue mich darauf = مبسوط له."
+  },
+  {
+   "title": "في السؤال",
+   "body": "بنستخدم wo + حرف:\nWorauf wartest du? = بتستنى إيه؟\nWorüber sprichst du? = بتتكلم عن إيه؟\nWomit fährst du? = بتروح بإيه؟\nومع الأشخاص: auf wen? / über wen? / mit wem?"
+  },
+  {
+   "title": "أفعال شائعة",
+   "body": "warten auf = يستنى.\nsich freuen auf = مبسوط لحاجة جاية.\nsich freuen über = مبسوط من حاجة حصلت.\nsich erinnern an = يفتكر.\nsich beschweren über = يشتكي من.\nabhängen von = يعتمد على.\ndenken an = يفكر في."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "darauf",
+   "ar": "عليه / على ده",
+   "ex_de": "Ich warte darauf.",
+   "ex_ar": "مستنيه.",
+   "audio": "de/b1/l06_w01.mp3",
+   "ex_audio": "de/b1/l06_e01.mp3"
+  },
+  {
+   "de": "worauf",
+   "ar": "على إيه",
+   "ex_de": "Worauf wartest du?",
+   "ex_ar": "بتستنى إيه؟",
+   "audio": "de/b1/l06_w02.mp3",
+   "ex_audio": "de/b1/l06_e02.mp3"
+  },
+  {
+   "de": "darüber",
+   "ar": "عنه",
+   "ex_de": "Wir sprechen darüber.",
+   "ex_ar": "بنتكلم عنه.",
+   "audio": "de/b1/l06_w03.mp3",
+   "ex_audio": "de/b1/l06_e03.mp3"
+  },
+  {
+   "de": "worüber",
+   "ar": "عن إيه",
+   "ex_de": "Worüber sprichst du?",
+   "ex_ar": "بتتكلم عن إيه؟",
+   "audio": "de/b1/l06_w04.mp3",
+   "ex_audio": "de/b1/l06_e04.mp3"
+  },
+  {
+   "de": "sich erinnern an",
+   "ar": "يفتكر",
+   "ex_de": "Ich erinnere mich an den Tag.",
+   "ex_ar": "فاكر اليوم ده.",
+   "audio": "de/b1/l06_w05.mp3",
+   "ex_audio": "de/b1/l06_e05.mp3"
+  },
+  {
+   "de": "sich beschweren über",
+   "ar": "يشتكي من",
+   "ex_de": "Ich beschwere mich über den Lärm.",
+   "ex_ar": "بشتكي من الضوضاء.",
+   "audio": "de/b1/l06_w06.mp3",
+   "ex_audio": "de/b1/l06_e06.mp3"
+  },
+  {
+   "de": "abhängen von",
+   "ar": "يعتمد على",
+   "ex_de": "Das hängt vom Wetter ab.",
+   "ex_ar": "ده بيعتمد على الجو.",
+   "audio": "de/b1/l06_w07.mp3",
+   "ex_audio": "de/b1/l06_e07.mp3"
+  },
+  {
+   "de": "das Wetter",
+   "ar": "الجو",
+   "ex_de": "Das Wetter ist gut.",
+   "ex_ar": "الجو حلو.",
+   "audio": "de/b1/l06_w08.mp3",
+   "ex_audio": "de/b1/l06_e08.mp3"
+  },
+  {
+   "de": "der Lärm",
+   "ar": "الضوضاء",
+   "ex_de": "Der Lärm ist schlimm.",
+   "ex_ar": "الضوضاء وحشة.",
+   "audio": "de/b1/l06_w09.mp3",
+   "ex_audio": "de/b1/l06_e09.mp3"
+  },
+  {
+   "de": "der Tag",
+   "ar": "اليوم",
+   "ex_de": "Der Tag war lang.",
+   "ex_ar": "اليوم كان طويل.",
+   "audio": "de/b1/l06_w10.mp3",
+   "ex_audio": "de/b1/l06_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich warte darauf.",
+   "ar": "مستنيه.",
+   "audio": "de/b1/l06_s01.mp3"
+  },
+  {
+   "de": "Worauf wartest du?",
+   "ar": "بتستنى إيه؟",
+   "audio": "de/b1/l06_s02.mp3"
+  },
+  {
+   "de": "Wir sprechen darüber.",
+   "ar": "بنتكلم عنه.",
+   "audio": "de/b1/l06_s03.mp3"
+  },
+  {
+   "de": "Ich erinnere mich an den Tag.",
+   "ar": "فاكر اليوم ده.",
+   "audio": "de/b1/l06_s04.mp3"
+  },
+  {
+   "de": "Das hängt vom Wetter ab.",
+   "ar": "ده بيعتمد على الجو.",
+   "audio": "de/b1/l06_s05.mp3"
+  },
+  {
+   "de": "Ich beschwere mich über den Lärm.",
+   "ar": "بشتكي من الضوضاء.",
+   "audio": "de/b1/l06_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ein Gespräch",
+  "de": "Worauf freust du dich? Ich freue mich auf den Urlaub. Worüber hast du dich geärgert? Ich habe mich über den Zug geärgert. Erinnert du dich an unseren ersten Tag? Ja, ich erinnere mich gut daran. Es hängt davon ab, ob ich Zeit habe.",
+  "ar": "مبسوط لإيه؟ مبسوط للإجازة. اتضايقت من إيه؟ اتضايقت من القطر. فاكر أول يوم لينا؟ أيوه، فاكره كويس. ده بيعتمد على إذا كان عندي وقت.",
+  "notes": [
+   "sich ärgern über = يتضايق من.",
+   "daran = على ده / بيه.",
+   "davon = منه."
+  ],
+  "audio": "de/b1/l06_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: بتستنى إيه؟",
+   "answer": "Worauf wartest du",
+   "hint": "worauf"
+  },
+  {
+   "prompt": "اكتب بالألماني: بنتكلم عنه",
+   "answer": "Wir sprechen darüber",
+   "hint": "darüber"
+  },
+  {
+   "prompt": "اكتب بالألماني: ده بيعتمد على الجو",
+   "answer": "Das hängt vom Wetter ab",
+   "hint": "abhängen von"
+  },
+  {
+   "prompt": "اكتب بالألماني: فاكر اليوم ده",
+   "answer": "Ich erinnere mich an den Tag",
+   "hint": "sich erinnern an"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«بتستنى إيه؟» =",
+   "options": [
+    "Worauf wartest du?",
+    "Auf was wartest du?",
+    "Wofür wartest du?",
+    "Woran wartest du?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "sich erinnern بياخد حرف:",
+   "options": [
+    "an",
+    "auf",
+    "über",
+    "von"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l06_w03.mp3",
+   "options": [
+    "على إيه",
+    "عن إيه",
+    "عنه",
+    "عليه / على ده"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«عنه» (لحاجة) =",
+   "options": [
+    "darüber",
+    "über ihn",
+    "worüber",
+    "darauf"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: بشتكي من الضوضاء",
+   "answer": "Ich beschwere mich über den Lärm"
+  },
+  {
+   "type": "mcq",
+   "q": "«abhängen von» معناها:",
+   "options": [
+    "يعتمد على",
+    "يستنى",
+    "يفتكر",
+    "يشتكي من"
+   ],
+   "a": 0
+  }
+ ]
+}

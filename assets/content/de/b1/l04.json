@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l04",
+ "level": "B1",
+ "num": 4,
+ "title": "التضاد والتنظيم: allerdings و dennoch",
+ "goal": "تنظم كلامك: من ناحية، لكن مع ذلك، والحقيقة إن.",
+ "explain": [
+  {
+   "title": "allerdings = الحقيقة إن / لكن",
+   "body": "بتحط تحفظ أو استدراك.\nDas Hotel ist schön, allerdings teuer = الفندق حلو، الحقيقة إنه غالي.\nIch komme, allerdings etwas später = هاجي، بس متأخر شوية."
+  },
+  {
+   "title": "dennoch = ومع ذلك",
+   "body": "زي trotzdem، بس أكتر رسمية.\nEs war spät, dennoch bin ich gegangen = كان الوقت متأخر، ومع ذلك رحت.\nبعدها الفعل + الفاعل."
+  },
+  {
+   "title": "einerseits ... andererseits",
+   "body": "من ناحية ... ومن ناحية تانية.\nEinerseits ist die Wohnung schön, andererseits ist sie teuer = من ناحية الشقة حلوة، ومن ناحية تانية غالية.\nوأيضًا: zwar ... aber = صحيح إن ... لكن.\nZwar ist es teuer, aber es ist gut = صحيح إنه غالي، لكنه كويس."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "allerdings",
+   "ar": "الحقيقة إن / لكن",
+   "ex_de": "Das Hotel ist schön, allerdings teuer.",
+   "ex_ar": "الفندق حلو، الحقيقة إنه غالي.",
+   "audio": "de/b1/l04_w01.mp3",
+   "ex_audio": "de/b1/l04_e01.mp3"
+  },
+  {
+   "de": "dennoch",
+   "ar": "ومع ذلك",
+   "ex_de": "Es war spät, dennoch bin ich gegangen.",
+   "ex_ar": "كان الوقت متأخر، ومع ذلك رحت.",
+   "audio": "de/b1/l04_w02.mp3",
+   "ex_audio": "de/b1/l04_e02.mp3"
+  },
+  {
+   "de": "einerseits",
+   "ar": "من ناحية",
+   "ex_de": "Einerseits ist es gut.",
+   "ex_ar": "من ناحية هو كويس.",
+   "audio": "de/b1/l04_w03.mp3",
+   "ex_audio": "de/b1/l04_e03.mp3"
+  },
+  {
+   "de": "andererseits",
+   "ar": "ومن ناحية تانية",
+   "ex_de": "Andererseits ist es teuer.",
+   "ex_ar": "ومن ناحية تانية غالي.",
+   "audio": "de/b1/l04_w04.mp3",
+   "ex_audio": "de/b1/l04_e04.mp3"
+  },
+  {
+   "de": "zwar ... aber",
+   "ar": "صحيح إن ... لكن",
+   "ex_de": "Zwar ist es teuer, aber es ist gut.",
+   "ex_ar": "صحيح إنه غالي، لكنه كويس.",
+   "audio": "de/b1/l04_w05.mp3",
+   "ex_audio": "de/b1/l04_e05.mp3"
+  },
+  {
+   "de": "trotzdem",
+   "ar": "ومع ذلك",
+   "ex_de": "Es regnet, trotzdem gehe ich.",
+   "ex_ar": "بتمطر، ومع ذلك بخروج.",
+   "audio": "de/b1/l04_w06.mp3",
+   "ex_audio": "de/b1/l04_e06.mp3"
+  },
+  {
+   "de": "der Vorteil",
+   "ar": "الميزة",
+   "ex_de": "Der Vorteil ist der Preis.",
+   "ex_ar": "الميزة هي السعر.",
+   "audio": "de/b1/l04_w07.mp3",
+   "ex_audio": "de/b1/l04_e07.mp3"
+  },
+  {
+   "de": "der Nachteil",
+   "ar": "العيب",
+   "ex_de": "Der Nachteil ist die Lage.",
+   "ex_ar": "العيب هو المكان.",
+   "audio": "de/b1/l04_w08.mp3",
+   "ex_audio": "de/b1/l04_e08.mp3"
+  },
+  {
+   "de": "die Lage",
+   "ar": "الموقع",
+   "ex_de": "Die Lage ist gut.",
+   "ex_ar": "الموقع كويس.",
+   "audio": "de/b1/l04_w09.mp3",
+   "ex_audio": "de/b1/l04_e09.mp3"
+  },
+  {
+   "de": "der Preis",
+   "ar": "السعر",
+   "ex_de": "Der Preis ist hoch.",
+   "ex_ar": "السعر عالي.",
+   "audio": "de/b1/l04_w10.mp3",
+   "ex_audio": "de/b1/l04_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Das Hotel ist schön, allerdings teuer.",
+   "ar": "الفندق حلو، الحقيقة إنه غالي.",
+   "audio": "de/b1/l04_s01.mp3"
+  },
+  {
+   "de": "Es war spät, dennoch bin ich gegangen.",
+   "ar": "كان الوقت متأخر، ومع ذلك رحت.",
+   "audio": "de/b1/l04_s02.mp3"
+  },
+  {
+   "de": "Einerseits ist die Wohnung schön, andererseits ist sie teuer.",
+   "ar": "من ناحية الشقة حلوة، ومن ناحية تانية غالية.",
+   "audio": "de/b1/l04_s03.mp3"
+  },
+  {
+   "de": "Zwar ist es teuer, aber es ist gut.",
+   "ar": "صحيح إنه غالي، لكنه كويس.",
+   "audio": "de/b1/l04_s04.mp3"
+  },
+  {
+   "de": "Der Vorteil ist der Preis, der Nachteil ist die Lage.",
+   "ar": "الميزة السعر، والعيب الموقع.",
+   "audio": "de/b1/l04_s05.mp3"
+  },
+  {
+   "de": "Ich komme, allerdings etwas später.",
+   "ar": "هاجي، بس متأخر شوية.",
+   "audio": "de/b1/l04_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Eine Entscheidung",
+  "de": "Ich habe zwei Angebote. Das erste ist billiger, allerdings ist die Lage schlecht. Das zweite ist teurer, dennoch möchte ich es nehmen. Einerseits ist der Preis wichtig, andererseits ist die Zeit auch wichtig. Zwar kostet das zweite mehr, aber ich spare viel Zeit.",
+  "ar": "عندي عرضين. الأول أرخص، الحقيقة إن المكان وحش. التاني أغلى، ومع ذلك عايز آخده. من ناحية السعر مهم، ومن ناحية تانية الوقت كمان مهم. صحيح إن التاني بيكلف أكتر، لكن بوفّر وقت كتير.",
+  "notes": [
+   "das Angebot = العرض.",
+   "sparen = يوفر.",
+   "schlecht = وحش."
+  ],
+  "audio": "de/b1/l04_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: الفندق حلو، الحقيقة إنه غالي",
+   "answer": "Das Hotel ist schön, allerdings teuer",
+   "hint": "allerdings"
+  },
+  {
+   "prompt": "اكتب بالألماني: صحيح إنه غالي، لكنه كويس",
+   "answer": "Zwar ist es teuer, aber es ist gut",
+   "hint": "zwar ... aber"
+  },
+  {
+   "prompt": "اكتب بالألماني: من ناحية ... ومن ناحية تانية",
+   "answer": "einerseits ... andererseits",
+   "hint": "الرابطان"
+  },
+  {
+   "prompt": "اكتب بالألماني: الميزة هي السعر",
+   "answer": "Der Vorteil ist der Preis",
+   "hint": "der Vorteil"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«ومع ذلك» بأسلوب رسمي =",
+   "options": [
+    "dennoch",
+    "deshalb",
+    "außerdem",
+    "zuerst"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«zwar ... aber» معناها:",
+   "options": [
+    "صحيح إن ... لكن",
+    "يا إما ... يا إما",
+    "مش بس ... لكن كمان",
+    "لا ... ولا"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l04_w07.mp3",
+   "options": [
+    "الميزة",
+    "الحقيقة إن / لكن",
+    "ومع ذلك",
+    "من ناحية"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "بعد dennoch الترتيب:",
+   "options": [
+    "فعل + فاعل",
+    "فاعل + فعل",
+    "فعل في الآخر",
+    "مفيش قاعدة"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: العيب هو الموقع",
+   "answer": "Der Nachteil ist die Lage"
+  },
+  {
+   "type": "mcq",
+   "q": "«allerdings» بتستخدم عشان:",
+   "options": [
+    "تحط استدراك أو تحفظ",
+    "تأكد الكلام",
+    "تسأل سؤال",
+    "تنفي الجملة"
+   ],
+   "a": 0
+  }
+ ]
+}

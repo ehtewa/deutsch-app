@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l07",
+ "level": "B1",
+ "num": 7,
+ "title": "المصدر بـ zu و dass",
+ "goal": "تقول: أتمنى إني أخلص، وقررت أبدأ.",
+ "explain": [
+  {
+   "title": "zu + المصدر",
+   "body": "بعد أفعال زي hoffen، versuchen، vergessen، anfangen، planen.\nIch hoffe, dich bald zu sehen = أتمنى أشوفك قريب.\nIch versuche, mehr zu lernen = بحاول أتعلم أكتر.\nIch habe vergessen, ihn anzurufen = نسيت أكلمه."
+  },
+  {
+   "title": "dass بدل zu",
+   "body": "لو الفاعل مختلف، لازم dass.\nIch hoffe, dass du kommst = أتمنى إنك تيجي.\nIch hoffe, zu kommen = أتمنى إني أجي (نفس الفاعل)."
+  },
+  {
+   "title": "أفعال مهمة",
+   "body": "anfangen = يبدأ.\naufhören = يبطل.\nversuchen = يحاول.\nvergessen = ينسى.\nplanen = يخطط.\nEs ist wichtig, jeden Tag zu üben = مهم تتمرن كل يوم.\nEs ist schwer, Deutsch zu lernen = صعب تتعلم ألماني."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "hoffen",
+   "ar": "يتمنى",
+   "ex_de": "Ich hoffe, dich zu sehen.",
+   "ex_ar": "أتمنى أشوفك.",
+   "audio": "de/b1/l07_w01.mp3",
+   "ex_audio": "de/b1/l07_e01.mp3"
+  },
+  {
+   "de": "versuchen",
+   "ar": "يحاول",
+   "ex_de": "Ich versuche, mehr zu lernen.",
+   "ex_ar": "بحاول أتعلم أكتر.",
+   "audio": "de/b1/l07_w02.mp3",
+   "ex_audio": "de/b1/l07_e02.mp3"
+  },
+  {
+   "de": "vergessen",
+   "ar": "ينسى",
+   "ex_de": "Ich habe vergessen, ihn anzurufen.",
+   "ex_ar": "نسيت أكلمه.",
+   "audio": "de/b1/l07_w03.mp3",
+   "ex_audio": "de/b1/l07_e03.mp3"
+  },
+  {
+   "de": "anfangen",
+   "ar": "يبدأ",
+   "ex_de": "Ich fange an, Deutsch zu lernen.",
+   "ex_ar": "بدأت أتعلم ألماني.",
+   "audio": "de/b1/l07_w04.mp3",
+   "ex_audio": "de/b1/l07_e04.mp3"
+  },
+  {
+   "de": "aufhören",
+   "ar": "يبطل",
+   "ex_de": "Ich höre auf, zu rauchen.",
+   "ex_ar": "بطّلت أدخن.",
+   "audio": "de/b1/l07_w05.mp3",
+   "ex_audio": "de/b1/l07_e05.mp3"
+  },
+  {
+   "de": "planen",
+   "ar": "يخطط",
+   "ex_de": "Ich plane, nach Berlin zu fahren.",
+   "ex_ar": "بخطط أسافر برلين.",
+   "audio": "de/b1/l07_w06.mp3",
+   "ex_audio": "de/b1/l07_e06.mp3"
+  },
+  {
+   "de": "wichtig",
+   "ar": "مهم",
+   "ex_de": "Es ist wichtig, jeden Tag zu üben.",
+   "ex_ar": "مهم تتمرن كل يوم.",
+   "audio": "de/b1/l07_w07.mp3",
+   "ex_audio": "de/b1/l07_e07.mp3"
+  },
+  {
+   "de": "schwer",
+   "ar": "صعب",
+   "ex_de": "Es ist schwer, das zu verstehen.",
+   "ex_ar": "صعب تفهم ده.",
+   "audio": "de/b1/l07_w08.mp3",
+   "ex_audio": "de/b1/l07_e08.mp3"
+  },
+  {
+   "de": "bald",
+   "ar": "قريب",
+   "ex_de": "Ich komme bald.",
+   "ex_ar": "هاجي قريب.",
+   "audio": "de/b1/l07_w09.mp3",
+   "ex_audio": "de/b1/l07_e09.mp3"
+  },
+  {
+   "de": "die Übung",
+   "ar": "التمرين",
+   "ex_de": "Die Übung ist wichtig.",
+   "ex_ar": "التمرين مهم.",
+   "audio": "de/b1/l07_w10.mp3",
+   "ex_audio": "de/b1/l07_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich hoffe, dich bald zu sehen.",
+   "ar": "أتمنى أشوفك قريب.",
+   "audio": "de/b1/l07_s01.mp3"
+  },
+  {
+   "de": "Ich versuche, mehr zu lernen.",
+   "ar": "بحاول أتعلم أكتر.",
+   "audio": "de/b1/l07_s02.mp3"
+  },
+  {
+   "de": "Ich habe vergessen, ihn anzurufen.",
+   "ar": "نسيت أكلمه.",
+   "audio": "de/b1/l07_s03.mp3"
+  },
+  {
+   "de": "Es ist wichtig, jeden Tag zu üben.",
+   "ar": "مهم تتمرن كل يوم.",
+   "audio": "de/b1/l07_s04.mp3"
+  },
+  {
+   "de": "Ich plane, nach Berlin zu fahren.",
+   "ar": "بخطط أسافر برلين.",
+   "audio": "de/b1/l07_s05.mp3"
+  },
+  {
+   "de": "Ich hoffe, dass du kommst.",
+   "ar": "أتمنى إنك تيجي.",
+   "audio": "de/b1/l07_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Meine Pläne",
+  "de": "Ich habe angefangen, jeden Tag Deutsch zu lernen. Ich versuche, mindestens eine Stunde zu üben. Es ist nicht leicht, aber es ist wichtig. Ich plane, im Sommer die B1-Prüfung zu machen. Ich hoffe, dass ich sie bestehe. Ich habe vergessen, das Buch zu kaufen.",
+  "ar": "بدأت أتعلم ألماني كل يوم. بحاول أتمرن ساعة على الأقل. مش سهل، بس مهم. بخطط أعمل امتحان B1 في الصيف. أتمنى إني أعديه. نسيت أشتري الكتاب.",
+  "notes": [
+   "mindestens = على الأقل.",
+   "leicht = سهل.",
+   "bestehen = يعدي (امتحان)."
+  ],
+  "audio": "de/b1/l07_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: أتمنى أشوفك قريب",
+   "answer": "Ich hoffe, dich bald zu sehen",
+   "hint": "zu sehen"
+  },
+  {
+   "prompt": "اكتب بالألماني: مهم تتمرن كل يوم",
+   "answer": "Es ist wichtig, jeden Tag zu üben",
+   "hint": "zu üben"
+  },
+  {
+   "prompt": "اكتب بالألماني: بحاول أتعلم أكتر",
+   "answer": "Ich versuche, mehr zu lernen",
+   "hint": "zu lernen"
+  },
+  {
+   "prompt": "اكتب بالألماني: نسيت أشتري الكتاب",
+   "answer": "Ich habe vergessen, das Buch zu kaufen",
+   "hint": "zu kaufen"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«أتمنى أشوفك» =",
+   "options": [
+    "Ich hoffe, dich zu sehen",
+    "Ich hoffe, dich sehen",
+    "Ich hoffe zu dich sehen",
+    "Ich hoffe, dass dich sehen"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "لو الفاعل مختلف بنستخدم:",
+   "options": [
+    "dass",
+    "zu",
+    "um zu",
+    "damit"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l07_w06.mp3",
+   "options": [
+    "ينسى",
+    "يخطط",
+    "يتمنى",
+    "يحاول"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«Es ist wichtig, jeden Tag zu üben» معناها:",
+   "options": [
+    "مهم تتمرن كل يوم",
+    "التمرين صعب",
+    "مش مهم تتمرن",
+    "مفيش تمرين"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: بخطط أسافر برلين",
+   "answer": "Ich plane, nach Berlin zu fahren"
+  },
+  {
+   "type": "mcq",
+   "q": "«aufhören» معناها:",
+   "options": [
+    "يبطل",
+    "يبدأ",
+    "ينسى",
+    "يحاول"
+   ],
+   "a": 0
+  }
+ ]
+}

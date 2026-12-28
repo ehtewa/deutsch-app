@@ -31,9 +31,11 @@ flutter:
     - assets/content/fr/a1/
     - assets/content/de/a1/
     - assets/content/de/a2/
+    - assets/content/de/b1/
     - assets/audio/fr/a1/
     - assets/audio/de/a1/
     - assets/audio/de/a2/
+    - assets/audio/de/b1/
   fonts:
     - family: Cairo
       fonts:

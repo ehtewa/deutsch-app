@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l08",
+ "level": "B1",
+ "num": 8,
+ "title": "الكلام المنقول: Konjunktiv I",
+ "goal": "تنقل كلام حد تاني: هو قال إنه جاي.",
+ "explain": [
+  {
+   "title": "الفكرة",
+   "body": "لما تنقل كلام حد، بتستخدم Konjunktiv I عشان توضح إن ده كلامه مش كلامك.\nEr sagt, er komme morgen = بيقول إنه جاي بكرة.\nSie sagt, sie habe keine Zeit = بتقول إن مفيش عندها وقت."
+  },
+  {
+   "title": "التكوين",
+   "body": "من جذر المصدر + النهاية:\nkommen → er komme، sie komme.\nhaben → er habe.\nsein → er sei.\nwerden → er werde.\nخد بالك: sein و haben شكلهم مميز، والأفعال العادية بتشبه المضارع فبنستخدم würde لو مش واضح."
+  },
+  {
+   "title": "في الاستخدام العملي",
+   "body": "في الكلام اليومي كتير بيستخدموا dass + مؤشر: Er hat gesagt, dass er kommt.\nKonjunktiv I أكتر في الأخبار والتقارير:\nDer Minister sagte, die Lage sei schwierig = الوزير قال إن الموقف صعب."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "er komme",
+   "ar": "إنه جاي (منقول)",
+   "ex_de": "Er sagt, er komme morgen.",
+   "ex_ar": "بيقول إنه جاي بكرة.",
+   "audio": "de/b1/l08_w01.mp3",
+   "ex_audio": "de/b1/l08_e01.mp3"
+  },
+  {
+   "de": "er habe",
+   "ar": "إن عنده (منقول)",
+   "ex_de": "Sie sagt, sie habe Zeit.",
+   "ex_ar": "بتقول إن عندها وقت.",
+   "audio": "de/b1/l08_w02.mp3",
+   "ex_audio": "de/b1/l08_e02.mp3"
+  },
+  {
+   "de": "er sei",
+   "ar": "إنه (منقول)",
+   "ex_de": "Er sagt, er sei krank.",
+   "ex_ar": "بيقول إنه عيان.",
+   "audio": "de/b1/l08_w03.mp3",
+   "ex_audio": "de/b1/l08_e03.mp3"
+  },
+  {
+   "de": "er werde",
+   "ar": "إنه هيعمل (منقول)",
+   "ex_de": "Er sagt, er werde kommen.",
+   "ex_ar": "بيقول إنه هييجي.",
+   "audio": "de/b1/l08_w04.mp3",
+   "ex_audio": "de/b1/l08_e04.mp3"
+  },
+  {
+   "de": "sagen",
+   "ar": "يقول",
+   "ex_de": "Er sagt, ...",
+   "ex_ar": "هو بيقول...",
+   "audio": "de/b1/l08_w05.mp3",
+   "ex_audio": "de/b1/l08_e05.mp3"
+  },
+  {
+   "de": "die Lage",
+   "ar": "الموقف / الحالة",
+   "ex_de": "Die Lage ist schwierig.",
+   "ex_ar": "الموقف صعب.",
+   "audio": "de/b1/l08_w06.mp3",
+   "ex_audio": "de/b1/l08_e06.mp3"
+  },
+  {
+   "de": "schwierig",
+   "ar": "صعب",
+   "ex_de": "Das ist schwierig.",
+   "ex_ar": "ده صعب.",
+   "audio": "de/b1/l08_w07.mp3",
+   "ex_audio": "de/b1/l08_e07.mp3"
+  },
+  {
+   "de": "der Minister",
+   "ar": "الوزير",
+   "ex_de": "Der Minister sagt, ...",
+   "ex_ar": "الوزير بيقول...",
+   "audio": "de/b1/l08_w08.mp3",
+   "ex_audio": "de/b1/l08_e08.mp3"
+  },
+  {
+   "de": "die Nachricht",
+   "ar": "الخبر / الرسالة",
+   "ex_de": "Die Nachricht ist wichtig.",
+   "ex_ar": "الخبر مهم.",
+   "audio": "de/b1/l08_w09.mp3",
+   "ex_audio": "de/b1/l08_e09.mp3"
+  },
+  {
+   "de": "laut",
+   "ar": "حسب (ما قال)",
+   "ex_de": "Laut dem Minister ist die Lage gut.",
+   "ex_ar": "حسب الوزير، الموقف كويس.",
+   "audio": "de/b1/l08_w10.mp3",
+   "ex_audio": "de/b1/l08_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Er sagt, er komme morgen.",
+   "ar": "بيقول إنه جاي بكرة.",
+   "audio": "de/b1/l08_s01.mp3"
+  },
+  {
+   "de": "Sie sagt, sie habe keine Zeit.",
+   "ar": "بتقول إن مفيش عندها وقت.",
+   "audio": "de/b1/l08_s02.mp3"
+  },
+  {
+   "de": "Er sagt, er sei krank.",
+   "ar": "بيقول إنه عيان.",
+   "audio": "de/b1/l08_s03.mp3"
+  },
+  {
+   "de": "Der Minister sagte, die Lage sei schwierig.",
+   "ar": "الوزير قال إن الموقف صعب.",
+   "audio": "de/b1/l08_s04.mp3"
+  },
+  {
+   "de": "Laut dem Bericht ist die Lage gut.",
+   "ar": "حسب التقرير، الموقف كويس.",
+   "audio": "de/b1/l08_s05.mp3"
+  },
+  {
+   "de": "Er hat gesagt, dass er kommt.",
+   "ar": "هو قال إنه جاي.",
+   "audio": "de/b1/l08_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "In den Nachrichten",
+  "de": "In den Nachrichten sagt der Minister, die Lage sei schwierig. Er sagt, die Regierung arbeite an einer Lösung. Die Opposition sagt, das Problem sei groß. Laut dem Bericht haben viele Leute keine Arbeit. Morgen werde es neue Informationen geben.",
+  "ar": "في الأخبار الوزير بيقول إن الموقف صعب. بيقول إن الحكومة بتشتغل على حل. المعارضة بتقول إن المشكلة كبيرة. حسب التقرير، ناس كتير مفيش عندها شغل. بكرة هيبقى فيه معلومات جديدة.",
+  "notes": [
+   "die Regierung = الحكومة.",
+   "die Lösung = الحل.",
+   "der Bericht = التقرير."
+  ],
+  "audio": "de/b1/l08_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: بيقول إنه جاي بكرة (منقول)",
+   "answer": "Er sagt, er komme morgen",
+   "hint": "komme"
+  },
+  {
+   "prompt": "اكتب بالألماني: بتقول إن عندها وقت (منقول)",
+   "answer": "Sie sagt, sie habe Zeit",
+   "hint": "habe"
+  },
+  {
+   "prompt": "اكتب بالألماني: بيقول إنه عيان (منقول)",
+   "answer": "Er sagt, er sei krank",
+   "hint": "sei"
+  },
+  {
+   "prompt": "اكتب بالألماني: هو قال إنه جاي",
+   "answer": "Er hat gesagt, dass er kommt",
+   "hint": "dass"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Konjunktiv I من sein مع er =",
+   "options": [
+    "sei",
+    "ist",
+    "wäre",
+    "war"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«بيقول إنه جاي» (منقول) =",
+   "options": [
+    "Er sagt, er komme",
+    "Er sagt, er kommt",
+    "Er sagt, er kam",
+    "Er sagt, er käme"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l08_w07.mp3",
+   "options": [
+    "صعب",
+    "إنه جاي (منقول)",
+    "إن عنده (منقول)",
+    "إنه (منقول)"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "Konjunktiv I بيستخدم أكتر في:",
+   "options": [
+    "الأخبار والتقارير",
+    "المطاعم",
+    "التسوق",
+    "الرياضة"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: بتقول إن عندها وقت (منقول)",
+   "answer": "Sie sagt, sie habe Zeit"
+  },
+  {
+   "type": "mcq",
+   "q": "«laut dem Bericht» معناها:",
+   "options": [
+    "حسب التقرير",
+    "ضد التقرير",
+    "قبل التقرير",
+    "بعد التقرير"
+   ],
+   "a": 0
+  }
+ ]
+}

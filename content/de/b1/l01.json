@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l01",
+ "level": "B1",
+ "num": 1,
+ "title": "Konjunktiv II: الأمنيات والنصيحة",
+ "goal": "تقول: ياريتني كنت، ولو كنت مكانك كنت عملت.",
+ "explain": [
+  {
+   "title": "التكوين",
+   "body": "من الماضي البسيط + umlaut:\nhaben → hätte.\nsein → wäre.\nwerden → würde.\nkönnen → könnte.\nmüssen → müsste.\nich hätte، du hättest، er hätte، wir hätten."
+  },
+  {
+   "title": "الأمنيات",
+   "body": "Ich hätte gern mehr Zeit = ياريت عندي وقت أكتر.\nIch wäre gern in Berlin = ياريتني في برلين.\nWenn ich reich wäre, würde ich reisen = لو كنت غني، كنت سافرت.\nWenn ich Zeit hätte, käme ich = لو عندي وقت، كنت جيت."
+  },
+  {
+   "title": "الماضي: الندم",
+   "body": "hätte/wäre + اسم المفعول.\nIch hätte mehr lernen sollen = كان المفروض أتعلم أكتر (وندمت).\nIch wäre gern gekommen = ياريتني كنت جيت.\nWenn ich das gewusst hätte, wäre ich gekommen = لو كنت عرفت كده، كنت جيت."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "hätte",
+   "ar": "كان عنده (أمنية)",
+   "ex_de": "Ich hätte gern mehr Zeit.",
+   "ex_ar": "ياريت عندي وقت أكتر.",
+   "audio": "de/b1/l01_w01.mp3",
+   "ex_audio": "de/b1/l01_e01.mp3"
+  },
+  {
+   "de": "wäre",
+   "ar": "كان (أمنية)",
+   "ex_de": "Ich wäre gern in Berlin.",
+   "ex_ar": "ياريتني في برلين.",
+   "audio": "de/b1/l01_w02.mp3",
+   "ex_audio": "de/b1/l01_e02.mp3"
+  },
+  {
+   "de": "würde",
+   "ar": "كان هيعمل",
+   "ex_de": "Ich würde gern reisen.",
+   "ex_ar": "كنت نفسي أسافر.",
+   "audio": "de/b1/l01_w03.mp3",
+   "ex_audio": "de/b1/l01_e03.mp3"
+  },
+  {
+   "de": "reich",
+   "ar": "غني",
+   "ex_de": "Wenn ich reich wäre, ...",
+   "ex_ar": "لو كنت غني...",
+   "audio": "de/b1/l01_w04.mp3",
+   "ex_audio": "de/b1/l01_e04.mp3"
+  },
+  {
+   "de": "die Zeit",
+   "ar": "الوقت",
+   "ex_de": "Ich habe keine Zeit.",
+   "ex_ar": "مفيش عندي وقت.",
+   "audio": "de/b1/l01_w05.mp3",
+   "ex_audio": "de/b1/l01_e05.mp3"
+  },
+  {
+   "de": "reisen",
+   "ar": "يسافر",
+   "ex_de": "Ich reise gern.",
+   "ex_ar": "بحب أسافر.",
+   "audio": "de/b1/l01_w06.mp3",
+   "ex_audio": "de/b1/l01_e06.mp3"
+  },
+  {
+   "de": "das Geld",
+   "ar": "الفلوس",
+   "ex_de": "Ich habe kein Geld.",
+   "ex_ar": "مفيش عندي فلوس.",
+   "audio": "de/b1/l01_w07.mp3",
+   "ex_audio": "de/b1/l01_e07.mp3"
+  },
+  {
+   "de": "der Wunsch",
+   "ar": "الأمنية",
+   "ex_de": "Das ist mein Wunsch.",
+   "ex_ar": "دي أمنيتي.",
+   "audio": "de/b1/l01_w08.mp3",
+   "ex_audio": "de/b1/l01_e08.mp3"
+  },
+  {
+   "de": "leider",
+   "ar": "للأسف",
+   "ex_de": "Leider kann ich nicht kommen.",
+   "ex_ar": "للأسف مش هقدر أجي.",
+   "audio": "de/b1/l01_w09.mp3",
+   "ex_audio": "de/b1/l01_e09.mp3"
+  },
+  {
+   "de": "die Prüfung",
+   "ar": "الامتحان",
+   "ex_de": "Ich hätte die Prüfung bestanden.",
+   "ex_ar": "كنت عديت الامتحان.",
+   "audio": "de/b1/l01_w10.mp3",
+   "ex_audio": "de/b1/l01_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich hätte gern mehr Zeit.",
+   "ar": "ياريت عندي وقت أكتر.",
+   "audio": "de/b1/l01_s01.mp3"
+  },
+  {
+   "de": "Wenn ich reich wäre, würde ich reisen.",
+   "ar": "لو كنت غني، كنت سافرت.",
+   "audio": "de/b1/l01_s02.mp3"
+  },
+  {
+   "de": "Ich wäre gern in Berlin.",
+   "ar": "ياريتني في برلين.",
+   "audio": "de/b1/l01_s03.mp3"
+  },
+  {
+   "de": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+   "ar": "لو كنت عرفت كده، كنت جيت.",
+   "audio": "de/b1/l01_s04.mp3"
+  },
+  {
+   "de": "Du solltest mehr lernen.",
+   "ar": "المفروض تتعلم أكتر.",
+   "audio": "de/b1/l01_s05.mp3"
+  },
+  {
+   "de": "An deiner Stelle würde ich mit dem Chef sprechen.",
+   "ar": "لو كنت مكانك، كنت كلمت المدير.",
+   "audio": "de/b1/l01_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Was wäre, wenn ...",
+  "de": "Wenn ich mehr Zeit hätte, würde ich jeden Tag zwei Stunden Deutsch lernen. Wenn ich in Deutschland wäre, würde ich jeden Tag mit Deutschen sprechen. Leider habe ich wenig Zeit und ich wohne in Ägypten. Aber ich lerne trotzdem. Wenn ich das früher gewusst hätte, hätte ich früher angefangen.",
+  "ar": "لو كان عندي وقت أكتر، كنت اتعلمت ألماني ساعتين كل يوم. لو كنت في ألمانيا، كنت اتكلمت مع ألمان كل يوم. للأسف عندي وقت قليل وساكن في مصر. بس بتعلم برضه. لو كنت عرفت ده بدري، كنت بدأت بدري.",
+  "notes": [
+   "früher = بدري / زمان.",
+   "anfangen = يبدأ.",
+   "trotzdem = ومع ذلك."
+  ],
+  "audio": "de/b1/l01_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: ياريت عندي وقت أكتر",
+   "answer": "Ich hätte gern mehr Zeit",
+   "hint": "hätte gern"
+  },
+  {
+   "prompt": "اكتب بالألماني: لو كنت غني، كنت سافرت",
+   "answer": "Wenn ich reich wäre, würde ich reisen",
+   "hint": "wäre + würde"
+  },
+  {
+   "prompt": "كمّل: Wenn ich das gewusst ___, wäre ich gekommen.",
+   "answer": "hätte",
+   "hint": "الماضي مع hätte"
+  },
+  {
+   "prompt": "اكتب بالألماني: لو كنت مكانك، كنت كلمت المدير",
+   "answer": "An deiner Stelle würde ich mit dem Chef sprechen",
+   "hint": "An deiner Stelle"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«ياريت عندي وقت» =",
+   "options": [
+    "Ich hätte gern Zeit",
+    "Ich habe gern Zeit",
+    "Ich hatte gern Zeit",
+    "Ich werde gern Zeit"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "Konjunktiv II من sein مع ich =",
+   "options": [
+    "wäre",
+    "war",
+    "bin",
+    "würde"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l01_w08.mp3",
+   "options": [
+    "كان عنده (أمنية)",
+    "كان (أمنية)",
+    "كان هيعمل",
+    "الأمنية"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«لو كنت عرفت، كنت جيت» =",
+   "options": [
+    "Wenn ich das gewusst hätte, wäre ich gekommen",
+    "Wenn ich das wusste, bin ich gekommen",
+    "Wenn ich das weiß, komme ich",
+    "Wenn ich das gewusst habe, komme ich"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ياريتني في برلين",
+   "answer": "Ich wäre gern in Berlin"
+  },
+  {
+   "type": "mcq",
+   "q": "«An deiner Stelle würde ich ...» معناها:",
+   "options": [
+    "لو كنت مكانك كنت...",
+    "أنا في مكانك",
+    "أنت في مكاني",
+    "مش مكانك"
+   ],
+   "a": 0
+  }
+ ]
+}

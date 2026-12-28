@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l09",
+ "level": "B1",
+ "num": 9,
+ "title": "نهايات الصفة: القاعدة الكاملة",
+ "goal": "تستخدم نهايات الصفة صح في كل الحالات.",
+ "explain": [
+  {
+   "title": "بعد der/die/das",
+   "body": "النهاية بتبقى e أو en:\nNominativ: der große Mann، die kleine Frau، das neue Auto، die alten Bücher.\nAkkusativ: den großen Mann، die kleine Frau، das neue Auto، die alten Bücher.\nDativ: dem großen Mann، der kleinen Frau."
+  },
+  {
+   "title": "بعد ein/eine",
+   "body": "الصفة بتشيل علامة التعريف اللي ناقصة:\nein großer Mann (er)، eine kleine Frau (e)، ein neues Auto (es).\nAkkusativ: einen großen Mann، eine kleine Frau، ein neues Auto."
+  },
+  {
+   "title": "من غير أداة",
+   "body": "الصفة بتاخد علامة قوية:\ngroßer Mann، kleine Frau، neues Auto، alte Bücher.\nفي Dativ: mit großem Interesse، aus gutem Grund."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "der große Mann",
+   "ar": "الراجل الطويل",
+   "ex_de": "Der große Mann ist mein Lehrer.",
+   "ex_ar": "الراجل الطويل ده مدرسي.",
+   "audio": "de/b1/l09_w01.mp3",
+   "ex_audio": "de/b1/l09_e01.mp3"
+  },
+  {
+   "de": "den großen Mann",
+   "ar": "الراجل الطويل (مفعول)",
+   "ex_de": "Ich sehe den großen Mann.",
+   "ex_ar": "شايف الراجل الطويل.",
+   "audio": "de/b1/l09_w02.mp3",
+   "ex_audio": "de/b1/l09_e02.mp3"
+  },
+  {
+   "de": "dem großen Mann",
+   "ar": "للراجل الطويل (Dativ)",
+   "ex_de": "Ich helfe dem großen Mann.",
+   "ex_ar": "بساعد الراجل الطويل.",
+   "audio": "de/b1/l09_w03.mp3",
+   "ex_audio": "de/b1/l09_e03.mp3"
+  },
+  {
+   "de": "eine kleine Frau",
+   "ar": "ست قصيرة",
+   "ex_de": "Das ist eine kleine Frau.",
+   "ex_ar": "دي ست قصيرة.",
+   "audio": "de/b1/l09_w04.mp3",
+   "ex_audio": "de/b1/l09_e04.mp3"
+  },
+  {
+   "de": "ein neues Auto",
+   "ar": "عربية جديدة",
+   "ex_de": "Er hat ein neues Auto.",
+   "ex_ar": "عنده عربية جديدة.",
+   "audio": "de/b1/l09_w05.mp3",
+   "ex_audio": "de/b1/l09_e05.mp3"
+  },
+  {
+   "de": "die alten Bücher",
+   "ar": "الكتب القديمة",
+   "ex_de": "Die alten Bücher sind interessant.",
+   "ex_ar": "الكتب القديمة ممتعة.",
+   "audio": "de/b1/l09_w06.mp3",
+   "ex_audio": "de/b1/l09_e06.mp3"
+  },
+  {
+   "de": "großer Mann",
+   "ar": "راجل طويل (من غير أداة)",
+   "ex_de": "Großer Mann, komm her!",
+   "ex_ar": "يا راجل الطويل، تعالى!",
+   "audio": "de/b1/l09_w07.mp3",
+   "ex_audio": "de/b1/l09_e07.mp3"
+  },
+  {
+   "de": "mit großem Interesse",
+   "ar": "باهتمام كبير",
+   "ex_de": "Ich lese mit großem Interesse.",
+   "ex_ar": "بقرا باهتمام كبير.",
+   "audio": "de/b1/l09_w08.mp3",
+   "ex_audio": "de/b1/l09_e08.mp3"
+  },
+  {
+   "de": "das Interesse",
+   "ar": "الاهتمام",
+   "ex_de": "Ich habe Interesse.",
+   "ex_ar": "عندي اهتمام.",
+   "audio": "de/b1/l09_w09.mp3",
+   "ex_audio": "de/b1/l09_e09.mp3"
+  },
+  {
+   "de": "interessant",
+   "ar": "ممتع",
+   "ex_de": "Das Buch ist interessant.",
+   "ex_ar": "الكتاب ممتع.",
+   "audio": "de/b1/l09_w10.mp3",
+   "ex_audio": "de/b1/l09_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Der große Mann ist mein Lehrer.",
+   "ar": "الراجل الطويل ده مدرسي.",
+   "audio": "de/b1/l09_s01.mp3"
+  },
+  {
+   "de": "Ich sehe den großen Mann.",
+   "ar": "شايف الراجل الطويل.",
+   "audio": "de/b1/l09_s02.mp3"
+  },
+  {
+   "de": "Ich helfe dem großen Mann.",
+   "ar": "بساعد الراجل الطويل.",
+   "audio": "de/b1/l09_s03.mp3"
+  },
+  {
+   "de": "Das ist eine kleine Frau.",
+   "ar": "دي ست قصيرة.",
+   "audio": "de/b1/l09_s04.mp3"
+  },
+  {
+   "de": "Er hat ein neues Auto.",
+   "ar": "عنده عربية جديدة.",
+   "audio": "de/b1/l09_s05.mp3"
+  },
+  {
+   "de": "Die alten Bücher sind interessant.",
+   "ar": "الكتب القديمة ممتعة.",
+   "audio": "de/b1/l09_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "In der Stadt",
+  "de": "In der kleinen Stadt gibt es einen schönen Park. Der alte Mann sitzt auf einer grünen Bank. Die jungen Leute spielen mit einem kleinen Ball. Ich kaufe ein frisches Brot in dem neuen Laden. Mit großem Interesse lese ich die lokale Zeitung.",
+  "ar": "في المدينة الصغيرة فيه جنينة حلوة. الراجل العجوز قاعد على دكة خضرا. الشباب بيلعبوا بكورة صغيرة. بشتري عيش طازة من المحل الجديد. بقرا الجريدة المحلية باهتمام كبير.",
+  "notes": [
+   "die Bank = الدكة.",
+   "frisch = طازة.",
+   "lokal = محلي."
+  ],
+  "audio": "de/b1/l09_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: الراجل الطويل",
+   "answer": "der große Mann",
+   "hint": "der + e"
+  },
+  {
+   "prompt": "اكتب بالألماني: شايف الراجل الطويل",
+   "answer": "Ich sehe den großen Mann",
+   "hint": "den + en"
+  },
+  {
+   "prompt": "اكتب بالألماني: عربية جديدة",
+   "answer": "ein neues Auto",
+   "hint": "ein + es"
+  },
+  {
+   "prompt": "اكتب بالألماني: الكتب القديمة",
+   "answer": "die alten Bücher",
+   "hint": "die + en"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«الراجل الطويل» (فاعل) =",
+   "options": [
+    "der große Mann",
+    "der großen Mann",
+    "der großer Mann",
+    "der großes Mann"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«شايف الراجل الطويل» =",
+   "options": [
+    "Ich sehe den großen Mann",
+    "Ich sehe den großer Mann",
+    "Ich sehe dem großen Mann",
+    "Ich sehe der große Mann"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l09_w09.mp3",
+   "options": [
+    "الراجل الطويل",
+    "الراجل الطويل (مفعول)",
+    "للراجل الطويل (Dativ)",
+    "الاهتمام"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«عربية جديدة» =",
+   "options": [
+    "ein neues Auto",
+    "ein neuer Auto",
+    "ein neue Auto",
+    "eine neues Auto"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: الكتب القديمة ممتعة",
+   "answer": "Die alten Bücher sind interessant"
+  },
+  {
+   "type": "mcq",
+   "q": "«mit großem Interesse» معناها:",
+   "options": [
+    "باهتمام كبير",
+    "من غير اهتمام",
+    "اهتمام صغير",
+    "مش مهم"
+   ],
+   "a": 0
+  }
+ ]
+}

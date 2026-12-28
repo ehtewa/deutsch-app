@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "languages": [
   {
    "code": "de",
@@ -495,6 +495,92 @@
        "title": "مراجعة A2 وامتحان المستوى",
        "goal": "تراجع كل حاجة في A2 وتختبر نفسك في امتحان كامل.",
        "file": "de/a2/l30.json",
+       "available": true
+      }
+     ]
+    },
+    {
+     "code": "B1",
+     "title": "B1 — متوسط",
+     "lessons": [
+      {
+       "id": "de-b1-l01",
+       "num": 1,
+       "title": "Konjunktiv II: الأمنيات والنصيحة",
+       "goal": "تقول: ياريتني كنت، ولو كنت مكانك كنت عملت.",
+       "file": "de/b1/l01.json",
+       "available": true
+      },
+      {
+       "id": "de-b1-l02",
+       "num": 2,
+       "title": "المجهول في كل الأزمنة",
+       "goal": "تقول: بيتبني، اتبنى، واتبنى خلاص.",
+       "file": "de/b1/l02.json",
+       "available": true
+      },
+      {
+       "id": "de-b1-l03",
+       "num": 3,
+       "title": "الجمل الموصولة مع حروف الجر",
+       "goal": "تقول: الراجل اللي بتكلم معاه، الحاجة اللي بفكر فيها.",
+       "file": "de/b1/l03.json",
+       "available": true
+      },
+      {
+       "id": "de-b1-l04",
+       "num": 4,
+       "title": "التضاد والتنظيم: allerdings و dennoch",
+       "goal": "تنظم كلامك: من ناحية، لكن مع ذلك، والحقيقة إن.",
+       "file": "de/b1/l04.json",
+       "available": true
+      },
+      {
+       "id": "de-b1-l05",
+       "num": 5,
+       "title": "الزمن المتصل: seitdem و sobald",
+       "goal": "تقول: من ساعة ما، وأول ما، وطالما.",
+       "file": "de/b1/l05.json",
+       "available": true
+      },
+      {
+       "id": "de-b1-l06",
+       "num": 6,
+       "title": "أفعال مع حروف جر: darauf و worauf",
+       "goal": "تربط الفعل بالحرف الصح، وتقول «عليه» و«على إيه».",
+       "file": "de/b1/l06.json",
+       "available": true
+      },
+      {
+       "id": "de-b1-l07",
+       "num": 7,
+       "title": "المصدر بـ zu و dass",
+       "goal": "تقول: أتمنى إني أخلص، وقررت أبدأ.",
+       "file": "de/b1/l07.json",
+       "available": true
+      },
+      {
+       "id": "de-b1-l08",
+       "num": 8,
+       "title": "الكلام المنقول: Konjunktiv I",
+       "goal": "تنقل كلام حد تاني: هو قال إنه جاي.",
+       "file": "de/b1/l08.json",
+       "available": true
+      },
+      {
+       "id": "de-b1-l09",
+       "num": 9,
+       "title": "نهايات الصفة: القاعدة الكاملة",
+       "goal": "تستخدم نهايات الصفة صح في كل الحالات.",
+       "file": "de/b1/l09.json",
+       "available": true
+      },
+      {
+       "id": "de-b1-l10",
+       "num": 10,
+       "title": "تدريب امتحان B1",
+       "goal": "تتدرب على شكل امتحان B1 وتراجع أول دفعة.",
+       "file": "de/b1/l10.json",
        "available": true
       }
      ]

@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l05",
+ "level": "B1",
+ "num": 5,
+ "title": "الزمن المتصل: seitdem و sobald",
+ "goal": "تقول: من ساعة ما، وأول ما، وطالما.",
+ "explain": [
+  {
+   "title": "seitdem = من ساعة ما",
+   "body": "من وقت حصل حاجة لحد دلوقتي.\nSeitdem ich in Berlin wohne, spreche ich besser Deutsch = من ساعة ما سكنت برلين، بتكلم ألماني أحسن.\nالفعل في آخر الجملة الفرعية."
+  },
+  {
+   "title": "sobald = أول ما",
+   "body": "Sobald ich Zeit habe, rufe ich dich an = أول ما يبقى عندي وقت، هكلمك.\nSobald er ankommt, fangen wir an = أول ما يوصل، نبدأ."
+  },
+  {
+   "title": "solange = طالما",
+   "body": "Solange ich in Deutschland bin, lerne ich jeden Tag = طالما أنا في ألمانيا، بتعلم كل يوم.\nSolange du hier bist, helfe ich dir = طالما أنت هنا، بساعدك."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "seitdem",
+   "ar": "من ساعة ما",
+   "ex_de": "Seitdem ich hier wohne, lerne ich Deutsch.",
+   "ex_ar": "من ساعة ما سكنت هنا، بتعلم ألماني.",
+   "audio": "de/b1/l05_w01.mp3",
+   "ex_audio": "de/b1/l05_e01.mp3"
+  },
+  {
+   "de": "sobald",
+   "ar": "أول ما",
+   "ex_de": "Sobald ich Zeit habe, komme ich.",
+   "ex_ar": "أول ما يبقى عندي وقت، هاجي.",
+   "audio": "de/b1/l05_w02.mp3",
+   "ex_audio": "de/b1/l05_e02.mp3"
+  },
+  {
+   "de": "solange",
+   "ar": "طالما",
+   "ex_de": "Solange ich hier bin, helfe ich dir.",
+   "ex_ar": "طالما أنا هنا، بساعدك.",
+   "audio": "de/b1/l05_w03.mp3",
+   "ex_audio": "de/b1/l05_e03.mp3"
+  },
+  {
+   "de": "wohnen",
+   "ar": "يسكن",
+   "ex_de": "Ich wohne in Berlin.",
+   "ex_ar": "ساكن في برلين.",
+   "audio": "de/b1/l05_w04.mp3",
+   "ex_audio": "de/b1/l05_e04.mp3"
+  },
+  {
+   "de": "anfangen",
+   "ar": "يبدأ",
+   "ex_de": "Wir fangen um acht an.",
+   "ex_ar": "بنبدأ الساعة تمانية.",
+   "audio": "de/b1/l05_w05.mp3",
+   "ex_audio": "de/b1/l05_e05.mp3"
+  },
+  {
+   "de": "ankommen",
+   "ar": "يوصل",
+   "ex_de": "Der Zug kommt um neun an.",
+   "ex_ar": "القطر بيوصل الساعة تسعة.",
+   "audio": "de/b1/l05_w06.mp3",
+   "ex_audio": "de/b1/l05_e06.mp3"
+  },
+  {
+   "de": "helfen",
+   "ar": "يساعد",
+   "ex_de": "Ich helfe dir.",
+   "ex_ar": "بساعدك.",
+   "audio": "de/b1/l05_w07.mp3",
+   "ex_audio": "de/b1/l05_e07.mp3"
+  },
+  {
+   "de": "anrufen",
+   "ar": "يكلم بالتليفون",
+   "ex_de": "Ich rufe dich an.",
+   "ex_ar": "هكلمك.",
+   "audio": "de/b1/l05_w08.mp3",
+   "ex_audio": "de/b1/l05_e08.mp3"
+  },
+  {
+   "de": "die Zeit",
+   "ar": "الوقت",
+   "ex_de": "Ich habe keine Zeit.",
+   "ex_ar": "مفيش عندي وقت.",
+   "audio": "de/b1/l05_w09.mp3",
+   "ex_audio": "de/b1/l05_e09.mp3"
+  },
+  {
+   "de": "die Arbeit",
+   "ar": "الشغل",
+   "ex_de": "Die Arbeit beginnt um acht.",
+   "ex_ar": "الشغل بيبدأ الساعة تمانية.",
+   "audio": "de/b1/l05_w10.mp3",
+   "ex_audio": "de/b1/l05_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Seitdem ich in Berlin wohne, spreche ich besser Deutsch.",
+   "ar": "من ساعة ما سكنت برلين، بتكلم ألماني أحسن.",
+   "audio": "de/b1/l05_s01.mp3"
+  },
+  {
+   "de": "Sobald ich Zeit habe, rufe ich dich an.",
+   "ar": "أول ما يبقى عندي وقت، هكلمك.",
+   "audio": "de/b1/l05_s02.mp3"
+  },
+  {
+   "de": "Solange ich hier bin, helfe ich dir.",
+   "ar": "طالما أنا هنا، بساعدك.",
+   "audio": "de/b1/l05_s03.mp3"
+  },
+  {
+   "de": "Sobald der Zug ankommt, steigen wir ein.",
+   "ar": "أول ما القطر يوصل، نركب.",
+   "audio": "de/b1/l05_s04.mp3"
+  },
+  {
+   "de": "Seitdem ich Deutsch lerne, verstehe ich mehr.",
+   "ar": "من ساعة ما بتعلم ألماني، بفهم أكتر.",
+   "audio": "de/b1/l05_s05.mp3"
+  },
+  {
+   "de": "Solange du lernst, wirst du besser.",
+   "ar": "طالما بتتعلم، هتبقى أحسن.",
+   "audio": "de/b1/l05_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Seit einem Jahr",
+  "de": "Seitdem ich in Deutschland wohne, hat sich mein Leben geändert. Sobald ich morgens aufstehe, höre ich Deutsch im Radio. Solange ich arbeite, spreche ich mit Kollegen auf Deutsch. Sobald ich Zeit habe, lerne ich Grammatik. Seitdem ich jeden Tag übe, verstehe ich viel mehr.",
+  "ar": "من ساعة ما سكنت ألمانيا، حياتي اتغيرت. أول ما بصحى الصبح، بسمع ألماني في الراديو. طالما بشتغل، بتكلم مع الزمايل بالألماني. أول ما يبقى عندي وقت، بتعلم قواعد. من ساعة ما بتمرن كل يوم، بفهم أكتر بكتير.",
+  "notes": [
+   "sich ändern = يتغير.",
+   "das Radio = الراديو.",
+   "die Kollegen = الزمايل."
+  ],
+  "audio": "de/b1/l05_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: أول ما يبقى عندي وقت، هكلمك",
+   "answer": "Sobald ich Zeit habe, rufe ich dich an",
+   "hint": "sobald + habe"
+  },
+  {
+   "prompt": "اكتب بالألماني: من ساعة ما سكنت هنا، بتعلم ألماني",
+   "answer": "Seitdem ich hier wohne, lerne ich Deutsch",
+   "hint": "seitdem + wohne"
+  },
+  {
+   "prompt": "اكتب بالألماني: طالما أنا هنا، بساعدك",
+   "answer": "Solange ich hier bin, helfe ich dir",
+   "hint": "solange"
+  },
+  {
+   "prompt": "كمّل: ___ ich Zeit habe, komme ich.",
+   "answer": "Sobald",
+   "hint": "أول ما"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«من ساعة ما» =",
+   "options": [
+    "seitdem",
+    "sobald",
+    "solange",
+    "nachdem"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«أول ما» =",
+   "options": [
+    "sobald",
+    "seitdem",
+    "bevor",
+    "während"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l05_w03.mp3",
+   "options": [
+    "من ساعة ما",
+    "أول ما",
+    "يسكن",
+    "طالما"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«طالما أنا هنا» =",
+   "options": [
+    "Solange ich hier bin",
+    "Sobald ich hier bin",
+    "Seitdem ich hier bin",
+    "Bevor ich hier bin"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: طالما بتتعلم، هتبقى أحسن",
+   "answer": "Solange du lernst, wirst du besser"
+  },
+  {
+   "type": "mcq",
+   "q": "بعد seitdem الفعل بيقعد فين؟",
+   "options": [
+    "آخر الجملة",
+    "أول الجملة",
+    "تاني كلمة",
+    "قبل الفاعل"
+   ],
+   "a": 0
+  }
+ ]
+}

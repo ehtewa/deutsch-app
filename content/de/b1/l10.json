@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l10",
+ "level": "B1",
+ "num": 10,
+ "title": "تدريب امتحان B1",
+ "goal": "تتدرب على شكل امتحان B1 وتراجع أول دفعة.",
+ "explain": [
+  {
+   "title": "أقسام الامتحان",
+   "body": "Lesen = القراءة.\nHören = السماع.\nSchreiben = الكتابة.\nSprechen = الكلام.\nكل قسم ليه وقت، والنجاح عادة ٦٠٪."
+  },
+  {
+   "title": "استراتيجية القراءة",
+   "body": "اقرا السؤال الأول، بعدين دور على الكلمات المفتاحية في النص.\nمتحاولش تفهم كل كلمة.\nلو مش عارف كلمة، كمّل من السياق.\nوقتك محدود، فمتقفش عند سؤال صعب."
+  },
+  {
+   "title": "استراتيجية الكتابة",
+   "body": "اقرا المطلوب كويس وحدد النقاط اللي لازم تكتبها.\nاكتب مقدمة قصيرة، بعدين النقاط، بعدين خاتمة.\nاستخدم روابط: zuerst، außerdem، deshalb، zum Schluss.\nراجع الفعل في مكانه صح والجمل الفرعية."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "die Prüfung",
+   "ar": "الامتحان",
+   "ex_de": "Ich mache die B1-Prüfung.",
+   "ex_ar": "بعمل امتحان B1.",
+   "audio": "de/b1/l10_w01.mp3",
+   "ex_audio": "de/b1/l10_e01.mp3"
+  },
+  {
+   "de": "lesen",
+   "ar": "يقرا",
+   "ex_de": "Ich lese den Text.",
+   "ex_ar": "بقرا النص.",
+   "audio": "de/b1/l10_w02.mp3",
+   "ex_audio": "de/b1/l10_e02.mp3"
+  },
+  {
+   "de": "hören",
+   "ar": "يسمع",
+   "ex_de": "Ich höre die Nachricht.",
+   "ex_ar": "بسمع الخبر.",
+   "audio": "de/b1/l10_w03.mp3",
+   "ex_audio": "de/b1/l10_e03.mp3"
+  },
+  {
+   "de": "schreiben",
+   "ar": "يكتب",
+   "ex_de": "Ich schreibe einen Brief.",
+   "ex_ar": "بكتب جواب.",
+   "audio": "de/b1/l10_w04.mp3",
+   "ex_audio": "de/b1/l10_e04.mp3"
+  },
+  {
+   "de": "sprechen",
+   "ar": "يتكلم",
+   "ex_de": "Ich spreche über mein Land.",
+   "ex_ar": "بتكلم عن بلدي.",
+   "audio": "de/b1/l10_w05.mp3",
+   "ex_audio": "de/b1/l10_e05.mp3"
+  },
+  {
+   "de": "die Aufgabe",
+   "ar": "المهمة / السؤال",
+   "ex_de": "Die Aufgabe ist schwer.",
+   "ex_ar": "السؤال صعب.",
+   "audio": "de/b1/l10_w06.mp3",
+   "ex_audio": "de/b1/l10_e06.mp3"
+  },
+  {
+   "de": "die Lösung",
+   "ar": "الحل",
+   "ex_de": "Die Lösung ist richtig.",
+   "ex_ar": "الحل صح.",
+   "audio": "de/b1/l10_w07.mp3",
+   "ex_audio": "de/b1/l10_e07.mp3"
+  },
+  {
+   "de": "der Text",
+   "ar": "النص",
+   "ex_de": "Der Text ist lang.",
+   "ex_ar": "النص طويل.",
+   "audio": "de/b1/l10_w08.mp3",
+   "ex_audio": "de/b1/l10_e08.mp3"
+  },
+  {
+   "de": "die Zeit",
+   "ar": "الوقت",
+   "ex_de": "Die Zeit ist kurz.",
+   "ex_ar": "الوقت قصير.",
+   "audio": "de/b1/l10_w09.mp3",
+   "ex_audio": "de/b1/l10_e09.mp3"
+  },
+  {
+   "de": "bestehen",
+   "ar": "يعدي (الامتحان)",
+   "ex_de": "Ich möchte die Prüfung bestehen.",
+   "ex_ar": "عايز أعدي الامتحان.",
+   "audio": "de/b1/l10_w10.mp3",
+   "ex_audio": "de/b1/l10_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich mache die B1-Prüfung im Sommer.",
+   "ar": "بعمل امتحان B1 في الصيف.",
+   "audio": "de/b1/l10_s01.mp3"
+  },
+  {
+   "de": "Ich lese den Text und ich markiere die wichtigen Wörter.",
+   "ar": "بقرا النص وبعلم على الكلمات المهمة.",
+   "audio": "de/b1/l10_s02.mp3"
+  },
+  {
+   "de": "Zuerst lese ich die Aufgabe, dann lese ich den Text.",
+   "ar": "الأول بقرا السؤال، وبعدين بقرا النص.",
+   "audio": "de/b1/l10_s03.mp3"
+  },
+  {
+   "de": "Ich habe die Prüfung bestanden.",
+   "ar": "أنا عديت الامتحان.",
+   "audio": "de/b1/l10_s04.mp3"
+  },
+  {
+   "de": "Die Zeit war zu kurz.",
+   "ar": "الوقت كان قصير أوي.",
+   "audio": "de/b1/l10_s05.mp3"
+  },
+  {
+   "de": "Ich hoffe, dass ich es schaffe.",
+   "ar": "أتمنى إني أعملها.",
+   "audio": "de/b1/l10_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Die Prüfung",
+  "de": "Morgen mache ich die B1-Prüfung. Zuerst habe ich den Leseteil, danach den Hörteil. Am Nachmittag schreibe ich einen Brief und am Abend spreche ich mit einem Partner. Ich habe viel geübt, deshalb bin ich ruhig. Ich hoffe, dass ich die Prüfung bestehe.",
+  "ar": "بكرة بعمل امتحان B1. الأول عندي جزء القراءة، وبعدها جزء السماع. بعد الضهر بكتب جواب، وبالليل بتكلم مع زميل. تمرنت كتير، عشان كده أنا هادي. أتمنى إني أعدي الامتحان.",
+  "notes": [
+   "der Leseteil = جزء القراءة.",
+   "der Hörteil = جزء السماع.",
+   "ruhig = هادي."
+  ],
+  "audio": "de/b1/l10_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: أنا عديت الامتحان",
+   "answer": "Ich habe die Prüfung bestanden",
+   "hint": "bestanden"
+  },
+  {
+   "prompt": "اكتب بالألماني: الوقت كان قصير أوي",
+   "answer": "Die Zeit war zu kurz",
+   "hint": "zu kurz"
+  },
+  {
+   "prompt": "اكتب بالألماني: أتمنى إني أعملها",
+   "answer": "Ich hoffe, dass ich es schaffe",
+   "hint": "schaffe"
+  },
+  {
+   "prompt": "اكتب بالألماني: بقرا النص",
+   "answer": "Ich lese den Text",
+   "hint": "den Text"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "أقسام امتحان B1:",
+   "options": [
+    "قراءة وسماع وكتابة وكلام",
+    "قراءة بس",
+    "كتابة بس",
+    "سماع وكلام بس"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«أنا عديت الامتحان» =",
+   "options": [
+    "Ich habe die Prüfung bestanden",
+    "Ich habe die Prüfung bestehlt",
+    "Ich bin die Prüfung bestanden",
+    "Ich habe die Prüfung bestehen"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l10_w06.mp3",
+   "options": [
+    "يقرا",
+    "يسمع",
+    "المهمة / السؤال",
+    "الامتحان"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "أحسن استراتيجية في القراءة:",
+   "options": [
+    "اقرا السؤال الأول وبعدين دور على الكلمات المفتاحية",
+    "اقرا كل كلمة ببطء",
+    "اقرا النص قبل السؤال دايماً",
+    "متقراش السؤال"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: الوقت كان قصير",
+   "answer": "Die Zeit war zu kurz"
+  },
+  {
+   "type": "mcq",
+   "q": "«die Lösung» معناها:",
+   "options": [
+    "الحل",
+    "السؤال",
+    "النص",
+    "الوقت"
+   ],
+   "a": 0
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "de-b1-l03",
+ "level": "B1",
+ "num": 3,
+ "title": "الجمل الموصولة مع حروف الجر",
+ "goal": "تقول: الراجل اللي بتكلم معاه، الحاجة اللي بفكر فيها.",
+ "explain": [
+  {
+   "title": "حرف جر + ضمير موصول",
+   "body": "حرف الجر بييجي قبل الضمير، والضمير بياخد حالة الحرف.\nDer Mann, mit dem ich spreche, ist mein Chef = الراجل اللي بتكلم معاه ده مديري.\nDie Frau, über die wir sprechen, ist Lehrerin = الست اللي بنتكلم عنها مدرسة.\nDas Buch, in dem ich lese, ist alt."
+  },
+  {
+   "title": "was و wo",
+   "body": "لو الاسم اللي قبلها مش محدد (alles، nichts، etwas، das)، بنستخدم was.\nDas ist alles, was ich weiß = ده كل اللي أنا عارفه.\nمع الأماكن: wo.\nDie Stadt, wo ich wohne, ist klein = المدينة اللي ساكن فيها صغيرة."
+  },
+  {
+   "title": "الحالات",
+   "body": "Dativ: mit dem، bei der، von denen.\nAkkusativ: für den، über die، ohne das.\nGenitiv: dessen، deren.\nDer Mann, dessen Auto kaputt ist = الراجل اللي عربيته بايظة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "mit dem",
+   "ar": "اللي معاه (مذكر Dativ)",
+   "ex_de": "Der Mann, mit dem ich spreche, ist mein Chef.",
+   "ex_ar": "الراجل اللي بتكلم معاه ده مديري.",
+   "audio": "de/b1/l03_w01.mp3",
+   "ex_audio": "de/b1/l03_e01.mp3"
+  },
+  {
+   "de": "über die",
+   "ar": "اللي عنها (مؤنث Akkusativ)",
+   "ex_de": "Die Frau, über die wir sprechen, ist Lehrerin.",
+   "ex_ar": "الست اللي بنتكلم عنها مدرسة.",
+   "audio": "de/b1/l03_w02.mp3",
+   "ex_audio": "de/b1/l03_e02.mp3"
+  },
+  {
+   "de": "was",
+   "ar": "اللي (لغير العاقل/غير محدد)",
+   "ex_de": "Das ist alles, was ich weiß.",
+   "ex_ar": "ده كل اللي أنا عارفه.",
+   "audio": "de/b1/l03_w03.mp3",
+   "ex_audio": "de/b1/l03_e03.mp3"
+  },
+  {
+   "de": "wo",
+   "ar": "اللي (مكان)",
+   "ex_de": "Die Stadt, wo ich wohne, ist klein.",
+   "ex_ar": "المدينة اللي ساكن فيها صغيرة.",
+   "audio": "de/b1/l03_w04.mp3",
+   "ex_audio": "de/b1/l03_e04.mp3"
+  },
+  {
+   "de": "dessen",
+   "ar": "اللي بتاعه",
+   "ex_de": "Der Mann, dessen Auto kaputt ist, ...",
+   "ex_ar": "الراجل اللي عربيته بايظة...",
+   "audio": "de/b1/l03_w05.mp3",
+   "ex_audio": "de/b1/l03_e05.mp3"
+  },
+  {
+   "de": "der Chef",
+   "ar": "المدير",
+   "ex_de": "Mein Chef ist freundlich.",
+   "ex_ar": "مديري ودود.",
+   "audio": "de/b1/l03_w06.mp3",
+   "ex_audio": "de/b1/l03_e06.mp3"
+  },
+  {
+   "de": "die Stadt",
+   "ar": "المدينة",
+   "ex_de": "Die Stadt ist groß.",
+   "ex_ar": "المدينة كبيرة.",
+   "audio": "de/b1/l03_w07.mp3",
+   "ex_audio": "de/b1/l03_e07.mp3"
+  },
+  {
+   "de": "sprechen",
+   "ar": "يتكلم",
+   "ex_de": "Wir sprechen über das Buch.",
+   "ex_ar": "بنتكلم عن الكتاب.",
+   "audio": "de/b1/l03_w08.mp3",
+   "ex_audio": "de/b1/l03_e08.mp3"
+  },
+  {
+   "de": "alles",
+   "ar": "كل حاجة",
+   "ex_de": "Alles ist gut.",
+   "ex_ar": "كل حاجة كويسة.",
+   "audio": "de/b1/l03_w09.mp3",
+   "ex_audio": "de/b1/l03_e09.mp3"
+  },
+  {
+   "de": "kaputt",
+   "ar": "بايظ",
+   "ex_de": "Das Auto ist kaputt.",
+   "ex_ar": "العربية بايظة.",
+   "audio": "de/b1/l03_w10.mp3",
+   "ex_audio": "de/b1/l03_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Der Mann, mit dem ich spreche, ist mein Chef.",
+   "ar": "الراجل اللي بتكلم معاه ده مديري.",
+   "audio": "de/b1/l03_s01.mp3"
+  },
+  {
+   "de": "Die Frau, über die wir sprechen, ist Lehrerin.",
+   "ar": "الست اللي بنتكلم عنها مدرسة.",
+   "audio": "de/b1/l03_s02.mp3"
+  },
+  {
+   "de": "Das ist alles, was ich weiß.",
+   "ar": "ده كل اللي أنا عارفه.",
+   "audio": "de/b1/l03_s03.mp3"
+  },
+  {
+   "de": "Die Stadt, wo ich wohne, ist klein.",
+   "ar": "المدينة اللي ساكن فيها صغيرة.",
+   "audio": "de/b1/l03_s04.mp3"
+  },
+  {
+   "de": "Der Mann, dessen Auto kaputt ist, ist mein Nachbar.",
+   "ar": "الراجل اللي عربيته بايظة ده جاري.",
+   "audio": "de/b1/l03_s05.mp3"
+  },
+  {
+   "de": "Das Buch, in dem ich lese, ist alt.",
+   "ar": "الكتاب اللي بقرا فيه قديم.",
+   "audio": "de/b1/l03_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mein Kollege",
+  "de": "Der Kollege, mit dem ich jeden Tag arbeite, kommt aus Tunesien. Die Firma, in der wir arbeiten, ist groß. Das Projekt, an dem wir arbeiten, ist sehr wichtig. Die Leute, mit denen ich spreche, sind freundlich. Das ist etwas, was ich sehr schätze.",
+  "ar": "الزميل اللي بشتغل معاه كل يوم من تونس. الشركة اللي بنشتغل فيها كبيرة. المشروع اللي بنشتغل عليه مهم جداً. الناس اللي بتكلم معاهم ودودين. ده حاجة أنا بقدرها جداً.",
+  "notes": [
+   "das Projekt = المشروع.",
+   "schätzen = يقدّر.",
+   "aus Tunesien = من تونس."
+  ],
+  "audio": "de/b1/l03_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: الراجل اللي بتكلم معاه مديري",
+   "answer": "Der Mann, mit dem ich spreche, ist mein Chef",
+   "hint": "mit dem"
+  },
+  {
+   "prompt": "اكتب بالألماني: المدينة اللي ساكن فيها صغيرة",
+   "answer": "Die Stadt, wo ich wohne, ist klein",
+   "hint": "wo"
+  },
+  {
+   "prompt": "اكتب بالألماني: ده كل اللي أنا عارفه",
+   "answer": "Das ist alles, was ich weiß",
+   "hint": "was"
+  },
+  {
+   "prompt": "اكتب بالألماني: الكتاب اللي بقرا فيه قديم",
+   "answer": "Das Buch, in dem ich lese, ist alt",
+   "hint": "in dem"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«الراجل اللي بتكلم معاه» =",
+   "options": [
+    "Der Mann, mit dem ich spreche",
+    "Der Mann, mit den ich spreche",
+    "Der Mann, mit der ich spreche",
+    "Der Mann, dem ich mit spreche"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "مع الأماكن بنستخدم:",
+   "options": [
+    "wo",
+    "was",
+    "wer",
+    "wie"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/b1/l03_w06.mp3",
+   "options": [
+    "اللي (لغير العاقل/غير محدد)",
+    "المدير",
+    "اللي معاه (مذكر Dativ)",
+    "اللي عنها (مؤنث Akkusativ)"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«alles، nichts، etwas» بياخدوا الضمير:",
+   "options": [
+    "was",
+    "das",
+    "wo",
+    "der"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: الست اللي بنتكلم عنها مدرسة",
+   "answer": "Die Frau, über die wir sprechen, ist Lehrerin"
+  },
+  {
+   "type": "mcq",
+   "q": "«dessen» معناها:",
+   "options": [
+    "اللي بتاعه",
+    "اللي معاه",
+    "اللي عنها",
+    "اللي فيها"
+   ],
+   "a": 0
+  }
+ ]
+}
