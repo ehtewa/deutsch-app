@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l11",
+ "level": "A2",
+ "num": 11,
+ "title": "الماضي البسيط للأفعال المساعدة",
+ "goal": "تحكي: كنت أقدر، كان لازم، كنت عايز — في الماضي البسيط.",
+ "explain": [
+  {
+   "title": "التصريف",
+   "body": "können → konnte: ich konnte، du konntest، er konnte، wir konnten.\nmüssen → musste.\nwollen → wollte.\ndürfen → durfte.\nsollen → sollte.\nخد بالك: ich و er بيفضلوا بدون نهاية."
+  },
+  {
+   "title": "إمتى نستخدم الماضي البسيط",
+   "body": "مع الأفعال المساعدة، الماضي البسيط أكتر طبيعية من Perfekt.\nIch konnte nicht kommen = مقدرتش أجي (أفضل من: Ich habe nicht kommen können).\nIch musste arbeiten = كان لازم أشتغل.\nIch wollte dich anrufen = كنت عايز أكلمك."
+  },
+  {
+   "title": "في الحكاية",
+   "body": "لما تحكي حكاية، الأفعال المساعدة بتفضل في الماضي البسيط حتى لو باقي الأفعال في Perfekt.\nGestern wollte ich dich besuchen, aber ich konnte nicht, weil ich arbeiten musste = امبارح كنت عايز أزورك، بس مقدرتش عشان كان لازم أشتغل."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "konnte",
+   "ar": "كان يقدر",
+   "ex_de": "Ich konnte nicht schlafen.",
+   "ex_ar": "مقدرتش أنام.",
+   "audio": "de/a2/l11_w01.mp3",
+   "ex_audio": "de/a2/l11_e01.mp3"
+  },
+  {
+   "de": "musste",
+   "ar": "كان لازم",
+   "ex_de": "Ich musste lange warten.",
+   "ex_ar": "كان لازم أستنى كتير.",
+   "audio": "de/a2/l11_w02.mp3",
+   "ex_audio": "de/a2/l11_e02.mp3"
+  },
+  {
+   "de": "wollte",
+   "ar": "كان عايز",
+   "ex_de": "Ich wollte dich anrufen.",
+   "ex_ar": "كنت عايز أكلمك.",
+   "audio": "de/a2/l11_w03.mp3",
+   "ex_audio": "de/a2/l11_e03.mp3"
+  },
+  {
+   "de": "durfte",
+   "ar": "كان مسموح له",
+   "ex_de": "Ich durfte nicht rauchen.",
+   "ex_ar": "مكانش مسموح لي أدخن.",
+   "audio": "de/a2/l11_w04.mp3",
+   "ex_audio": "de/a2/l11_e04.mp3"
+  },
+  {
+   "de": "sollte",
+   "ar": "كان المفروض",
+   "ex_de": "Ich sollte mehr lernen.",
+   "ex_ar": "كان المفروض أتعلم أكتر.",
+   "audio": "de/a2/l11_w05.mp3",
+   "ex_audio": "de/a2/l11_e05.mp3"
+  },
+  {
+   "de": "deshalb",
+   "ar": "عشان كده",
+   "ex_de": "Ich war krank, deshalb konnte ich nicht kommen.",
+   "ex_ar": "كنت عيان، عشان كده مقدرتش أجي.",
+   "audio": "de/a2/l11_w06.mp3",
+   "ex_audio": "de/a2/l11_e06.mp3"
+  },
+  {
+   "de": "der Termin",
+   "ar": "الميعاد",
+   "ex_de": "Ich hatte einen Termin.",
+   "ex_ar": "كان عندي ميعاد.",
+   "audio": "de/a2/l11_w07.mp3",
+   "ex_audio": "de/a2/l11_e07.mp3"
+  },
+  {
+   "de": "leider",
+   "ar": "للأسف",
+   "ex_de": "Leider musste ich gehen.",
+   "ex_ar": "للأسف كان لازم أمشي.",
+   "audio": "de/a2/l11_w08.mp3",
+   "ex_audio": "de/a2/l11_e08.mp3"
+  },
+  {
+   "de": "damals",
+   "ar": "ساعتها",
+   "ex_de": "Damals konnte ich nicht gut sprechen.",
+   "ex_ar": "ساعتها مكنتش أتكلم كويس.",
+   "audio": "de/a2/l11_w09.mp3",
+   "ex_audio": "de/a2/l11_e09.mp3"
+  },
+  {
+   "de": "die Zeit",
+   "ar": "الوقت",
+   "ex_de": "Ich hatte keine Zeit.",
+   "ex_ar": "مكنش عندي وقت.",
+   "audio": "de/a2/l11_w10.mp3",
+   "ex_audio": "de/a2/l11_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich konnte gestern nicht kommen.",
+   "ar": "مقدرتش أجي امبارح.",
+   "audio": "de/a2/l11_s01.mp3"
+  },
+  {
+   "de": "Ich musste lange warten.",
+   "ar": "كان لازم أستنى كتير.",
+   "audio": "de/a2/l11_s02.mp3"
+  },
+  {
+   "de": "Ich wollte dich anrufen, aber ich hatte keine Zeit.",
+   "ar": "كنت عايز أكلمك، بس مكنش عندي وقت.",
+   "audio": "de/a2/l11_s03.mp3"
+  },
+  {
+   "de": "Wir durften nicht rauchen.",
+   "ar": "مكانش مسموح لنا ندخن.",
+   "audio": "de/a2/l11_s04.mp3"
+  },
+  {
+   "de": "Ich sollte mehr lernen.",
+   "ar": "كان المفروض أتعلم أكتر.",
+   "audio": "de/a2/l11_s05.mp3"
+  },
+  {
+   "de": "Damals konnte ich nicht gut Deutsch sprechen.",
+   "ar": "ساعتها مكنتش أتكلم ألماني كويس.",
+   "audio": "de/a2/l11_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ein schwieriger Tag",
+  "de": "Gestern wollte ich früh zur Arbeit gehen. Aber mein Auto war kaputt, deshalb musste ich mit dem Bus fahren. Der Bus kam spät und ich konnte nicht pünktlich sein. Mein Chef sagte, ich sollte früher aufstehen. Am Abend wollte ich lernen, aber ich war zu müde.",
+  "ar": "امبارح كنت عايز أروح الشغل بدري. بس عربيتي باظت، عشان كده كان لازم أروح بالأتوبيس. الأتوبيس جه متأخر ومقدرتش أكون في الميعاد. مديري قال إني المفروض أصحى بدري. بالليل كنت عايز أذاكر، بس كنت تعبان أوي.",
+  "notes": [
+   "kaputt = بايظ.",
+   "pünktlich = في الميعاد.",
+   "der Chef = المدير."
+  ],
+  "audio": "de/a2/l11_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف في الماضي: ich ___ (können) nicht kommen",
+   "answer": "konnte",
+   "hint": "können → konnte"
+  },
+  {
+   "prompt": "صرّف في الماضي: ich ___ (müssen) arbeiten",
+   "answer": "musste",
+   "hint": "müssen → musste"
+  },
+  {
+   "prompt": "اكتب بالألماني: كنت عايز أكلمك",
+   "answer": "Ich wollte dich anrufen",
+   "hint": "wollte + anrufen"
+  },
+  {
+   "prompt": "اكتب بالألماني: كان المفروض أتعلم أكتر",
+   "answer": "Ich sollte mehr lernen",
+   "hint": "sollte + lernen"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الماضي من können مع ich =",
+   "options": [
+    "konnte",
+    "konnte ich",
+    "gekonnt",
+    "könnte"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«كان لازم أشتغل» =",
+   "options": [
+    "Ich musste arbeiten",
+    "Ich musste gearbeitet",
+    "Ich habe gemusst arbeiten",
+    "Ich sollte arbeiten gemusst"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l11_w05.mp3",
+   "options": [
+    "كان عايز",
+    "كان المفروض",
+    "كان يقدر",
+    "كان لازم"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "الماضي من dürfen مع ich =",
+   "options": [
+    "durfte",
+    "gedurft",
+    "dürfte",
+    "durft"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: مقدرتش أنام",
+   "answer": "Ich konnte nicht schlafen"
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich sollte mehr lernen» معناها:",
+   "options": [
+    "كان المفروض أتعلم أكتر",
+    "مقدرتش أتعلم",
+    "مكنتش عايز أتعلم",
+    "اتعلمت أكتر"
+   ],
+   "a": 0
+  }
+ ]
+}

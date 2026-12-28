@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l29",
+ "level": "A2",
+ "num": 29,
+ "title": "مراجعة الأزمنة",
+ "goal": "تفرّق بين المضارع والماضي والمستقبل وتستخدمهم صح.",
+ "explain": [
+  {
+   "title": "المضارع",
+   "body": "Ich lerne Deutsch = بتعلم ألماني.\nبيستخدم للمضارع وللمستقبل القريب مع كلمة وقت: Morgen lerne ich Deutsch."
+  },
+  {
+   "title": "الماضي",
+   "body": "Perfekt في الكلام: Ich habe gelernt.\nPerfekt مع sein للحركة: Ich bin gefahren.\nPräteritum في الحكاية ومع الأفعال المساعدة: Ich war، ich hatte، ich konnte."
+  },
+  {
+   "title": "المستقبل",
+   "body": "werden + المصدر: Ich werde lernen.\nوفي الكلام: المضارع + كلمة وقت (Morgen lerne ich)."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "lernen",
+   "ar": "يتعلم",
+   "ex_de": "Ich lerne Deutsch.",
+   "ex_ar": "بتعلم ألماني.",
+   "audio": "de/a2/l29_w01.mp3",
+   "ex_audio": "de/a2/l29_e01.mp3"
+  },
+  {
+   "de": "gelernt",
+   "ar": "اتعلم",
+   "ex_de": "Ich habe gelernt.",
+   "ex_ar": "اتعلمت.",
+   "audio": "de/a2/l29_w02.mp3",
+   "ex_audio": "de/a2/l29_e02.mp3"
+  },
+  {
+   "de": "werden",
+   "ar": "هيبقى",
+   "ex_de": "Ich werde lernen.",
+   "ex_ar": "هتعلم.",
+   "audio": "de/a2/l29_w03.mp3",
+   "ex_audio": "de/a2/l29_e03.mp3"
+  },
+  {
+   "de": "war",
+   "ar": "كان",
+   "ex_de": "Ich war dort.",
+   "ex_ar": "كنت هناك.",
+   "audio": "de/a2/l29_w04.mp3",
+   "ex_audio": "de/a2/l29_e04.mp3"
+  },
+  {
+   "de": "hatte",
+   "ar": "كان عنده",
+   "ex_de": "Ich hatte Zeit.",
+   "ex_ar": "كان عندي وقت.",
+   "audio": "de/a2/l29_w05.mp3",
+   "ex_audio": "de/a2/l29_e05.mp3"
+  },
+  {
+   "de": "gestern",
+   "ar": "امبارح",
+   "ex_de": "Gestern habe ich gelernt.",
+   "ex_ar": "امبارح اتعلمت.",
+   "audio": "de/a2/l29_w06.mp3",
+   "ex_audio": "de/a2/l29_e06.mp3"
+  },
+  {
+   "de": "morgen",
+   "ar": "بكرة",
+   "ex_de": "Morgen lerne ich.",
+   "ex_ar": "بكرة بتعلم.",
+   "audio": "de/a2/l29_w07.mp3",
+   "ex_audio": "de/a2/l29_e07.mp3"
+  },
+  {
+   "de": "heute",
+   "ar": "النهاردة",
+   "ex_de": "Heute arbeite ich.",
+   "ex_ar": "النهاردة بشتغل.",
+   "audio": "de/a2/l29_w08.mp3",
+   "ex_audio": "de/a2/l29_e08.mp3"
+  },
+  {
+   "de": "die Zeitform",
+   "ar": "الزمن",
+   "ex_de": "Die Zeitform ist wichtig.",
+   "ex_ar": "الزمن مهم.",
+   "audio": "de/a2/l29_w09.mp3",
+   "ex_audio": "de/a2/l29_e09.mp3"
+  },
+  {
+   "de": "das Beispiel",
+   "ar": "المثال",
+   "ex_de": "Hier ist ein Beispiel.",
+   "ex_ar": "ده مثال.",
+   "audio": "de/a2/l29_w10.mp3",
+   "ex_audio": "de/a2/l29_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich lerne jeden Tag Deutsch.",
+   "ar": "بتعلم ألماني كل يوم.",
+   "audio": "de/a2/l29_s01.mp3"
+  },
+  {
+   "de": "Gestern habe ich zwei Stunden gelernt.",
+   "ar": "امبارح اتعلمت ساعتين.",
+   "audio": "de/a2/l29_s02.mp3"
+  },
+  {
+   "de": "Ich war gestern zu Hause.",
+   "ar": "كنت في البيت امبارح.",
+   "audio": "de/a2/l29_s03.mp3"
+  },
+  {
+   "de": "Morgen werde ich nach Berlin fahren.",
+   "ar": "بكرة هسافر برلين.",
+   "audio": "de/a2/l29_s04.mp3"
+  },
+  {
+   "de": "Ich bin früh aufgestanden.",
+   "ar": "صحيت بدري.",
+   "audio": "de/a2/l29_s05.mp3"
+  },
+  {
+   "de": "Ich hatte keine Zeit, deshalb habe ich nicht gelernt.",
+   "ar": "مكنش عندي وقت، عشان كده مكنتش اتعلمت.",
+   "audio": "de/a2/l29_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mein Tag in drei Zeiten",
+  "de": "Gestern war ich sehr müde, aber ich habe trotzdem gelernt. Heute arbeite ich und ich lerne am Abend. Morgen werde ich früh aufstehen und ich werde die Prüfung machen. Ich hoffe, dass alles gut wird. Letzte Woche hatte ich viel Zeit und ich habe jeden Tag zwei Stunden gelernt.",
+  "ar": "امبارح كنت تعبان جداً، بس اتعلمت برضه. النهاردة بشتغل وبتعلم بالليل. بكرة هصحى بدري وهعمل الامتحان. أتمنى كل حاجة تبقى كويسة. الأسبوع اللي فات كان عندي وقت كتير واتعلمت كل يوم ساعتين.",
+  "notes": [
+   "trotzdem = ومع ذلك.",
+   "letzte Woche = الأسبوع اللي فات.",
+   "hoffen = يتمنى."
+  ],
+  "audio": "de/a2/l29_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: ich ___ (lernen) jeden Tag",
+   "answer": "lerne",
+   "hint": "المضارع"
+  },
+  {
+   "prompt": "صرّف: ich ___ (lernen) gestern (Perfekt)",
+   "answer": "habe gelernt",
+   "hint": "haben + gelernt"
+  },
+  {
+   "prompt": "اكتب بالألماني: بكرة هسافر برلين",
+   "answer": "Morgen werde ich nach Berlin fahren",
+   "hint": "werden + المصدر"
+  },
+  {
+   "prompt": "اكتب بالألماني: كنت في البيت امبارح",
+   "answer": "Ich war gestern zu Hause",
+   "hint": "war"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الماضي من lernen في الكلام =",
+   "options": [
+    "ich habe gelernt",
+    "ich lernte immer",
+    "ich werde lernen",
+    "ich lerne"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«بكرة هسافر» =",
+   "options": [
+    "Morgen werde ich fahren",
+    "Morgen bin ich fahren",
+    "Morgen habe ich fahren",
+    "Morgen fahre ich werden"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l29_w04.mp3",
+   "options": [
+    "يتعلم",
+    "اتعلم",
+    "هيبقى",
+    "كان"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich bin gefahren» معناها:",
+   "options": [
+    "سافرت",
+    "هسافر",
+    "بسافر",
+    "كنت بسافر"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: امبارح اتعلمت ألماني",
+   "answer": "Gestern habe ich Deutsch gelernt"
+  },
+  {
+   "type": "mcq",
+   "q": "مع الأفعال المساعدة في الحكاية نستخدم:",
+   "options": [
+    "Präteritum",
+    "Perfekt",
+    "Futur",
+    "Präsens"
+   ],
+   "a": 0
+  }
+ ]
+}

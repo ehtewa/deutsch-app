@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l12",
+ "level": "A2",
+ "num": 12,
+ "title": "obwohl: رغم إن",
+ "goal": "تقول «رغم إن» وتربط جملتين متضادتين.",
+ "explain": [
+  {
+   "title": "obwohl = رغم إن",
+   "body": "obwohl بتربط حاجة عكس المتوقع، والفعل بيروح آخر الجملة.\nObwohl es regnet, gehe ich spazieren = رغم إن الدنيا بتمطر، بخرج أتمشى.\nObwohl ich müde war, habe ich gearbeitet = رغم إني كنت تعبان، اشتغلت."
+  },
+  {
+   "title": "الفرق بين obwohl و trotzdem",
+   "body": "obwohl = جملة فرعية (الفعل في الآخر).\nObwohl ich krank bin, gehe ich zur Arbeit.\ntrotzdem = رابط عادي (الفعل بعدها على طول).\nIch bin krank, trotzdem gehe ich zur Arbeit.\nنفس المعنى، ترتيب مختلف."
+  },
+  {
+   "title": "ترتيب الجملة",
+   "body": "لو obwohl جت الأول: obwohl + فاعل + ... + فعل، فاصلة، بعدها فعل + فاعل.\nObwohl ich wenig Zeit habe, lerne ich jeden Tag.\nولو جت في النص: Ich lerne jeden Tag, obwohl ich wenig Zeit habe."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "obwohl",
+   "ar": "رغم إن",
+   "ex_de": "Obwohl es regnet, gehe ich spazieren.",
+   "ex_ar": "رغم إن الدنيا بتمطر، بخرج أتمشى.",
+   "audio": "de/a2/l12_w01.mp3",
+   "ex_audio": "de/a2/l12_e01.mp3"
+  },
+  {
+   "de": "trotzdem",
+   "ar": "ومع ذلك",
+   "ex_de": "Es regnet, trotzdem gehe ich spazieren.",
+   "ex_ar": "الدنيا بتمطر، ومع ذلك بخرج أتمشى.",
+   "audio": "de/a2/l12_w02.mp3",
+   "ex_audio": "de/a2/l12_e02.mp3"
+  },
+  {
+   "de": "müde",
+   "ar": "تعبان",
+   "ex_de": "Obwohl ich müde bin, lerne ich.",
+   "ex_ar": "رغم إني تعبان، بتعلم.",
+   "audio": "de/a2/l12_w03.mp3",
+   "ex_audio": "de/a2/l12_e03.mp3"
+  },
+  {
+   "de": "wenig",
+   "ar": "قليل",
+   "ex_de": "Ich habe wenig Zeit.",
+   "ex_ar": "عندي وقت قليل.",
+   "audio": "de/a2/l12_w04.mp3",
+   "ex_audio": "de/a2/l12_e04.mp3"
+  },
+  {
+   "de": "trotz",
+   "ar": "رغم (قبل اسم)",
+   "ex_de": "Trotz des Regens gehe ich spazieren.",
+   "ex_ar": "رغم المطر، بخرج أتمشى.",
+   "audio": "de/a2/l12_w05.mp3",
+   "ex_audio": "de/a2/l12_e05.mp3"
+  },
+  {
+   "de": "der Regen",
+   "ar": "المطر",
+   "ex_de": "Der Regen ist stark.",
+   "ex_ar": "المطر قوي.",
+   "audio": "de/a2/l12_w06.mp3",
+   "ex_audio": "de/a2/l12_e06.mp3"
+  },
+  {
+   "de": "spazieren gehen",
+   "ar": "يتمشى",
+   "ex_de": "Ich gehe spazieren.",
+   "ex_ar": "بخرج أتمشى.",
+   "audio": "de/a2/l12_w07.mp3",
+   "ex_audio": "de/a2/l12_e07.mp3"
+  },
+  {
+   "de": "arbeiten",
+   "ar": "يشتغل",
+   "ex_de": "Obwohl ich krank war, habe ich gearbeitet.",
+   "ex_ar": "رغم إني كنت عيان، اشتغلت.",
+   "audio": "de/a2/l12_w08.mp3",
+   "ex_audio": "de/a2/l12_e08.mp3"
+  },
+  {
+   "de": "krank",
+   "ar": "عيان",
+   "ex_de": "Ich bin krank.",
+   "ex_ar": "أنا عيان.",
+   "audio": "de/a2/l12_w09.mp3",
+   "ex_audio": "de/a2/l12_e09.mp3"
+  },
+  {
+   "de": "trotzdem",
+   "ar": "برضه",
+   "ex_de": "Er ist jung, trotzdem arbeitet er viel.",
+   "ex_ar": "هو صغير، ومع ذلك بيشتغل كتير.",
+   "audio": "de/a2/l12_w10.mp3",
+   "ex_audio": "de/a2/l12_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Obwohl es regnet, gehe ich spazieren.",
+   "ar": "رغم إن الدنيا بتمطر، بخرج أتمشى.",
+   "audio": "de/a2/l12_s01.mp3"
+  },
+  {
+   "de": "Obwohl ich müde war, habe ich gearbeitet.",
+   "ar": "رغم إني كنت تعبان، اشتغلت.",
+   "audio": "de/a2/l12_s02.mp3"
+  },
+  {
+   "de": "Ich lerne jeden Tag, obwohl ich wenig Zeit habe.",
+   "ar": "بتعلم كل يوم رغم إن عندي وقت قليل.",
+   "audio": "de/a2/l12_s03.mp3"
+  },
+  {
+   "de": "Obwohl er jung ist, arbeitet er viel.",
+   "ar": "رغم إنه صغير، بيشتغل كتير.",
+   "audio": "de/a2/l12_s04.mp3"
+  },
+  {
+   "de": "Trotz des Regens gehe ich spazieren.",
+   "ar": "رغم المطر، بخرج أتمشى.",
+   "audio": "de/a2/l12_s05.mp3"
+  },
+  {
+   "de": "Sie kommt, obwohl sie krank ist.",
+   "ar": "هي جاية رغم إنها عيانة.",
+   "audio": "de/a2/l12_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ein langer Tag",
+  "de": "Obwohl ich nur vier Stunden geschlafen habe, bin ich heute zur Arbeit gegangen. Obwohl die Arbeit schwer war, war ich zufrieden. Trotzdem war ich am Abend sehr müde. Ich habe Deutsch gelernt, obwohl ich keine Lust hatte. Morgen werde ich länger schlafen.",
+  "ar": "رغم إني نمت أربع ساعات بس، رحت الشغل النهاردة. رغم إن الشغل كان صعب، كنت راضي. ومع ذلك كنت تعبان جداً بالليل. اتعلمت ألماني رغم إن مكنش عندي نفس. بكرة هنام أكتر.",
+  "notes": [
+   "nur = بس / فقط.",
+   "zufrieden = راضي.",
+   "die Lust haben = يكون عنده نفس."
+  ],
+  "audio": "de/a2/l12_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: ___ es regnet, gehe ich spazieren.",
+   "answer": "Obwohl",
+   "hint": "رغم إن"
+  },
+  {
+   "prompt": "كمّل: Ich bin krank, ___ gehe ich zur Arbeit.",
+   "answer": "trotzdem",
+   "hint": "ومع ذلك"
+  },
+  {
+   "prompt": "اكتب بالألماني: رغم إني تعبان، بتعلم",
+   "answer": "Obwohl ich müde bin, lerne ich",
+   "hint": "bin في الآخر"
+  },
+  {
+   "prompt": "اكتب بالألماني: رغم إن الشغل صعب، هو بيشتغل",
+   "answer": "Obwohl die Arbeit schwer ist, arbeitet er",
+   "hint": "ist في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "بعد obwohl الفعل بيقعد فين؟",
+   "options": [
+    "آخر الجملة",
+    "أول الجملة",
+    "تاني كلمة",
+    "بعد الفاعل"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«رغم إن الدنيا بتمطر» =",
+   "options": [
+    "Obwohl es regnet",
+    "Trotzdem es regnet",
+    "Obwohl regnet es",
+    "Trotz es regnet"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l12_w02.mp3",
+   "options": [
+    "ومع ذلك",
+    "رغم إن",
+    "تعبان",
+    "قليل"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الفرق بين obwohl و trotzdem:",
+   "options": [
+    "obwohl جملة فرعية وtrotzdem رابط عادي",
+    "مفيش فرق",
+    "trotzdem جملة فرعية",
+    "obwohl بتيجي في الأول بس"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: رغم إن عندي وقت قليل، بتعلم كل يوم",
+   "answer": "Obwohl ich wenig Zeit habe, lerne ich jeden Tag"
+  },
+  {
+   "type": "mcq",
+   "q": "«Er arbeitet viel, obwohl er jung ist» معناها:",
+   "options": [
+    "بيشتغل كتير رغم إنه صغير",
+    "بيشتغل قليل لأنه صغير",
+    "هو صغير عشان بيشتغل",
+    "مبيشتغلش خالص"
+   ],
+   "a": 0
+  }
+ ]
+}

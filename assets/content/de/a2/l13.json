@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l13",
+ "level": "A2",
+ "num": 13,
+ "title": "السؤال غير المباشر",
+ "goal": "تسأل بأدب: ممكن تقولي فين المحطة؟",
+ "explain": [
+  {
+   "title": "السؤال المباشر وغير المباشر",
+   "body": "مباشر: Wo ist der Bahnhof? = المحطة فين؟\nغير مباشر: Können Sie mir sagen, wo der Bahnhof ist? = ممكن تقولي المحطة فين؟\nخد بالك: في غير المباشر الفعل بيروح آخر الجملة."
+  },
+  {
+   "title": "مع سؤال نعم/لا",
+   "body": "لو السؤال ملهوش أداة استفهام، بنستخدم ob.\nKommen Sie morgen? → Ich möchte wissen, ob Sie morgen kommen = عايز أعرف إذا كنت جاي بكرة.\nIch weiß nicht, ob er Zeit hat = مش عارف إذا كان عنده وقت."
+  },
+  {
+   "title": "تعبيرات مؤدبة",
+   "body": "Können Sie mir sagen, ...? = ممكن تقولي...\nIch möchte wissen, ... = عايز أعرف...\nWissen Sie, ...? = تعرف...\nIch habe eine Frage: ... = عندي سؤال..."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "ob",
+   "ar": "إذا / هل",
+   "ex_de": "Ich weiß nicht, ob er kommt.",
+   "ex_ar": "مش عارف إذا كان جاي.",
+   "audio": "de/a2/l13_w01.mp3",
+   "ex_audio": "de/a2/l13_e01.mp3"
+  },
+  {
+   "de": "wissen",
+   "ar": "يعرف",
+   "ex_de": "Ich möchte wissen, wo er wohnt.",
+   "ex_ar": "عايز أعرف هو ساكن فين.",
+   "audio": "de/a2/l13_w02.mp3",
+   "ex_audio": "de/a2/l13_e02.mp3"
+  },
+  {
+   "de": "die Frage",
+   "ar": "السؤال",
+   "ex_de": "Ich habe eine Frage.",
+   "ex_ar": "عندي سؤال.",
+   "audio": "de/a2/l13_w03.mp3",
+   "ex_audio": "de/a2/l13_e03.mp3"
+  },
+  {
+   "de": "sagen",
+   "ar": "يقول",
+   "ex_de": "Können Sie mir sagen, wo der Bahnhof ist?",
+   "ex_ar": "ممكن تقولي المحطة فين؟",
+   "audio": "de/a2/l13_w04.mp3",
+   "ex_audio": "de/a2/l13_e04.mp3"
+  },
+  {
+   "de": "der Bahnhof",
+   "ar": "محطة القطر",
+   "ex_de": "Der Bahnhof ist dort.",
+   "ex_ar": "المحطة هناك.",
+   "audio": "de/a2/l13_w05.mp3",
+   "ex_audio": "de/a2/l13_e05.mp3"
+  },
+  {
+   "de": "der Termin",
+   "ar": "الميعاد",
+   "ex_de": "Wissen Sie, wann der Termin ist?",
+   "ex_ar": "تعرف الميعاد إمتى؟",
+   "audio": "de/a2/l13_w06.mp3",
+   "ex_audio": "de/a2/l13_e06.mp3"
+  },
+  {
+   "de": "die Zeit",
+   "ar": "الوقت",
+   "ex_de": "Ich weiß nicht, ob ich Zeit habe.",
+   "ex_ar": "مش عارف إذا كان عندي وقت.",
+   "audio": "de/a2/l13_w07.mp3",
+   "ex_audio": "de/a2/l13_e07.mp3"
+  },
+  {
+   "de": "vielleicht",
+   "ar": "يمكن",
+   "ex_de": "Vielleicht kommt er später.",
+   "ex_ar": "يمكن ييجي بعدين.",
+   "audio": "de/a2/l13_w08.mp3",
+   "ex_audio": "de/a2/l13_e08.mp3"
+  },
+  {
+   "de": "die Adresse",
+   "ar": "العنوان",
+   "ex_de": "Können Sie mir die Adresse sagen?",
+   "ex_ar": "ممكن تقولي العنوان؟",
+   "audio": "de/a2/l13_w09.mp3",
+   "ex_audio": "de/a2/l13_e09.mp3"
+  },
+  {
+   "de": "das Büro",
+   "ar": "المكتب",
+   "ex_de": "Das Büro ist im dritten Stock.",
+   "ex_ar": "المكتب في الدور التالت.",
+   "audio": "de/a2/l13_w10.mp3",
+   "ex_audio": "de/a2/l13_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Können Sie mir sagen, wo der Bahnhof ist?",
+   "ar": "ممكن تقولي المحطة فين؟",
+   "audio": "de/a2/l13_s01.mp3"
+  },
+  {
+   "de": "Ich möchte wissen, ob er morgen kommt.",
+   "ar": "عايز أعرف إذا كان جاي بكرة.",
+   "audio": "de/a2/l13_s02.mp3"
+  },
+  {
+   "de": "Wissen Sie, wann der Kurs beginnt?",
+   "ar": "تعرف الكورس بيبدأ إمتى؟",
+   "audio": "de/a2/l13_s03.mp3"
+  },
+  {
+   "de": "Ich weiß nicht, ob ich Zeit habe.",
+   "ar": "مش عارف إذا كان عندي وقت.",
+   "audio": "de/a2/l13_s04.mp3"
+  },
+  {
+   "de": "Können Sie mir sagen, wie viel das kostet?",
+   "ar": "ممكن تقولي ده بكام؟",
+   "audio": "de/a2/l13_s05.mp3"
+  },
+  {
+   "de": "Ich habe eine Frage: Wo ist das Büro?",
+   "ar": "عندي سؤال: المكتب فين؟",
+   "audio": "de/a2/l13_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Im Büro",
+  "de": "Guten Tag, ich habe eine Frage. Können Sie mir sagen, wo das Büro von Herrn Weber ist? Ich weiß nicht, ob er heute da ist. Wissen Sie, wann er kommt? Ich möchte wissen, ob ich einen Termin brauche. Vielen Dank für Ihre Hilfe.",
+  "ar": "نهارك سعيد، عندي سؤال. ممكن تقولي مكتب مستر ڤيبر فين؟ مش عارف إذا كان موجود النهاردة. تعرف هو بييجي إمتى؟ عايز أعرف إذا كنت محتاج ميعاد. شكراً جزيلاً على مساعدتك.",
+  "notes": [
+   "da sein = يكون موجود.",
+   "Vielen Dank = شكراً جزيلاً.",
+   "brauchen = يحتاج."
+  ],
+  "audio": "de/a2/l13_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Ich weiß nicht, ___ er kommt.",
+   "answer": "ob",
+   "hint": "إذا"
+  },
+  {
+   "prompt": "كمّل: Können Sie mir sagen, wo der Bahnhof ___?",
+   "answer": "ist",
+   "hint": "الفعل في الآخر"
+  },
+  {
+   "prompt": "اكتب بالألماني: ممكن تقولي المحطة فين؟",
+   "answer": "Können Sie mir sagen, wo der Bahnhof ist",
+   "hint": "ist في الآخر"
+  },
+  {
+   "prompt": "اكتب بالألماني: عايز أعرف إذا كان عنده وقت",
+   "answer": "Ich möchte wissen, ob er Zeit hat",
+   "hint": "hat في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "في السؤال غير المباشر الفعل بيقعد فين؟",
+   "options": [
+    "آخر الجملة",
+    "بعد الأداة",
+    "أول الجملة",
+    "قبل الفاعل"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "السؤال اللي ملهوش أداة استفهام بيفتح بـ:",
+   "options": [
+    "ob",
+    "dass",
+    "weil",
+    "wenn"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l13_w09.mp3",
+   "options": [
+    "إذا / هل",
+    "يعرف",
+    "السؤال",
+    "العنوان"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich möchte wissen, ob er kommt» معناها:",
+   "options": [
+    "عايز أعرف إذا كان جاي",
+    "عايز أعرف هو فين",
+    "عايز أعرف هو مين",
+    "عايز أعرف هو عمل إيه"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: تعرف الميعاد إمتى؟",
+   "answer": "Wissen Sie, wann der Termin ist"
+  },
+  {
+   "type": "mcq",
+   "q": "«Können Sie mir sagen, ...?» بتستخدم عشان:",
+   "options": [
+    "تسأل بأدب",
+    "تأمر حد",
+    "تنفي حاجة",
+    "تحكي حكاية"
+   ],
+   "a": 0
+  }
+ ]
+}

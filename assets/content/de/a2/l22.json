@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l22",
+ "level": "A2",
+ "num": 22,
+ "title": "التليفون والمواعيد",
+ "goal": "تكلم حد في التليفون، تأجل ميعاد، وتسيب رسالة.",
+ "explain": [
+  {
+   "title": "في التليفون",
+   "body": "Guten Tag, hier ist Ahmed = نهارك سعيد، أنا أحمد.\nKann ich bitte mit Herrn Weber sprechen? = ممكن أتكلم مع مستر ڤيبر؟\nEinen Moment, bitte = لحظة لو سمحت.\nEr ist gerade nicht da = هو مش موجود دلوقتي.\nKann ich eine Nachricht hinterlassen? = ممكن أسيب رسالة؟"
+  },
+  {
+   "title": "تأجيل ميعاد",
+   "body": "Ich möchte einen Termin verschieben = عايز أأجل ميعاد.\nKönnen wir den Termin auf Montag verschieben? = ممكن نأجل الميعاد للاتنين؟\nPasst Ihnen Dienstag um zehn? = التلات الساعة عشرة يناسبك؟\nDas passt mir gut = ده مناسب ليّا."
+  },
+  {
+   "title": "إنهاء المكالمة",
+   "body": "Vielen Dank für Ihre Hilfe = شكراً جزيلاً على مساعدتك.\nAuf Wiederhören! = إلى اللقاء (في التليفون).\nTschüss = باي (ودّي).\nIch rufe später noch einmal an = هكلم تاني بعدين."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "anrufen",
+   "ar": "يكلم بالتليفون",
+   "ex_de": "Ich rufe später an.",
+   "ex_ar": "هكلم بعدين.",
+   "audio": "de/a2/l22_w01.mp3",
+   "ex_audio": "de/a2/l22_e01.mp3"
+  },
+  {
+   "de": "der Termin",
+   "ar": "الميعاد",
+   "ex_de": "Ich habe einen Termin.",
+   "ex_ar": "عندي ميعاد.",
+   "audio": "de/a2/l22_w02.mp3",
+   "ex_audio": "de/a2/l22_e02.mp3"
+  },
+  {
+   "de": "verschieben",
+   "ar": "يأجل",
+   "ex_de": "Ich möchte den Termin verschieben.",
+   "ex_ar": "عايز أأجل الميعاد.",
+   "audio": "de/a2/l22_w03.mp3",
+   "ex_audio": "de/a2/l22_e03.mp3"
+  },
+  {
+   "de": "die Nachricht",
+   "ar": "الرسالة",
+   "ex_de": "Kann ich eine Nachricht hinterlassen?",
+   "ex_ar": "ممكن أسيب رسالة؟",
+   "audio": "de/a2/l22_w04.mp3",
+   "ex_audio": "de/a2/l22_e04.mp3"
+  },
+  {
+   "de": "hinterlassen",
+   "ar": "يسيب",
+   "ex_de": "Ich hinterlasse eine Nachricht.",
+   "ex_ar": "بسيب رسالة.",
+   "audio": "de/a2/l22_w05.mp3",
+   "ex_audio": "de/a2/l22_e05.mp3"
+  },
+  {
+   "de": "gerade",
+   "ar": "دلوقتي / حاليًا",
+   "ex_de": "Er ist gerade nicht da.",
+   "ex_ar": "هو مش موجود دلوقتي.",
+   "audio": "de/a2/l22_w06.mp3",
+   "ex_audio": "de/a2/l22_e06.mp3"
+  },
+  {
+   "de": "passen",
+   "ar": "يناسب",
+   "ex_de": "Passt Ihnen Montag?",
+   "ex_ar": "الاتنين يناسبك؟",
+   "audio": "de/a2/l22_w07.mp3",
+   "ex_audio": "de/a2/l22_e07.mp3"
+  },
+  {
+   "de": "der Moment",
+   "ar": "اللحظة",
+   "ex_de": "Einen Moment, bitte.",
+   "ex_ar": "لحظة لو سمحت.",
+   "audio": "de/a2/l22_w08.mp3",
+   "ex_audio": "de/a2/l22_e08.mp3"
+  },
+  {
+   "de": "später",
+   "ar": "بعدين",
+   "ex_de": "Ich rufe später an.",
+   "ex_ar": "هكلم بعدين.",
+   "audio": "de/a2/l22_w09.mp3",
+   "ex_audio": "de/a2/l22_e09.mp3"
+  },
+  {
+   "de": "Auf Wiederhören",
+   "ar": "إلى اللقاء (تليفون)",
+   "ex_de": "Auf Wiederhören!",
+   "ex_ar": "إلى اللقاء!",
+   "audio": "de/a2/l22_w10.mp3",
+   "ex_audio": "de/a2/l22_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Guten Tag, hier ist Ahmed.",
+   "ar": "نهارك سعيد، أنا أحمد.",
+   "audio": "de/a2/l22_s01.mp3"
+  },
+  {
+   "de": "Kann ich bitte mit Herrn Weber sprechen?",
+   "ar": "ممكن أتكلم مع مستر ڤيبر؟",
+   "audio": "de/a2/l22_s02.mp3"
+  },
+  {
+   "de": "Er ist gerade nicht da.",
+   "ar": "هو مش موجود دلوقتي.",
+   "audio": "de/a2/l22_s03.mp3"
+  },
+  {
+   "de": "Ich möchte den Termin verschieben.",
+   "ar": "عايز أأجل الميعاد.",
+   "audio": "de/a2/l22_s04.mp3"
+  },
+  {
+   "de": "Passt Ihnen Dienstag um zehn Uhr?",
+   "ar": "التلات الساعة عشرة يناسبك؟",
+   "audio": "de/a2/l22_s05.mp3"
+  },
+  {
+   "de": "Auf Wiederhören!",
+   "ar": "إلى اللقاء!",
+   "audio": "de/a2/l22_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ein Telefonat",
+  "de": "Guten Tag, hier ist Ahmed. Ich habe einen Termin am Montag, aber ich kann nicht kommen. Kann ich den Termin verschieben? Ja, natürlich. Passt Ihnen Mittwoch um neun Uhr? Ja, das passt mir gut. Vielen Dank. Auf Wiederhören!",
+  "ar": "نهارك سعيد، أنا أحمد. عندي ميعاد يوم الاتنين، بس مش هقدر أجي. ممكن أأجل الميعاد؟ أيوه طبعاً. الأربع الساعة تسعة يناسبك؟ أيوه، ده مناسب ليّا. شكراً جزيلاً. إلى اللقاء!",
+  "notes": [
+   "natürlich = طبعاً.",
+   "verschieben = يأجل.",
+   "passt = يناسب."
+  ],
+  "audio": "de/a2/l22_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: عايز أأجل الميعاد",
+   "answer": "Ich möchte den Termin verschieben",
+   "hint": "verschieben"
+  },
+  {
+   "prompt": "اكتب بالألماني: هو مش موجود دلوقتي",
+   "answer": "Er ist gerade nicht da",
+   "hint": "gerade nicht da"
+  },
+  {
+   "prompt": "اكتب بالألماني: ممكن أسيب رسالة؟",
+   "answer": "Kann ich eine Nachricht hinterlassen",
+   "hint": "hinterlassen"
+  },
+  {
+   "prompt": "اكتب بالألماني: ده مناسب ليّا",
+   "answer": "Das passt mir gut",
+   "hint": "passt mir"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«ممكن أتكلم مع مستر ڤيبر؟» =",
+   "options": [
+    "Kann ich bitte mit Herrn Weber sprechen?",
+    "Kann ich bitte mit Herr Weber sprechen?",
+    "Ich spreche mit Herr Weber",
+    "Sprechen ich mit Herrn Weber?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى verschieben؟",
+   "options": [
+    "يأجل",
+    "يلغي",
+    "يحجز",
+    "يكلم"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l22_w07.mp3",
+   "options": [
+    "الميعاد",
+    "يأجل",
+    "يناسب",
+    "يكلم بالتليفون"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«Er ist gerade nicht da» معناها:",
+   "options": [
+    "هو مش موجود دلوقتي",
+    "هو موجود دلوقتي",
+    "هو جاي بعدين",
+    "هو مشغول"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ممكن أسيب رسالة؟",
+   "answer": "Kann ich eine Nachricht hinterlassen"
+  },
+  {
+   "type": "mcq",
+   "q": "«Auf Wiederhören!» بتتقال:",
+   "options": [
+    "في آخر مكالمة تليفون",
+    "في المطعم",
+    "عند الدكتور",
+    "في السفر"
+   ],
+   "a": 0
+  }
+ ]
+}

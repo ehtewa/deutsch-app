@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l18",
+ "level": "A2",
+ "num": 18,
+ "title": "الزمن في الجمل الفرعية: nachdem و bevor",
+ "goal": "تحكي ترتيب الأحداث: بعد ما عملت، وقبل ما أعمل.",
+ "explain": [
+  {
+   "title": "nachdem = بعد ما",
+   "body": "nachdem بتربط حدثين، والتاني بعد الأول.\nNachdem ich gegessen habe, gehe ich spazieren = بعد ما أكلت، بخرج أتمشى.\nNachdem ich aufgestanden war, habe ich gefrühstückt = بعد ما صحيت، فطرت.\nالفعل بيروح آخر الجملة."
+  },
+  {
+   "title": "bevor = قبل ما",
+   "body": "Bevor ich gehe, trinke ich Kaffee = قبل ما أمشي، بشرب قهوة.\nBevor du schläfst, lies ein Buch = قبل ما تنام، اقرا كتاب.\nالفعل في آخر الجملة الفرعية."
+  },
+  {
+   "title": "während = بينما",
+   "body": "Während ich koche, höre ich Musik = بينما بطبخ، بسمع مزيكا.\nWährend sie arbeitet, schläft das Kind = بينما هي بتشتغل، الطفل بينام."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "nachdem",
+   "ar": "بعد ما",
+   "ex_de": "Nachdem ich gegessen habe, gehe ich spazieren.",
+   "ex_ar": "بعد ما أكلت، بخرج أتمشى.",
+   "audio": "de/a2/l18_w01.mp3",
+   "ex_audio": "de/a2/l18_e01.mp3"
+  },
+  {
+   "de": "bevor",
+   "ar": "قبل ما",
+   "ex_de": "Bevor ich gehe, trinke ich Kaffee.",
+   "ex_ar": "قبل ما أمشي، بشرب قهوة.",
+   "audio": "de/a2/l18_w02.mp3",
+   "ex_audio": "de/a2/l18_e02.mp3"
+  },
+  {
+   "de": "während",
+   "ar": "بينما",
+   "ex_de": "Während ich koche, höre ich Musik.",
+   "ex_ar": "بينما بطبخ، بسمع مزيكا.",
+   "audio": "de/a2/l18_w03.mp3",
+   "ex_audio": "de/a2/l18_e03.mp3"
+  },
+  {
+   "de": "aufstehen",
+   "ar": "يصحى",
+   "ex_de": "Ich stehe um sechs Uhr auf.",
+   "ex_ar": "بصحى الساعة ستة.",
+   "audio": "de/a2/l18_w04.mp3",
+   "ex_audio": "de/a2/l18_e04.mp3"
+  },
+  {
+   "de": "frühstücken",
+   "ar": "يفطر",
+   "ex_de": "Ich frühstücke um sieben.",
+   "ex_ar": "بفطر الساعة سبعة.",
+   "audio": "de/a2/l18_w05.mp3",
+   "ex_audio": "de/a2/l18_e05.mp3"
+  },
+  {
+   "de": "schlafen",
+   "ar": "ينام",
+   "ex_de": "Das Kind schläft.",
+   "ex_ar": "الطفل بينام.",
+   "audio": "de/a2/l18_w06.mp3",
+   "ex_audio": "de/a2/l18_e06.mp3"
+  },
+  {
+   "de": "kochen",
+   "ar": "يطبخ",
+   "ex_de": "Ich koche das Essen.",
+   "ex_ar": "بطبخ الأكل.",
+   "audio": "de/a2/l18_w07.mp3",
+   "ex_audio": "de/a2/l18_e07.mp3"
+  },
+  {
+   "de": "lesen",
+   "ar": "يقرا",
+   "ex_de": "Ich lese ein Buch.",
+   "ex_ar": "بقرا كتاب.",
+   "audio": "de/a2/l18_w08.mp3",
+   "ex_audio": "de/a2/l18_e08.mp3"
+  },
+  {
+   "de": "zuerst",
+   "ar": "الأول",
+   "ex_de": "Zuerst lerne ich, dann esse ich.",
+   "ex_ar": "الأول بتعلم، وبعدين باكل.",
+   "audio": "de/a2/l18_w09.mp3",
+   "ex_audio": "de/a2/l18_e09.mp3"
+  },
+  {
+   "de": "danach",
+   "ar": "بعدها",
+   "ex_de": "Danach gehe ich schlafen.",
+   "ex_ar": "بعدها بروح أنام.",
+   "audio": "de/a2/l18_w10.mp3",
+   "ex_audio": "de/a2/l18_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Nachdem ich gegessen habe, gehe ich spazieren.",
+   "ar": "بعد ما أكلت، بخرج أتمشى.",
+   "audio": "de/a2/l18_s01.mp3"
+  },
+  {
+   "de": "Bevor ich gehe, trinke ich Kaffee.",
+   "ar": "قبل ما أمشي، بشرب قهوة.",
+   "audio": "de/a2/l18_s02.mp3"
+  },
+  {
+   "de": "Während ich koche, höre ich Musik.",
+   "ar": "بينما بطبخ، بسمع مزيكا.",
+   "audio": "de/a2/l18_s03.mp3"
+  },
+  {
+   "de": "Nachdem ich aufgestanden war, habe ich gefrühstückt.",
+   "ar": "بعد ما صحيت، فطرت.",
+   "audio": "de/a2/l18_s04.mp3"
+  },
+  {
+   "de": "Bevor du schläfst, lies ein Buch.",
+   "ar": "قبل ما تنام، اقرا كتاب.",
+   "audio": "de/a2/l18_s05.mp3"
+  },
+  {
+   "de": "Während sie arbeitet, schläft das Kind.",
+   "ar": "بينما هي بتشتغل، الطفل بينام.",
+   "audio": "de/a2/l18_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mein Morgen",
+  "de": "Nachdem ich aufgestanden bin, gehe ich ins Bad. Danach frühstücke ich. Bevor ich das Haus verlasse, prüfe ich meine Tasche. Während ich im Bus sitze, höre ich Deutsch. Bevor ich mit der Arbeit anfange, trinke ich einen Kaffee.",
+  "ar": "بعد ما بصحى، بروح الحمام. بعدها بفطر. قبل ما أسيب البيت، أراجع شنطتي. بينما أنا قاعد في الأتوبيس، بسمع ألماني. قبل ما أبدأ الشغل، بشرب قهوة.",
+  "notes": [
+   "das Haus verlassen = يسيب البيت.",
+   "prüfen = يراجع.",
+   "anfangen = يبدأ."
+  ],
+  "audio": "de/a2/l18_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: ___ ich gegessen habe, gehe ich spazieren.",
+   "answer": "Nachdem",
+   "hint": "بعد ما"
+  },
+  {
+   "prompt": "كمّل: ___ ich gehe, trinke ich Kaffee.",
+   "answer": "Bevor",
+   "hint": "قبل ما"
+  },
+  {
+   "prompt": "اكتب بالألماني: بينما بطبخ، بسمع مزيكا",
+   "answer": "Während ich koche, höre ich Musik",
+   "hint": "während + الفعل في الآخر"
+  },
+  {
+   "prompt": "اكتب بالألماني: قبل ما أنام، بقرا كتاب",
+   "answer": "Bevor ich schlafe, lese ich ein Buch",
+   "hint": "bevor + schlafe"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«بعد ما أكلت» =",
+   "options": [
+    "Nachdem ich gegessen habe",
+    "Bevor ich gegessen habe",
+    "Während ich gegessen habe",
+    "Ob ich gegessen habe"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«قبل ما أمشي» =",
+   "options": [
+    "Bevor ich gehe",
+    "Nachdem ich gehe",
+    "Während ich gehe",
+    "Wenn ich gehe"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l18_w06.mp3",
+   "options": [
+    "قبل ما",
+    "بينما",
+    "ينام",
+    "بعد ما"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«während» معناها:",
+   "options": [
+    "بينما",
+    "بعد ما",
+    "قبل ما",
+    "عشان"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: بعد ما بصحى، بفطر",
+   "answer": "Nachdem ich aufgestanden bin, frühstücke ich"
+  },
+  {
+   "type": "mcq",
+   "q": "في الجملة الفرعية الزمنية الفعل بيقعد فين؟",
+   "options": [
+    "آخر الجملة",
+    "أول الجملة",
+    "تاني كلمة",
+    "بعد الفاعل"
+   ],
+   "a": 0
+  }
+ ]
+}

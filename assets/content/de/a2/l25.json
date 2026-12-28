@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l25",
+ "level": "A2",
+ "num": 25,
+ "title": "البيئة والحياة اليومية",
+ "goal": "تتكلم عن فصل الزبالة والتوفير وحماية البيئة.",
+ "explain": [
+  {
+   "title": "الكلمات الأساسية",
+   "body": "die Umwelt = البيئة.\nder Müll = الزبالة.\ndie Mülltrennung = فصل الزبالة.\ndas Papier = الورق.\nder Plastik = البلاستيك.\ndas Glas = الإزاز.\ndie Flasche = الزجاجة."
+  },
+  {
+   "title": "أفعال مهمة",
+   "body": "trennen = يفصل.\nwegwerfen = يرمي.\nsparen = يوفر.\nverbrauchen = يستهلك.\nrecyceln = يعيد التدوير.\nIch trenne den Müll = بفصل الزبالة."
+  },
+  {
+   "title": "جمل مفيدة",
+   "body": "Wir sollten weniger Plastik benutzen = المفروض نستخدم بلاستيك أقل.\nIch spare Energie = بوفر طاقة.\nMan darf das nicht wegwerfen = ممنوع ترمي ده.\nDas ist gut für die Umwelt = ده كويس للبيئة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "die Umwelt",
+   "ar": "البيئة",
+   "ex_de": "Wir müssen die Umwelt schützen.",
+   "ex_ar": "لازم نحمي البيئة.",
+   "audio": "de/a2/l25_w01.mp3",
+   "ex_audio": "de/a2/l25_e01.mp3"
+  },
+  {
+   "de": "der Müll",
+   "ar": "الزبالة",
+   "ex_de": "Der Müll ist voll.",
+   "ex_ar": "الزبالة مليانة.",
+   "audio": "de/a2/l25_w02.mp3",
+   "ex_audio": "de/a2/l25_e02.mp3"
+  },
+  {
+   "de": "die Mülltrennung",
+   "ar": "فصل الزبالة",
+   "ex_de": "In Deutschland gibt es Mülltrennung.",
+   "ex_ar": "في ألمانيا فيه فصل زبالة.",
+   "audio": "de/a2/l25_w03.mp3",
+   "ex_audio": "de/a2/l25_e03.mp3"
+  },
+  {
+   "de": "das Papier",
+   "ar": "الورق",
+   "ex_de": "Papier kommt in die blaue Tonne.",
+   "ex_ar": "الورق بيروح الزبالة الزرقاء.",
+   "audio": "de/a2/l25_w04.mp3",
+   "ex_audio": "de/a2/l25_e04.mp3"
+  },
+  {
+   "de": "der Plastik",
+   "ar": "البلاستيك",
+   "ex_de": "Plastik ist ein Problem.",
+   "ex_ar": "البلاستيك مشكلة.",
+   "audio": "de/a2/l25_w05.mp3",
+   "ex_audio": "de/a2/l25_e05.mp3"
+  },
+  {
+   "de": "die Flasche",
+   "ar": "الزجاجة",
+   "ex_de": "Die Flasche ist aus Glas.",
+   "ex_ar": "الزجاجة من إزاز.",
+   "audio": "de/a2/l25_w06.mp3",
+   "ex_audio": "de/a2/l25_e06.mp3"
+  },
+  {
+   "de": "sparen",
+   "ar": "يوفر",
+   "ex_de": "Ich spare Energie.",
+   "ex_ar": "بوفر طاقة.",
+   "audio": "de/a2/l25_w07.mp3",
+   "ex_audio": "de/a2/l25_e07.mp3"
+  },
+  {
+   "de": "wegwerfen",
+   "ar": "يرمي",
+   "ex_de": "Wirf das nicht weg!",
+   "ex_ar": "مترميش ده!",
+   "audio": "de/a2/l25_w08.mp3",
+   "ex_audio": "de/a2/l25_e08.mp3"
+  },
+  {
+   "de": "trennen",
+   "ar": "يفصل",
+   "ex_de": "Ich trenne den Müll.",
+   "ex_ar": "بفصل الزبالة.",
+   "audio": "de/a2/l25_w09.mp3",
+   "ex_audio": "de/a2/l25_e09.mp3"
+  },
+  {
+   "de": "schützen",
+   "ar": "يحمي",
+   "ex_de": "Wir schützen die Umwelt.",
+   "ex_ar": "بنحمي البيئة.",
+   "audio": "de/a2/l25_w10.mp3",
+   "ex_audio": "de/a2/l25_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Wir müssen die Umwelt schützen.",
+   "ar": "لازم نحمي البيئة.",
+   "audio": "de/a2/l25_s01.mp3"
+  },
+  {
+   "de": "Ich trenne den Müll.",
+   "ar": "بفصل الزبالة.",
+   "audio": "de/a2/l25_s02.mp3"
+  },
+  {
+   "de": "Wir sollten weniger Plastik benutzen.",
+   "ar": "المفروض نستخدم بلاستيك أقل.",
+   "audio": "de/a2/l25_s03.mp3"
+  },
+  {
+   "de": "Ich spare Energie und Wasser.",
+   "ar": "بوفر طاقة ومية.",
+   "audio": "de/a2/l25_s04.mp3"
+  },
+  {
+   "de": "Man darf das nicht wegwerfen.",
+   "ar": "ممنوع ترمي ده.",
+   "audio": "de/a2/l25_s05.mp3"
+  },
+  {
+   "de": "Das ist gut für die Umwelt.",
+   "ar": "ده كويس للبيئة.",
+   "audio": "de/a2/l25_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Umwelt im Alltag",
+  "de": "In Deutschland trennt man den Müll: Papier, Plastik, Glas und Restmüll. Ich trenne auch den Müll und ich spare Wasser und Energie. Wir sollten weniger Plastik benutzen und mehr mit dem Bus fahren. Das ist gut für die Umwelt und auch für die Gesundheit.",
+  "ar": "في ألمانيا بيفصلوا الزبالة: ورق، بلاستيك، إزاز، وزبالة عادية. أنا كمان بفصل الزبالة وبوفر مية وطاقة. المفروض نستخدم بلاستيك أقل ونركب الأتوبيس أكتر. ده كويس للبيئة وكمان للصحة.",
+  "notes": [
+   "der Restmüll = الزبالة العادية.",
+   "benutzen = يستخدم.",
+   "die Gesundheit = الصحة."
+  ],
+  "audio": "de/a2/l25_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: بفصل الزبالة",
+   "answer": "Ich trenne den Müll",
+   "hint": "trennen"
+  },
+  {
+   "prompt": "اكتب بالألماني: لازم نحمي البيئة",
+   "answer": "Wir müssen die Umwelt schützen",
+   "hint": "schützen"
+  },
+  {
+   "prompt": "اكتب بالألماني: بوفر مية",
+   "answer": "Ich spare Wasser",
+   "hint": "sparen"
+  },
+  {
+   "prompt": "اكتب بالألماني: ده كويس للبيئة",
+   "answer": "Das ist gut für die Umwelt",
+   "hint": "für die Umwelt"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى die Umwelt؟",
+   "options": [
+    "البيئة",
+    "الزبالة",
+    "الورق",
+    "الطاقة"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«بفصل الزبالة» =",
+   "options": [
+    "Ich trenne den Müll",
+    "Ich werfe den Müll",
+    "Ich spare den Müll",
+    "Ich kaufe den Müll"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l25_w07.mp3",
+   "options": [
+    "البيئة",
+    "الزبالة",
+    "فصل الزبالة",
+    "يوفر"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«wegwerfen» معناها:",
+   "options": [
+    "يرمي",
+    "يوفر",
+    "يفصل",
+    "يحمي"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: المفروض نستخدم بلاستيك أقل",
+   "answer": "Wir sollten weniger Plastik benutzen"
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich spare Energie» معناها:",
+   "options": [
+    "بوفر طاقة",
+    "بستهلك طاقة",
+    "بشتري طاقة",
+    "بحسب الطاقة"
+   ],
+   "a": 0
+  }
+ ]
+}

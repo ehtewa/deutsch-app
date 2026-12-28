@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l20",
+ "level": "A2",
+ "num": 20,
+ "title": "المبني للمجهول: wird gemacht",
+ "goal": "تقول «البيت اتبنى» و«هنا بيتكلموا ألماني».",
+ "explain": [
+  {
+   "title": "التكوين",
+   "body": "werden + اسم المفعول.\nDas Haus wird gebaut = البيت بيتبني.\nHier wird Deutsch gesprochen = هنا بيتكلموا ألماني.\nDie Tür wird geschlossen = الباب بيتقفل."
+  },
+  {
+   "title": "مين اللي بيعمل؟",
+   "body": "في المجهول الفاعل مش مهم أو مش معروف.\nلو عايز تقول مين، بنستخدم von + Dativ.\nDas Buch wird von Ahmed geschrieben = الكتاب بيتكتب من أحمد.\nDie Suppe wird von meiner Mutter gekocht = الشوربة بتتعمل من مامتي."
+  },
+  {
+   "title": "في الماضي",
+   "body": "الماضي: wurde + اسم المفعول.\nDas Haus wurde 1990 gebaut = البيت اتبنى سنة ١٩٩٠.\nDie Tür wurde geschlossen = الباب اتقفل."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "gebaut",
+   "ar": "مبني",
+   "ex_de": "Das Haus wird gebaut.",
+   "ex_ar": "البيت بيتبني.",
+   "audio": "de/a2/l20_w01.mp3",
+   "ex_audio": "de/a2/l20_e01.mp3"
+  },
+  {
+   "de": "gesprochen",
+   "ar": "متكلم",
+   "ex_de": "Hier wird Deutsch gesprochen.",
+   "ex_ar": "هنا بيتكلموا ألماني.",
+   "audio": "de/a2/l20_w02.mp3",
+   "ex_audio": "de/a2/l20_e02.mp3"
+  },
+  {
+   "de": "geschlossen",
+   "ar": "مقفول",
+   "ex_de": "Die Tür wird geschlossen.",
+   "ex_ar": "الباب بيتقفل.",
+   "audio": "de/a2/l20_w03.mp3",
+   "ex_audio": "de/a2/l20_e03.mp3"
+  },
+  {
+   "de": "gekocht",
+   "ar": "مطبوخ",
+   "ex_de": "Das Essen wird gekocht.",
+   "ex_ar": "الأكل بيتطبخ.",
+   "audio": "de/a2/l20_w04.mp3",
+   "ex_audio": "de/a2/l20_e04.mp3"
+  },
+  {
+   "de": "gemacht",
+   "ar": "معمول",
+   "ex_de": "Die Arbeit wird gemacht.",
+   "ex_ar": "الشغل بيتعمل.",
+   "audio": "de/a2/l20_w05.mp3",
+   "ex_audio": "de/a2/l20_e05.mp3"
+  },
+  {
+   "de": "verkauft",
+   "ar": "متباع",
+   "ex_de": "Das Auto wird verkauft.",
+   "ex_ar": "العربية بتتباع.",
+   "audio": "de/a2/l20_w06.mp3",
+   "ex_audio": "de/a2/l20_e06.mp3"
+  },
+  {
+   "de": "von",
+   "ar": "من (بواسطة)",
+   "ex_de": "Das Buch wird von Ahmed geschrieben.",
+   "ex_ar": "الكتاب بيتكتب من أحمد.",
+   "audio": "de/a2/l20_w07.mp3",
+   "ex_audio": "de/a2/l20_e07.mp3"
+  },
+  {
+   "de": "die Tür",
+   "ar": "الباب",
+   "ex_de": "Die Tür ist offen.",
+   "ex_ar": "الباب مفتوح.",
+   "audio": "de/a2/l20_w08.mp3",
+   "ex_audio": "de/a2/l20_e08.mp3"
+  },
+  {
+   "de": "das Haus",
+   "ar": "البيت",
+   "ex_de": "Das Haus ist alt.",
+   "ex_ar": "البيت قديم.",
+   "audio": "de/a2/l20_w09.mp3",
+   "ex_audio": "de/a2/l20_e09.mp3"
+  },
+  {
+   "de": "die Arbeit",
+   "ar": "الشغل",
+   "ex_de": "Die Arbeit wird heute gemacht.",
+   "ex_ar": "الشغل هيتعمل النهاردة.",
+   "audio": "de/a2/l20_w10.mp3",
+   "ex_audio": "de/a2/l20_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Das Haus wird gebaut.",
+   "ar": "البيت بيتبني.",
+   "audio": "de/a2/l20_s01.mp3"
+  },
+  {
+   "de": "Hier wird Deutsch gesprochen.",
+   "ar": "هنا بيتكلموا ألماني.",
+   "audio": "de/a2/l20_s02.mp3"
+  },
+  {
+   "de": "Die Tür wird um acht Uhr geschlossen.",
+   "ar": "الباب بيتقفل الساعة تمانية.",
+   "audio": "de/a2/l20_s03.mp3"
+  },
+  {
+   "de": "Das Essen wird von meiner Mutter gekocht.",
+   "ar": "الأكل بتعمله مامتي.",
+   "audio": "de/a2/l20_s04.mp3"
+  },
+  {
+   "de": "Das Auto wird verkauft.",
+   "ar": "العربية بتتباع.",
+   "audio": "de/a2/l20_s05.mp3"
+  },
+  {
+   "de": "Die Arbeit wird morgen gemacht.",
+   "ar": "الشغل هيتعمل بكرة.",
+   "audio": "de/a2/l20_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "In der Firma",
+  "de": "In unserer Firma wird viel Deutsch gesprochen. Die Arbeit wird jeden Tag um acht Uhr angefangen. Das Mittagessen wird in der Küche gekocht. Die Fenster werden am Abend geschlossen. Die neuen Büros werden im Sommer gebaut. Die E-Mails werden von meinem Kollegen geschrieben.",
+  "ar": "في شركتنا بيتكلموا ألماني كتير. الشغل بيبدأ كل يوم الساعة تمانية. الغدا بيتطبخ في المطبخ. الشبابيك بتتقفل بالليل. المكاتب الجديدة هتتبني في الصيف. الإيميلات بيكتبها زميلي.",
+  "notes": [
+   "der Kollege = الزميل.",
+   "das Fenster = الشباك.",
+   "im Sommer = في الصيف."
+  ],
+  "audio": "de/a2/l20_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: البيت بيتبني",
+   "answer": "Das Haus wird gebaut",
+   "hint": "werden + gebaut"
+  },
+  {
+   "prompt": "اكتب بالألماني: هنا بيتكلموا ألماني",
+   "answer": "Hier wird Deutsch gesprochen",
+   "hint": "wird + gesprochen"
+  },
+  {
+   "prompt": "اكتب بالألماني: الأكل بيتطبخ",
+   "answer": "Das Essen wird gekocht",
+   "hint": "gekocht"
+  },
+  {
+   "prompt": "اكتب بالألماني: العربية بتتباع",
+   "answer": "Das Auto wird verkauft",
+   "hint": "verkauft"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "المجهول بيتكون من:",
+   "options": [
+    "werden + اسم المفعول",
+    "sein + المصدر",
+    "haben + المصدر",
+    "werden + المصدر"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«هنا بيتكلموا ألماني» =",
+   "options": [
+    "Hier wird Deutsch gesprochen",
+    "Hier ist Deutsch gesprochen",
+    "Hier hat Deutsch gesprochen",
+    "Hier spricht Deutsch"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l20_w05.mp3",
+   "options": [
+    "معمول",
+    "مبني",
+    "متكلم",
+    "مقفول"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«von» في المجهول بتيجي مع:",
+   "options": [
+    "Dativ",
+    "Akkusativ",
+    "Nominativ",
+    "Genitiv"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: الباب بيتقفل",
+   "answer": "Die Tür wird geschlossen"
+  },
+  {
+   "type": "mcq",
+   "q": "«Das Auto wird verkauft» معناها:",
+   "options": [
+    "العربية بتتباع",
+    "العربية اشتغلت",
+    "العربية جديدة",
+    "العربية بتشتري"
+   ],
+   "a": 0
+  }
+ ]
+}

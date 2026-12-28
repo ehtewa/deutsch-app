@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l27",
+ "level": "A2",
+ "num": 27,
+ "title": "مشاكل السفر والشكوى",
+ "goal": "تشتكي من تأخير أو مشكلة في الفندق وتطلب حل.",
+ "explain": [
+  {
+   "title": "مشاكل شائعة",
+   "body": "Der Zug hat Verspätung = القطر متأخر.\nMein Koffer ist verloren = شنطتي ضاعت.\nDas Zimmer ist nicht sauber = الأوضة مش نضيفة.\nDie Heizung funktioniert nicht = التدفئة مش شغالة.\nDas Essen ist kalt = الأكل بارد."
+  },
+  {
+   "title": "الشكوى",
+   "body": "Ich möchte mich beschweren = عايز أشتكي.\nIch habe ein Problem = عندي مشكلة.\nDas ist nicht in Ordnung = ده مش مظبوط.\nKönnten Sie das bitte ändern? = ممكن تغيروا ده لو سمحت؟\nIch möchte mit dem Manager sprechen = عايز أتكلم مع المدير."
+  },
+  {
+   "title": "طلب التعويض",
+   "body": "Ich möchte mein Geld zurück = عايز فلوسي ترجع.\nKann ich ein anderes Zimmer bekommen? = ممكن آخد أوضة تانية؟\nGibt es eine Entschädigung? = فيه تعويض؟\nIch schreibe eine Beschwerde = هكتب شكوى."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "die Verspätung",
+   "ar": "التأخير",
+   "ex_de": "Der Zug hat Verspätung.",
+   "ex_ar": "القطر متأخر.",
+   "audio": "de/a2/l27_w01.mp3",
+   "ex_audio": "de/a2/l27_e01.mp3"
+  },
+  {
+   "de": "verloren",
+   "ar": "ضايع",
+   "ex_de": "Mein Koffer ist verloren.",
+   "ex_ar": "شنطتي ضايعة.",
+   "audio": "de/a2/l27_w02.mp3",
+   "ex_audio": "de/a2/l27_e02.mp3"
+  },
+  {
+   "de": "sauber",
+   "ar": "نضيف",
+   "ex_de": "Das Zimmer ist nicht sauber.",
+   "ex_ar": "الأوضة مش نضيفة.",
+   "audio": "de/a2/l27_w03.mp3",
+   "ex_audio": "de/a2/l27_e03.mp3"
+  },
+  {
+   "de": "die Heizung",
+   "ar": "التدفئة",
+   "ex_de": "Die Heizung funktioniert nicht.",
+   "ex_ar": "التدفئة مش شغالة.",
+   "audio": "de/a2/l27_w04.mp3",
+   "ex_audio": "de/a2/l27_e04.mp3"
+  },
+  {
+   "de": "sich beschweren",
+   "ar": "يشتكي",
+   "ex_de": "Ich möchte mich beschweren.",
+   "ex_ar": "عايز أشتكي.",
+   "audio": "de/a2/l27_w05.mp3",
+   "ex_audio": "de/a2/l27_e05.mp3"
+  },
+  {
+   "de": "die Entschädigung",
+   "ar": "التعويض",
+   "ex_de": "Gibt es eine Entschädigung?",
+   "ex_ar": "فيه تعويض؟",
+   "audio": "de/a2/l27_w06.mp3",
+   "ex_audio": "de/a2/l27_e06.mp3"
+  },
+  {
+   "de": "zurück",
+   "ar": "رجوع / ترجع",
+   "ex_de": "Ich möchte mein Geld zurück.",
+   "ex_ar": "عايز فلوسي ترجع.",
+   "audio": "de/a2/l27_w07.mp3",
+   "ex_audio": "de/a2/l27_e07.mp3"
+  },
+  {
+   "de": "der Manager",
+   "ar": "المدير",
+   "ex_de": "Ich möchte mit dem Manager sprechen.",
+   "ex_ar": "عايز أتكلم مع المدير.",
+   "audio": "de/a2/l27_w08.mp3",
+   "ex_audio": "de/a2/l27_e08.mp3"
+  },
+  {
+   "de": "ändern",
+   "ar": "يغير",
+   "ex_de": "Könnten Sie das ändern?",
+   "ex_ar": "ممكن تغيروا ده؟",
+   "audio": "de/a2/l27_w09.mp3",
+   "ex_audio": "de/a2/l27_e09.mp3"
+  },
+  {
+   "de": "die Beschwerde",
+   "ar": "الشكوى",
+   "ex_de": "Ich schreibe eine Beschwerde.",
+   "ex_ar": "هكتب شكوى.",
+   "audio": "de/a2/l27_w10.mp3",
+   "ex_audio": "de/a2/l27_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Der Zug hat zwanzig Minuten Verspätung.",
+   "ar": "القطر متأخر عشرين دقيقة.",
+   "audio": "de/a2/l27_s01.mp3"
+  },
+  {
+   "de": "Mein Koffer ist verloren.",
+   "ar": "شنطتي ضاعت.",
+   "audio": "de/a2/l27_s02.mp3"
+  },
+  {
+   "de": "Das Zimmer ist nicht sauber.",
+   "ar": "الأوضة مش نضيفة.",
+   "audio": "de/a2/l27_s03.mp3"
+  },
+  {
+   "de": "Ich möchte mit dem Manager sprechen.",
+   "ar": "عايز أتكلم مع المدير.",
+   "audio": "de/a2/l27_s04.mp3"
+  },
+  {
+   "de": "Ich möchte mein Geld zurück.",
+   "ar": "عايز فلوسي ترجع.",
+   "audio": "de/a2/l27_s05.mp3"
+  },
+  {
+   "de": "Könnten Sie mir ein anderes Zimmer geben?",
+   "ar": "ممكن تدوني أوضة تانية؟",
+   "audio": "de/a2/l27_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Im Hotel",
+  "de": "Guten Abend, ich habe ein Problem. Mein Zimmer ist nicht sauber und die Heizung funktioniert nicht. Ich möchte mich beschweren. Könnten Sie mir bitte ein anderes Zimmer geben? Ich hoffe, dass das schnell geht, weil ich morgen früh arbeiten muss. Vielen Dank.",
+  "ar": "مساء الخير، عندي مشكلة. أوضتي مش نضيفة والتدفئة مش شغالة. عايز أشتكي. ممكن تدوني أوضة تانية لو سمحت؟ أتمنى ده يحصل بسرعة عشان لازم أشتغل بكرة الصبح. شكراً.",
+  "notes": [
+   "schnell = بسرعة.",
+   "früh = بدري.",
+   "anders = تاني / مختلف."
+  ],
+  "audio": "de/a2/l27_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: القطر متأخر",
+   "answer": "Der Zug hat Verspätung",
+   "hint": "Verspätung"
+  },
+  {
+   "prompt": "اكتب بالألماني: شنطتي ضاعت",
+   "answer": "Mein Koffer ist verloren",
+   "hint": "verloren"
+  },
+  {
+   "prompt": "اكتب بالألماني: عايز أتكلم مع المدير",
+   "answer": "Ich möchte mit dem Manager sprechen",
+   "hint": "mit dem Manager"
+  },
+  {
+   "prompt": "اكتب بالألماني: عايز فلوسي ترجع",
+   "answer": "Ich möchte mein Geld zurück",
+   "hint": "zurück"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«القطر متأخر» =",
+   "options": [
+    "Der Zug hat Verspätung",
+    "Der Zug ist spät",
+    "Der Zug kommt nicht",
+    "Der Zug ist kaputt"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى sauber؟",
+   "options": [
+    "نضيف",
+    "وسخ",
+    "كبير",
+    "غالي"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l27_w04.mp3",
+   "options": [
+    "نضيف",
+    "التدفئة",
+    "التأخير",
+    "ضايع"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«عايز فلوسي ترجع» =",
+   "options": [
+    "Ich möchte mein Geld zurück",
+    "Ich möchte mein Geld zahlen",
+    "Ich möchte mehr Geld",
+    "Ich habe kein Geld"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: عايز أشتكي",
+   "answer": "Ich möchte mich beschweren"
+  },
+  {
+   "type": "mcq",
+   "q": "«Gibt es eine Entschädigung?» معناها:",
+   "options": [
+    "فيه تعويض؟",
+    "فيه أوضة؟",
+    "فيه أكل؟",
+    "فيه خصم؟"
+   ],
+   "a": 0
+  }
+ ]
+}

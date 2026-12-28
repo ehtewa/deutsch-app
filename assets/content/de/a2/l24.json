@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l24",
+ "level": "A2",
+ "num": 24,
+ "title": "النت والموبايل",
+ "goal": "تتكلم عن النت والتطبيقات والموبايل.",
+ "explain": [
+  {
+   "title": "الكلمات الأساسية",
+   "body": "das Internet = النت.\ndas Handy = الموبايل.\nder Computer = الكمبيوتر.\ndie App = التطبيق.\ndas Passwort = الباسورد.\ndas WLAN = الواي فاي."
+  },
+  {
+   "title": "أفعال مفيدة",
+   "body": "herunterladen = ينزّل.\nhochladen = يرفع.\nanklicken = يدوس على.\nsich anmelden = يسجل دخول.\nsich abmelden = يعمل خروج.\nspeichern = يحفظ."
+  },
+  {
+   "title": "مشاكل شائعة",
+   "body": "Das Internet funktioniert nicht = النت مش شغال.\nIch habe mein Passwort vergessen = نسيت الباسورد.\nDie App stürzt ab = التطبيق بيهنج.\nDer Akku ist leer = البطارية فاضية.\nKannst du mir helfen? = ممكن تساعدني؟"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "das Internet",
+   "ar": "النت",
+   "ex_de": "Das Internet funktioniert nicht.",
+   "ex_ar": "النت مش شغال.",
+   "audio": "de/a2/l24_w01.mp3",
+   "ex_audio": "de/a2/l24_e01.mp3"
+  },
+  {
+   "de": "das Handy",
+   "ar": "الموبايل",
+   "ex_de": "Mein Handy ist neu.",
+   "ex_ar": "موبايلي جديد.",
+   "audio": "de/a2/l24_w02.mp3",
+   "ex_audio": "de/a2/l24_e02.mp3"
+  },
+  {
+   "de": "die App",
+   "ar": "التطبيق",
+   "ex_de": "Ich lade die App herunter.",
+   "ex_ar": "بنزّل التطبيق.",
+   "audio": "de/a2/l24_w03.mp3",
+   "ex_audio": "de/a2/l24_e03.mp3"
+  },
+  {
+   "de": "das Passwort",
+   "ar": "الباسورد",
+   "ex_de": "Ich habe das Passwort vergessen.",
+   "ex_ar": "نسيت الباسورد.",
+   "audio": "de/a2/l24_w04.mp3",
+   "ex_audio": "de/a2/l24_e04.mp3"
+  },
+  {
+   "de": "herunterladen",
+   "ar": "ينزّل",
+   "ex_de": "Ich lade das Programm herunter.",
+   "ex_ar": "بنزّل البرنامج.",
+   "audio": "de/a2/l24_w05.mp3",
+   "ex_audio": "de/a2/l24_e05.mp3"
+  },
+  {
+   "de": "sich anmelden",
+   "ar": "يسجل دخول",
+   "ex_de": "Ich melde mich an.",
+   "ex_ar": "بسجل دخول.",
+   "audio": "de/a2/l24_w06.mp3",
+   "ex_audio": "de/a2/l24_e06.mp3"
+  },
+  {
+   "de": "speichern",
+   "ar": "يحفظ",
+   "ex_de": "Ich speichere die Datei.",
+   "ex_ar": "بحفظ الملف.",
+   "audio": "de/a2/l24_w07.mp3",
+   "ex_audio": "de/a2/l24_e07.mp3"
+  },
+  {
+   "de": "der Akku",
+   "ar": "البطارية",
+   "ex_de": "Der Akku ist leer.",
+   "ex_ar": "البطارية فاضية.",
+   "audio": "de/a2/l24_w08.mp3",
+   "ex_audio": "de/a2/l24_e08.mp3"
+  },
+  {
+   "de": "das WLAN",
+   "ar": "الواي فاي",
+   "ex_de": "Das WLAN ist langsam.",
+   "ex_ar": "الواي فاي بطيء.",
+   "audio": "de/a2/l24_w09.mp3",
+   "ex_audio": "de/a2/l24_e09.mp3"
+  },
+  {
+   "de": "funktionieren",
+   "ar": "يشتغل",
+   "ex_de": "Das Handy funktioniert nicht.",
+   "ex_ar": "الموبايل مش شغال.",
+   "audio": "de/a2/l24_w10.mp3",
+   "ex_audio": "de/a2/l24_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Das Internet funktioniert nicht.",
+   "ar": "النت مش شغال.",
+   "audio": "de/a2/l24_s01.mp3"
+  },
+  {
+   "de": "Ich habe mein Passwort vergessen.",
+   "ar": "نسيت الباسورد بتاعي.",
+   "audio": "de/a2/l24_s02.mp3"
+  },
+  {
+   "de": "Ich lade die App herunter.",
+   "ar": "بنزّل التطبيق.",
+   "audio": "de/a2/l24_s03.mp3"
+  },
+  {
+   "de": "Der Akku ist leer.",
+   "ar": "البطارية فاضية.",
+   "audio": "de/a2/l24_s04.mp3"
+  },
+  {
+   "de": "Das WLAN ist sehr langsam.",
+   "ar": "الواي فاي بطيء جداً.",
+   "audio": "de/a2/l24_s05.mp3"
+  },
+  {
+   "de": "Kannst du mir bitte helfen?",
+   "ar": "ممكن تساعدني لو سمحت؟",
+   "audio": "de/a2/l24_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ein Problem mit dem Handy",
+  "de": "Mein Handy funktioniert nicht mehr. Ich habe eine neue App heruntergeladen, aber sie stürzt immer ab. Ich habe auch mein Passwort vergessen. Der Akku ist schnell leer. Ich gehe morgen in den Laden und ich frage: Können Sie mir helfen?",
+  "ar": "موبايلي بطّل يشتغل. نزّلت تطبيق جديد، بس بيهنج على طول. وكمان نسيت الباسورد. البطارية بتفضى بسرعة. هروح المحل بكرة وأسأل: ممكن تساعدوني؟",
+  "notes": [
+   "nicht mehr = بطّل / مش تاني.",
+   "abstürzen = يهنج.",
+   "der Laden = المحل."
+  ],
+  "audio": "de/a2/l24_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: النت مش شغال",
+   "answer": "Das Internet funktioniert nicht",
+   "hint": "funktioniert nicht"
+  },
+  {
+   "prompt": "اكتب بالألماني: نسيت الباسورد",
+   "answer": "Ich habe mein Passwort vergessen",
+   "hint": "vergessen"
+  },
+  {
+   "prompt": "اكتب بالألماني: البطارية فاضية",
+   "answer": "Der Akku ist leer",
+   "hint": "leer"
+  },
+  {
+   "prompt": "اكتب بالألماني: بنزّل التطبيق",
+   "answer": "Ich lade die App herunter",
+   "hint": "herunter في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«النت مش شغال» =",
+   "options": [
+    "Das Internet funktioniert nicht",
+    "Das Internet ist nicht",
+    "Das Internet hat nicht",
+    "Das Internet geht nicht gut"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى der Akku؟",
+   "options": [
+    "البطارية",
+    "الشاشة",
+    "الشاحن",
+    "الكاميرا"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l24_w04.mp3",
+   "options": [
+    "الباسورد",
+    "النت",
+    "الموبايل",
+    "التطبيق"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«herunterladen» معناها:",
+   "options": [
+    "ينزّل",
+    "يرفع",
+    "يحفظ",
+    "يمسح"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ممكن تساعدني؟",
+   "answer": "Kannst du mir helfen"
+  },
+  {
+   "type": "mcq",
+   "q": "«sich anmelden» معناها:",
+   "options": [
+    "يسجل دخول",
+    "يعمل خروج",
+    "ينزّل",
+    "يحفظ"
+   ],
+   "a": 0
+  }
+ ]
+}

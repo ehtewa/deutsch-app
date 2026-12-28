@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l26",
+ "level": "A2",
+ "num": 26,
+ "title": "الإيميلات الرسمية والودية",
+ "goal": "تكتب إيميل شغل صح: التحية، الطلب، والختام.",
+ "explain": [
+  {
+   "title": "البداية",
+   "body": "رسمي:\nSehr geehrte Frau Weber, = عزيزتي مدام ڤيبر،\nSehr geehrter Herr Weber, = عزيزي مستر ڤيبر،\nودّي:\nLiebe Sara, / Lieber Ahmed,"
+  },
+  {
+   "title": "النهاية",
+   "body": "رسمي:\nMit freundlichen Grüßen = مع أطيب التحيات.\nودّي:\nLiebe Grüße / Viele Grüße = تحياتي.\nBis bald = أشوفك قريب."
+  },
+  {
+   "title": "جمل الإيميل",
+   "body": "Ich schreibe Ihnen wegen ... = بكتب لحضرتك بخصوص...\nIch möchte fragen, ob ... = عايز أسأل إذا كان...\nKönnten Sie mir bitte ... schicken? = ممكن تبعتلي...؟\nVielen Dank im Voraus = شكراً مقدماً.\nIch freue mich auf Ihre Antwort = مستني رد حضرتك."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "Sehr geehrte",
+   "ar": "عزيزي (رسمي)",
+   "ex_de": "Sehr geehrte Frau Weber,",
+   "ex_ar": "عزيزتي مدام ڤيبر،",
+   "audio": "de/a2/l26_w01.mp3",
+   "ex_audio": "de/a2/l26_e01.mp3"
+  },
+  {
+   "de": "Mit freundlichen Grüßen",
+   "ar": "مع أطيب التحيات",
+   "ex_de": "Mit freundlichen Grüßen, Ahmed",
+   "ex_ar": "مع أطيب التحيات، أحمد",
+   "audio": "de/a2/l26_w02.mp3",
+   "ex_audio": "de/a2/l26_e02.mp3"
+  },
+  {
+   "de": "die E-Mail",
+   "ar": "الإيميل",
+   "ex_de": "Ich schreibe eine E-Mail.",
+   "ex_ar": "بكتب إيميل.",
+   "audio": "de/a2/l26_w03.mp3",
+   "ex_audio": "de/a2/l26_e03.mp3"
+  },
+  {
+   "de": "wegen",
+   "ar": "بخصوص",
+   "ex_de": "Ich schreibe wegen des Termins.",
+   "ex_ar": "بكتب بخصوص الميعاد.",
+   "audio": "de/a2/l26_w04.mp3",
+   "ex_audio": "de/a2/l26_e04.mp3"
+  },
+  {
+   "de": "schicken",
+   "ar": "يبعت",
+   "ex_de": "Könnten Sie mir die Datei schicken?",
+   "ex_ar": "ممكن تبعتلي الملف؟",
+   "audio": "de/a2/l26_w05.mp3",
+   "ex_audio": "de/a2/l26_e05.mp3"
+  },
+  {
+   "de": "die Antwort",
+   "ar": "الرد",
+   "ex_de": "Ich warte auf Ihre Antwort.",
+   "ex_ar": "مستني رد حضرتك.",
+   "audio": "de/a2/l26_w06.mp3",
+   "ex_audio": "de/a2/l26_e06.mp3"
+  },
+  {
+   "de": "im Voraus",
+   "ar": "مقدماً",
+   "ex_de": "Vielen Dank im Voraus.",
+   "ex_ar": "شكراً مقدماً.",
+   "audio": "de/a2/l26_w07.mp3",
+   "ex_audio": "de/a2/l26_e07.mp3"
+  },
+  {
+   "de": "die Datei",
+   "ar": "الملف",
+   "ex_de": "Die Datei ist im Anhang.",
+   "ex_ar": "الملف في المرفقات.",
+   "audio": "de/a2/l26_w08.mp3",
+   "ex_audio": "de/a2/l26_e08.mp3"
+  },
+  {
+   "de": "der Anhang",
+   "ar": "المرفقات",
+   "ex_de": "Im Anhang finden Sie meinen Lebenslauf.",
+   "ex_ar": "في المرفقات سيرتي الذاتية.",
+   "audio": "de/a2/l26_w09.mp3",
+   "ex_audio": "de/a2/l26_e09.mp3"
+  },
+  {
+   "de": "freundlich",
+   "ar": "ودود / لطيف",
+   "ex_de": "Freundliche Grüße",
+   "ex_ar": "تحياتي",
+   "audio": "de/a2/l26_w10.mp3",
+   "ex_audio": "de/a2/l26_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Sehr geehrter Herr Weber, ich schreibe Ihnen wegen des Termins.",
+   "ar": "عزيزي مستر ڤيبر، بكتب لحضرتك بخصوص الميعاد.",
+   "audio": "de/a2/l26_s01.mp3"
+  },
+  {
+   "de": "Könnten Sie mir bitte die Datei schicken?",
+   "ar": "ممكن تبعتلي الملف لو سمحت؟",
+   "audio": "de/a2/l26_s02.mp3"
+  },
+  {
+   "de": "Ich freue mich auf Ihre Antwort.",
+   "ar": "مستني رد حضرتك.",
+   "audio": "de/a2/l26_s03.mp3"
+  },
+  {
+   "de": "Vielen Dank im Voraus.",
+   "ar": "شكراً مقدماً.",
+   "audio": "de/a2/l26_s04.mp3"
+  },
+  {
+   "de": "Im Anhang finden Sie meinen Lebenslauf.",
+   "ar": "في المرفقات سيرتي الذاتية.",
+   "audio": "de/a2/l26_s05.mp3"
+  },
+  {
+   "de": "Mit freundlichen Grüßen, Ahmed",
+   "ar": "مع أطيب التحيات، أحمد",
+   "audio": "de/a2/l26_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Eine E-Mail",
+  "de": "Sehr geehrter Herr Weber, ich schreibe Ihnen wegen meines Termins am Montag. Leider kann ich nicht kommen, weil ich krank bin. Könnten Sie den Termin verschieben? Im Anhang finden Sie mein Attest. Vielen Dank im Voraus. Mit freundlichen Grüßen, Ahmed",
+  "ar": "عزيزي مستر ڤيبر، بكتب لحضرتك بخصوص ميعادي يوم الاتنين. للأسف مش هقدر أجي عشان أنا عيان. ممكن تأجل الميعاد؟ في المرفقات الشهادة الطبية. شكراً مقدماً. مع أطيب التحيات، أحمد.",
+  "notes": [
+   "das Attest = الشهادة الطبية.",
+   "leider = للأسف.",
+   "verschieben = يأجل."
+  ],
+  "audio": "de/a2/l26_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: مع أطيب التحيات",
+   "answer": "Mit freundlichen Grüßen",
+   "hint": "نهاية الإيميل الرسمي"
+  },
+  {
+   "prompt": "اكتب بالألماني: مستني رد حضرتك",
+   "answer": "Ich freue mich auf Ihre Antwort",
+   "hint": "sich freuen auf"
+  },
+  {
+   "prompt": "اكتب بالألماني: شكراً مقدماً",
+   "answer": "Vielen Dank im Voraus",
+   "hint": "im Voraus"
+  },
+  {
+   "prompt": "اكتب بالألماني: ممكن تبعتلي الملف؟",
+   "answer": "Könnten Sie mir die Datei schicken",
+   "hint": "schicken"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "بداية الإيميل الرسمي لراجل =",
+   "options": [
+    "Sehr geehrter Herr Weber",
+    "Lieber Herr Weber",
+    "Hallo Herr Weber",
+    "Herr Weber"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "نهاية الإيميل الرسمي =",
+   "options": [
+    "Mit freundlichen Grüßen",
+    "Liebe Grüße",
+    "Tschüss",
+    "Bis bald"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l26_w08.mp3",
+   "options": [
+    "مع أطيب التحيات",
+    "الإيميل",
+    "الملف",
+    "عزيزي (رسمي)"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich schreibe Ihnen wegen des Termins» معناها:",
+   "options": [
+    "بكتب بخصوص الميعاد",
+    "بكتب عن الشغل",
+    "بكتب عن الأسرة",
+    "بكتب عن السفر"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: شكراً مقدماً",
+   "answer": "Vielen Dank im Voraus"
+  },
+  {
+   "type": "mcq",
+   "q": "«der Anhang» معناها:",
+   "options": [
+    "المرفقات",
+    "الموضوع",
+    "المرسل",
+    "التاريخ"
+   ],
+   "a": 0
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "languages": [
   {
    "code": "de",
@@ -335,6 +335,166 @@
        "title": "في المصالح والبنك والبوسطة",
        "goal": "تفتح حساب، تبعت طرد، وتخلص ورقة في مكتب.",
        "file": "de/a2/l10.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l11",
+       "num": 11,
+       "title": "الماضي البسيط للأفعال المساعدة",
+       "goal": "تحكي: كنت أقدر، كان لازم، كنت عايز — في الماضي البسيط.",
+       "file": "de/a2/l11.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l12",
+       "num": 12,
+       "title": "obwohl: رغم إن",
+       "goal": "تقول «رغم إن» وتربط جملتين متضادتين.",
+       "file": "de/a2/l12.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l13",
+       "num": 13,
+       "title": "السؤال غير المباشر",
+       "goal": "تسأل بأدب: ممكن تقولي فين المحطة؟",
+       "file": "de/a2/l13.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l14",
+       "num": 14,
+       "title": "الصفة قبل الاسم: ein و kein",
+       "goal": "تقول «عربية جديدة» و«شقة صغيرة» و«مفيش وقت كتير».",
+       "file": "de/a2/l14.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l15",
+       "num": 15,
+       "title": "التواريخ والأرقام الترتيبية",
+       "goal": "تقول التاريخ: في أول مايو، عيد ميلادي في التالت من مارس.",
+       "file": "de/a2/l15.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l16",
+       "num": 16,
+       "title": "الملكية: Genitiv و von",
+       "goal": "تقول «عربية أبويا» و«شنطة سارة» بطريقتين.",
+       "file": "de/a2/l16.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l17",
+       "num": 17,
+       "title": "الطلبات المؤدبة: könnte و würde",
+       "goal": "تطلب بأدب: ممكن تساعدني؟ ياريت لو تقدر.",
+       "file": "de/a2/l17.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l18",
+       "num": 18,
+       "title": "الزمن في الجمل الفرعية: nachdem و bevor",
+       "goal": "تحكي ترتيب الأحداث: بعد ما عملت، وقبل ما أعمل.",
+       "file": "de/a2/l18.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l19",
+       "num": 19,
+       "title": "الروابط المزدوجة",
+       "goal": "تقول: مش بس كذا لكن كمان، يا إما كذا يا إما كذا.",
+       "file": "de/a2/l19.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l20",
+       "num": 20,
+       "title": "المبني للمجهول: wird gemacht",
+       "goal": "تقول «البيت اتبنى» و«هنا بيتكلموا ألماني».",
+       "file": "de/a2/l20.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l21",
+       "num": 21,
+       "title": "الصحة والرياضة: sollte",
+       "goal": "تنصح حد: المفروض تعمل كذا، والأحسن كذا.",
+       "file": "de/a2/l21.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l22",
+       "num": 22,
+       "title": "التليفون والمواعيد",
+       "goal": "تكلم حد في التليفون، تأجل ميعاد، وتسيب رسالة.",
+       "file": "de/a2/l22.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l23",
+       "num": 23,
+       "title": "الجيران وقواعد البيت",
+       "goal": "تتكلم عن الجيران والقواعد: مسموح إيه وممنوع إيه.",
+       "file": "de/a2/l23.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l24",
+       "num": 24,
+       "title": "النت والموبايل",
+       "goal": "تتكلم عن النت والتطبيقات والموبايل.",
+       "file": "de/a2/l24.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l25",
+       "num": 25,
+       "title": "البيئة والحياة اليومية",
+       "goal": "تتكلم عن فصل الزبالة والتوفير وحماية البيئة.",
+       "file": "de/a2/l25.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l26",
+       "num": 26,
+       "title": "الإيميلات الرسمية والودية",
+       "goal": "تكتب إيميل شغل صح: التحية، الطلب، والختام.",
+       "file": "de/a2/l26.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l27",
+       "num": 27,
+       "title": "مشاكل السفر والشكوى",
+       "goal": "تشتكي من تأخير أو مشكلة في الفندق وتطلب حل.",
+       "file": "de/a2/l27.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l28",
+       "num": 28,
+       "title": "je ... desto: كل ما ... كل ما",
+       "goal": "تقول: كل ما تتعلم أكتر، تبقى أحسن.",
+       "file": "de/a2/l28.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l29",
+       "num": 29,
+       "title": "مراجعة الأزمنة",
+       "goal": "تفرّق بين المضارع والماضي والمستقبل وتستخدمهم صح.",
+       "file": "de/a2/l29.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l30",
+       "num": 30,
+       "title": "مراجعة A2 وامتحان المستوى",
+       "goal": "تراجع كل حاجة في A2 وتختبر نفسك في امتحان كامل.",
+       "file": "de/a2/l30.json",
        "available": true
       }
      ]

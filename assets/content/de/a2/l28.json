@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l28",
+ "level": "A2",
+ "num": 28,
+ "title": "je ... desto: كل ما ... كل ما",
+ "goal": "تقول: كل ما تتعلم أكتر، تبقى أحسن.",
+ "explain": [
+  {
+   "title": "التكوين",
+   "body": "je + مقارنة، desto + مقارنة.\nJe mehr ich lerne, desto besser wird mein Deutsch = كل ما أتعلم أكتر، ألماني بيبقى أحسن.\nJe länger ich warte, desto müder werde ich = كل ما أستنى أكتر، أتعب أكتر.\nje في الجملة الفرعية (الفعل في الآخر)، وdesto في الجملة الرئيسية (الفعل بعدها على طول)."
+  },
+  {
+   "title": "أمثلة",
+   "body": "Je früher du kommst, desto besser = كل ما تيجي بدري، يبقى أحسن.\nJe mehr Geld ich habe, desto mehr kann ich reisen = كل ما يبقى عندي فلوس أكتر، أقدر أسافر أكتر.\nJe kälter es wird, desto mehr Kleidung brauche ich."
+  },
+  {
+   "title": "مرادفات",
+   "body": "immer + مقارنة = أكتر وأكتر.\nEs wird immer kälter = الجو بيسقع أكتر وأكتر.\nImmer mehr Leute lernen Deutsch = ناس أكتر وأكتر بتتعلم ألماني."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "je ... desto",
+   "ar": "كل ما ... كل ما",
+   "ex_de": "Je mehr ich lerne, desto besser wird mein Deutsch.",
+   "ex_ar": "كل ما أتعلم أكتر، ألماني بيبقى أحسن.",
+   "audio": "de/a2/l28_w01.mp3",
+   "ex_audio": "de/a2/l28_e01.mp3"
+  },
+  {
+   "de": "mehr",
+   "ar": "أكتر",
+   "ex_de": "Ich brauche mehr Zeit.",
+   "ex_ar": "محتاج وقت أكتر.",
+   "audio": "de/a2/l28_w02.mp3",
+   "ex_audio": "de/a2/l28_e02.mp3"
+  },
+  {
+   "de": "besser",
+   "ar": "أحسن",
+   "ex_de": "Das ist besser.",
+   "ex_ar": "ده أحسن.",
+   "audio": "de/a2/l28_w03.mp3",
+   "ex_audio": "de/a2/l28_e03.mp3"
+  },
+  {
+   "de": "früher",
+   "ar": "أبدري",
+   "ex_de": "Komm bitte früher.",
+   "ex_ar": "تعالى أبدري لو سمحت.",
+   "audio": "de/a2/l28_w04.mp3",
+   "ex_audio": "de/a2/l28_e04.mp3"
+  },
+  {
+   "de": "länger",
+   "ar": "أطول",
+   "ex_de": "Ich warte länger.",
+   "ex_ar": "بستنى أطول.",
+   "audio": "de/a2/l28_w05.mp3",
+   "ex_audio": "de/a2/l28_e05.mp3"
+  },
+  {
+   "de": "kälter",
+   "ar": "أبرد",
+   "ex_de": "Es wird kälter.",
+   "ex_ar": "الجو بيسقع.",
+   "audio": "de/a2/l28_w06.mp3",
+   "ex_audio": "de/a2/l28_e06.mp3"
+  },
+  {
+   "de": "immer",
+   "ar": "دايماً / أكتر وأكتر",
+   "ex_de": "Es wird immer besser.",
+   "ex_ar": "بيبقى أحسن وأحسن.",
+   "audio": "de/a2/l28_w07.mp3",
+   "ex_audio": "de/a2/l28_e07.mp3"
+  },
+  {
+   "de": "die Leute",
+   "ar": "الناس",
+   "ex_de": "Viele Leute lernen Deutsch.",
+   "ex_ar": "ناس كتير بتتعلم ألماني.",
+   "audio": "de/a2/l28_w08.mp3",
+   "ex_audio": "de/a2/l28_e08.mp3"
+  },
+  {
+   "de": "die Kleidung",
+   "ar": "الهدوم",
+   "ex_de": "Ich brauche warme Kleidung.",
+   "ex_ar": "محتاج هدوم دافية.",
+   "audio": "de/a2/l28_w09.mp3",
+   "ex_audio": "de/a2/l28_e09.mp3"
+  },
+  {
+   "de": "warten",
+   "ar": "يستنى",
+   "ex_de": "Ich warte auf dich.",
+   "ex_ar": "مستنيك.",
+   "audio": "de/a2/l28_w10.mp3",
+   "ex_audio": "de/a2/l28_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Je mehr ich lerne, desto besser wird mein Deutsch.",
+   "ar": "كل ما أتعلم أكتر، ألماني بيبقى أحسن.",
+   "audio": "de/a2/l28_s01.mp3"
+  },
+  {
+   "de": "Je früher du kommst, desto besser.",
+   "ar": "كل ما تيجي بدري، يبقى أحسن.",
+   "audio": "de/a2/l28_s02.mp3"
+  },
+  {
+   "de": "Je länger ich warte, desto müder werde ich.",
+   "ar": "كل ما أستنى أكتر، أتعب أكتر.",
+   "audio": "de/a2/l28_s03.mp3"
+  },
+  {
+   "de": "Es wird immer kälter.",
+   "ar": "الجو بيسقع أكتر وأكتر.",
+   "audio": "de/a2/l28_s04.mp3"
+  },
+  {
+   "de": "Immer mehr Leute lernen Deutsch.",
+   "ar": "ناس أكتر وأكتر بتتعلم ألماني.",
+   "audio": "de/a2/l28_s05.mp3"
+  },
+  {
+   "de": "Je mehr Geld ich habe, desto mehr kann ich reisen.",
+   "ar": "كل ما يبقى عندي فلوس أكتر، أقدر أسافر أكتر.",
+   "audio": "de/a2/l28_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Deutsch lernen",
+  "de": "Je mehr ich Deutsch lerne, desto mehr Spaß habe ich. Je länger ich in Deutschland bleibe, desto besser verstehe ich die Leute. Es wird immer leichter. Je früher ich anfange, desto schneller bin ich fertig. Ich lerne jeden Tag, weil ich die Prüfung machen will.",
+  "ar": "كل ما أتعلم ألماني أكتر، أتبسط أكتر. كل ما أقعد في ألمانيا أكتر، أفهم الناس أحسن. بيبقى أسهل وأسهل. كل ما أبدأ بدري، أخلص أسرع. بتعلم كل يوم عشان عايز أعمل الامتحان.",
+  "notes": [
+   "der Spaß = البهجة.",
+   "leicht = سهل.",
+   "fertig = خلص."
+  ],
+  "audio": "de/a2/l28_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: كل ما أتعلم أكتر، يبقى أحسن",
+   "answer": "Je mehr ich lerne, desto besser",
+   "hint": "je ... desto"
+  },
+  {
+   "prompt": "كمّل: ___ mehr ich lerne, desto besser wird mein Deutsch.",
+   "answer": "Je",
+   "hint": "بداية التركيب"
+  },
+  {
+   "prompt": "اكتب بالألماني: الجو بيسقع أكتر وأكتر",
+   "answer": "Es wird immer kälter",
+   "hint": "immer + مقارنة"
+  },
+  {
+   "prompt": "اكتب بالألماني: كل ما تيجي بدري، يبقى أحسن",
+   "answer": "Je früher du kommst, desto besser",
+   "hint": "kommst في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "التركيب الصح:",
+   "options": [
+    "Je mehr ich lerne, desto besser",
+    "Je mehr ich lerne, desto besser ich werde",
+    "Mehr ich lerne, besser",
+    "Je ich lerne mehr, desto besser"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«immer kälter» معناها:",
+   "options": [
+    "أبرد وأبرد",
+    "بارد قوي",
+    "مش بارد",
+    "دافي"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l28_w08.mp3",
+   "options": [
+    "الناس",
+    "كل ما ... كل ما",
+    "أكتر",
+    "أحسن"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "في «je ... desto» الفعل بعد je بيقعد فين؟",
+   "options": [
+    "آخر الجملة",
+    "أول الجملة",
+    "بعد je",
+    "قبل الفاعل"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: كل ما أستنى أكتر، أتعب أكتر",
+   "answer": "Je länger ich warte, desto müder werde ich"
+  },
+  {
+   "type": "mcq",
+   "q": "«Je früher, desto besser» معناها:",
+   "options": [
+    "كل ما بدري، يبقى أحسن",
+    "كل ما متأخر، يبقى أحسن",
+    "مش مهم الوقت",
+    "بدري أوي"
+   ],
+   "a": 0
+  }
+ ]
+}

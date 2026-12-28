@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l16",
+ "level": "A2",
+ "num": 16,
+ "title": "الملكية: Genitiv و von",
+ "goal": "تقول «عربية أبويا» و«شنطة سارة» بطريقتين.",
+ "explain": [
+  {
+   "title": "Genitiv",
+   "body": "الملكية: الاسم التاني بياخد s أو es للمذكر والمحايد، و r للمؤنث والجمع.\ndas Auto meines Vaters = عربية أبويا.\ndie Tasche meiner Schwester = شنطة أختي.\ndie Bücher der Kinder = كتب العيال.\nالأسماء الصغيرة بتاخد s: Ahmeds Auto = عربية أحمد."
+  },
+  {
+   "title": "von + Dativ",
+   "body": "في الكلام أكتر استخدامًا: von + Dativ.\ndas Auto von meinem Vater = عربية أبويا.\ndie Tasche von meiner Schwester.\nvon + dem = vom، von + der = von der."
+  },
+  {
+   "title": "أمثلة",
+   "body": "Das ist das Haus meines Onkels = ده بيت عمي.\nDer Name des Kindes ist Ali = اسم الطفل علي.\nDie Farbe der Wand ist weiß = لون الحيطة أبيض.\nIch fahre mit dem Auto von meinem Bruder = بركب عربية أخويا."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "das Auto meines Vaters",
+   "ar": "عربية أبويا",
+   "ex_de": "Das ist das Auto meines Vaters.",
+   "ex_ar": "دي عربية أبويا.",
+   "audio": "de/a2/l16_w01.mp3",
+   "ex_audio": "de/a2/l16_e01.mp3"
+  },
+  {
+   "de": "die Tasche meiner Schwester",
+   "ar": "شنطة أختي",
+   "ex_de": "Das ist die Tasche meiner Schwester.",
+   "ex_ar": "دي شنطة أختي.",
+   "audio": "de/a2/l16_w02.mp3",
+   "ex_audio": "de/a2/l16_e02.mp3"
+  },
+  {
+   "de": "der Name des Kindes",
+   "ar": "اسم الطفل",
+   "ex_de": "Der Name des Kindes ist Ali.",
+   "ex_ar": "اسم الطفل علي.",
+   "audio": "de/a2/l16_w03.mp3",
+   "ex_audio": "de/a2/l16_e03.mp3"
+  },
+  {
+   "de": "von",
+   "ar": "من / بتاع",
+   "ex_de": "Das Auto von meinem Vater ist neu.",
+   "ex_ar": "عربية أبويا جديدة.",
+   "audio": "de/a2/l16_w04.mp3",
+   "ex_audio": "de/a2/l16_e04.mp3"
+  },
+  {
+   "de": "der Onkel",
+   "ar": "العم / الخال",
+   "ex_de": "Mein Onkel wohnt in Berlin.",
+   "ex_ar": "عمي ساكن في برلين.",
+   "audio": "de/a2/l16_w05.mp3",
+   "ex_audio": "de/a2/l16_e05.mp3"
+  },
+  {
+   "de": "die Tasche",
+   "ar": "الشنطة",
+   "ex_de": "Die Tasche ist schwer.",
+   "ex_ar": "الشنطة تقيلة.",
+   "audio": "de/a2/l16_w06.mp3",
+   "ex_audio": "de/a2/l16_e06.mp3"
+  },
+  {
+   "de": "die Farbe",
+   "ar": "اللون",
+   "ex_de": "Die Farbe ist schön.",
+   "ex_ar": "اللون حلو.",
+   "audio": "de/a2/l16_w07.mp3",
+   "ex_audio": "de/a2/l16_e07.mp3"
+  },
+  {
+   "de": "gehören",
+   "ar": "بتاع",
+   "ex_de": "Das Auto gehört meinem Vater.",
+   "ex_ar": "العربية بتاعة أبويا.",
+   "audio": "de/a2/l16_w08.mp3",
+   "ex_audio": "de/a2/l16_e08.mp3"
+  },
+  {
+   "de": "der Besitzer",
+   "ar": "المالك",
+   "ex_de": "Wer ist der Besitzer?",
+   "ex_ar": "مين المالك؟",
+   "audio": "de/a2/l16_w09.mp3",
+   "ex_audio": "de/a2/l16_e09.mp3"
+  },
+  {
+   "de": "die Wohnung",
+   "ar": "الشقة",
+   "ex_de": "Die Wohnung meiner Eltern ist groß.",
+   "ex_ar": "شقة أهلي كبيرة.",
+   "audio": "de/a2/l16_w10.mp3",
+   "ex_audio": "de/a2/l16_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Das ist das Auto meines Vaters.",
+   "ar": "دي عربية أبويا.",
+   "audio": "de/a2/l16_s01.mp3"
+  },
+  {
+   "de": "Das ist die Tasche meiner Schwester.",
+   "ar": "دي شنطة أختي.",
+   "audio": "de/a2/l16_s02.mp3"
+  },
+  {
+   "de": "Der Name des Kindes ist Ali.",
+   "ar": "اسم الطفل علي.",
+   "audio": "de/a2/l16_s03.mp3"
+  },
+  {
+   "de": "Die Wohnung meiner Eltern ist groß.",
+   "ar": "شقة أهلي كبيرة.",
+   "audio": "de/a2/l16_s04.mp3"
+  },
+  {
+   "de": "Ich fahre mit dem Auto von meinem Bruder.",
+   "ar": "بركب عربية أخويا.",
+   "audio": "de/a2/l16_s05.mp3"
+  },
+  {
+   "de": "Die Farbe der Wand ist weiß.",
+   "ar": "لون الحيطة أبيض.",
+   "audio": "de/a2/l16_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Das Haus meiner Familie",
+  "de": "Das Haus meiner Familie ist in Gizeh. Das Zimmer meines Bruders ist klein, aber das Zimmer meiner Schwester ist groß. Die Küche meiner Mutter ist neu. Das Auto meines Vaters ist alt. Die Wohnung von meinem Onkel ist in der Nähe.",
+  "ar": "بيت عيلتي في الجيزة. أوضة أخويا صغيرة، بس أوضة أختي كبيرة. مطبخ مامتي جديد. عربية أبويا قديمة. شقة عمي قريبة.",
+  "notes": [
+   "in der Nähe = قريب.",
+   "aber = بس.",
+   "das Zimmer = الأوضة."
+  ],
+  "audio": "de/a2/l16_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Das ist das Auto ___ Vaters. (Genitiv)",
+   "answer": "meines",
+   "hint": "Vater مذكر → meines"
+  },
+  {
+   "prompt": "كمّل: Das ist die Tasche ___ Schwester. (Genitiv)",
+   "answer": "meiner",
+   "hint": "Schwester مؤنث → meiner"
+  },
+  {
+   "prompt": "اكتب بالألماني: دي عربية أبويا",
+   "answer": "Das ist das Auto meines Vaters",
+   "hint": "meines Vaters"
+  },
+  {
+   "prompt": "اكتب بالألماني: شقة أهلي كبيرة",
+   "answer": "Die Wohnung meiner Eltern ist groß",
+   "hint": "meiner Eltern"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Genitiv من der Vater =",
+   "options": [
+    "des Vaters",
+    "dem Vater",
+    "den Vater",
+    "der Vater"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«شنطة أختي» =",
+   "options": [
+    "die Tasche meiner Schwester",
+    "die Tasche meine Schwester",
+    "die Tasche meines Schwester",
+    "die Tasche von meine Schwester"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l16_w07.mp3",
+   "options": [
+    "اللون",
+    "عربية أبويا",
+    "شنطة أختي",
+    "اسم الطفل"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الطريقة الأسهل في الكلام للملكية:",
+   "options": [
+    "von + Dativ",
+    "Genitiv دايمًا",
+    "Akkusativ",
+    "Nominativ"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: اسم الطفل علي",
+   "answer": "Der Name des Kindes ist Ali"
+  },
+  {
+   "type": "mcq",
+   "q": "«Das Auto gehört meinem Vater» معناها:",
+   "options": [
+    "العربية بتاعة أبويا",
+    "أبويا راكب العربية",
+    "العربية جديدة",
+    "أبويا بيبيع العربية"
+   ],
+   "a": 0
+  }
+ ]
+}

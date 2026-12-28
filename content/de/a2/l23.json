@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l23",
+ "level": "A2",
+ "num": 23,
+ "title": "الجيران وقواعد البيت",
+ "goal": "تتكلم عن الجيران والقواعد: مسموح إيه وممنوع إيه.",
+ "explain": [
+  {
+   "title": "القواعد",
+   "body": "Man darf hier nicht rauchen = ممنوع التدخين هنا.\nMan muss leise sein = لازم تكون هادي.\nDie Hausordnung = قواعد العمارة.\nAb zehn Uhr darf man nicht laut sein = من الساعة عشرة ممنوع الصوت العالي."
+  },
+  {
+   "title": "الجيران",
+   "body": "der Nachbar = الجار.\ndie Nachbarin = الجارة.\nDie Nachbarn sind freundlich = الجيران ودودين.\nIch habe ein Problem mit dem Nachbarn = عندي مشكلة مع الجار.\nDie Musik ist zu laut = المزيكا عالية أوي."
+  },
+  {
+   "title": "الشكوى",
+   "body": "Ich möchte mich beschweren = عايز أشتكي.\nKönnten Sie bitte leiser sein? = ممكن تكونوا أهدى لو سمحت؟\nIch kann nicht schlafen, weil es zu laut ist = مش قادر أنام عشان الصوت عالي.\nDas ist ein Problem = دي مشكلة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "der Nachbar",
+   "ar": "الجار",
+   "ex_de": "Mein Nachbar ist freundlich.",
+   "ex_ar": "جاري ودود.",
+   "audio": "de/a2/l23_w01.mp3",
+   "ex_audio": "de/a2/l23_e01.mp3"
+  },
+  {
+   "de": "die Hausordnung",
+   "ar": "قواعد العمارة",
+   "ex_de": "Die Hausordnung hängt im Flur.",
+   "ex_ar": "قواعد العمارة معلقة في الطرقة.",
+   "audio": "de/a2/l23_w02.mp3",
+   "ex_audio": "de/a2/l23_e02.mp3"
+  },
+  {
+   "de": "laut",
+   "ar": "عالي (صوت)",
+   "ex_de": "Die Musik ist zu laut.",
+   "ex_ar": "المزيكا عالية أوي.",
+   "audio": "de/a2/l23_w03.mp3",
+   "ex_audio": "de/a2/l23_e03.mp3"
+  },
+  {
+   "de": "leise",
+   "ar": "هادي",
+   "ex_de": "Sei bitte leise.",
+   "ex_ar": "خليك هادي لو سمحت.",
+   "audio": "de/a2/l23_w04.mp3",
+   "ex_audio": "de/a2/l23_e04.mp3"
+  },
+  {
+   "de": "sich beschweren",
+   "ar": "يشتكي",
+   "ex_de": "Ich möchte mich beschweren.",
+   "ex_ar": "عايز أشتكي.",
+   "audio": "de/a2/l23_w05.mp3",
+   "ex_audio": "de/a2/l23_e05.mp3"
+  },
+  {
+   "de": "das Problem",
+   "ar": "المشكلة",
+   "ex_de": "Wir haben ein Problem.",
+   "ex_ar": "عندنا مشكلة.",
+   "audio": "de/a2/l23_w06.mp3",
+   "ex_audio": "de/a2/l23_e06.mp3"
+  },
+  {
+   "de": "der Lärm",
+   "ar": "الضوضاء",
+   "ex_de": "Der Lärm ist schlimm.",
+   "ex_ar": "الضوضاء وحشة.",
+   "audio": "de/a2/l23_w07.mp3",
+   "ex_audio": "de/a2/l23_e07.mp3"
+  },
+  {
+   "de": "die Ruhe",
+   "ar": "الهدوء",
+   "ex_de": "Ich brauche Ruhe.",
+   "ex_ar": "محتاج هدوء.",
+   "audio": "de/a2/l23_w08.mp3",
+   "ex_audio": "de/a2/l23_e08.mp3"
+  },
+  {
+   "de": "erlauben",
+   "ar": "يسمح",
+   "ex_de": "Rauchen ist nicht erlaubt.",
+   "ex_ar": "التدخين مش مسموح.",
+   "audio": "de/a2/l23_w09.mp3",
+   "ex_audio": "de/a2/l23_e09.mp3"
+  },
+  {
+   "de": "die Wohnung",
+   "ar": "الشقة",
+   "ex_de": "Die Wohnung ist ruhig.",
+   "ex_ar": "الشقة هادية.",
+   "audio": "de/a2/l23_w10.mp3",
+   "ex_audio": "de/a2/l23_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Man darf hier nicht rauchen.",
+   "ar": "ممنوع التدخين هنا.",
+   "audio": "de/a2/l23_s01.mp3"
+  },
+  {
+   "de": "Man muss leise sein.",
+   "ar": "لازم تكون هادي.",
+   "audio": "de/a2/l23_s02.mp3"
+  },
+  {
+   "de": "Die Musik ist zu laut.",
+   "ar": "المزيكا عالية أوي.",
+   "audio": "de/a2/l23_s03.mp3"
+  },
+  {
+   "de": "Ich möchte mich beschweren.",
+   "ar": "عايز أشتكي.",
+   "audio": "de/a2/l23_s04.mp3"
+  },
+  {
+   "de": "Könnten Sie bitte leiser sein?",
+   "ar": "ممكن تكونوا أهدى لو سمحت؟",
+   "audio": "de/a2/l23_s05.mp3"
+  },
+  {
+   "de": "Ich kann nicht schlafen, weil es zu laut ist.",
+   "ar": "مش قادر أنام عشان الصوت عالي.",
+   "audio": "de/a2/l23_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Bei den Nachbarn",
+  "de": "Meine Nachbarn sind meistens freundlich, aber am Wochenende ist die Musik sehr laut. Ich kann dann nicht schlafen. In der Hausordnung steht: Ab zehn Uhr darf man nicht laut sein. Ich möchte mich beschweren, aber ich will keinen Streit. Ich spreche morgen mit dem Nachbarn.",
+  "ar": "جيراني أغلب الوقت ودودين، بس الويك إند المزيكا عالية جداً. مش بقدر أنام ساعتها. في قواعد العمارة مكتوب: من الساعة عشرة ممنوع الصوت العالي. عايز أشتكي، بس مش عايز خناقة. هتكلم مع الجار بكرة.",
+  "notes": [
+   "meistens = أغلب الوقت.",
+   "der Streit = الخناقة.",
+   "es steht = مكتوب."
+  ],
+  "audio": "de/a2/l23_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: المزيكا عالية أوي",
+   "answer": "Die Musik ist zu laut",
+   "hint": "zu laut"
+  },
+  {
+   "prompt": "اكتب بالألماني: عايز أشتكي",
+   "answer": "Ich möchte mich beschweren",
+   "hint": "sich beschweren"
+  },
+  {
+   "prompt": "اكتب بالألماني: لازم تكون هادي",
+   "answer": "Man muss leise sein",
+   "hint": "man muss"
+  },
+  {
+   "prompt": "اكتب بالألماني: جاري ودود",
+   "answer": "Mein Nachbar ist freundlich",
+   "hint": "freundlich"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«ممنوع التدخين هنا» =",
+   "options": [
+    "Man darf hier nicht rauchen",
+    "Man muss hier nicht rauchen",
+    "Man kann hier nicht rauchen",
+    "Man will hier nicht rauchen"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى leise؟",
+   "options": [
+    "هادي",
+    "عالي",
+    "سريع",
+    "بعيد"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l23_w05.mp3",
+   "options": [
+    "عالي (صوت)",
+    "يشتكي",
+    "الجار",
+    "قواعد العمارة"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich möchte mich beschweren» معناها:",
+   "options": [
+    "عايز أشتكي",
+    "عايز أدفع",
+    "عايز أنام",
+    "عايز أمشي"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ممكن تكونوا أهدى لو سمحت؟",
+   "answer": "Könnten Sie bitte leiser sein"
+  },
+  {
+   "type": "mcq",
+   "q": "«die Hausordnung» معناها:",
+   "options": [
+    "قواعد العمارة",
+    "إيجار الشقة",
+    "صاحب الشقة",
+    "الجار"
+   ],
+   "a": 0
+  }
+ ]
+}

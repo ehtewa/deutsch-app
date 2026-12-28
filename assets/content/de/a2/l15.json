@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l15",
+ "level": "A2",
+ "num": 15,
+ "title": "التواريخ والأرقام الترتيبية",
+ "goal": "تقول التاريخ: في أول مايو، عيد ميلادي في التالت من مارس.",
+ "explain": [
+  {
+   "title": "الأرقام الترتيبية",
+   "body": "الأول = erste.\nالتاني = zweite.\nالتالت = dritte.\nالرابع = vierte.\nالخامس = fünfte.\nمن ٢٠ وطالع بنزود ste: zwanzigste، einundzwanzigste."
+  },
+  {
+   "title": "التاريخ",
+   "body": "Der Wievielte ist heute? = النهاردة كام؟\nHeute ist der dritte Mai = النهاردة تالت مايو.\nAm ersten Mai = في أول مايو.\nIch bin am 8. Januar geboren = أنا مولود في ٨ يناير."
+  },
+  {
+   "title": "المناسبات",
+   "body": "der Geburtstag = عيد الميلاد.\nHerzlichen Glückwunsch! = كل سنة وانت طيب!\nAlles Gute zum Geburtstag! = كل سنة وانت طيب!\nIch gratuliere dir = بأهنيك.\nWann hast du Geburtstag? = عيد ميلادك إمتى؟"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "der erste",
+   "ar": "الأول",
+   "ex_de": "Am ersten Mai ist Feiertag.",
+   "ex_ar": "في أول مايو إجازة.",
+   "audio": "de/a2/l15_w01.mp3",
+   "ex_audio": "de/a2/l15_e01.mp3"
+  },
+  {
+   "de": "der dritte",
+   "ar": "التالت",
+   "ex_de": "Heute ist der dritte Mai.",
+   "ex_ar": "النهاردة تالت مايو.",
+   "audio": "de/a2/l15_w02.mp3",
+   "ex_audio": "de/a2/l15_e02.mp3"
+  },
+  {
+   "de": "der Geburtstag",
+   "ar": "عيد الميلاد",
+   "ex_de": "Mein Geburtstag ist im Januar.",
+   "ex_ar": "عيد ميلادي في يناير.",
+   "audio": "de/a2/l15_w03.mp3",
+   "ex_audio": "de/a2/l15_e03.mp3"
+  },
+  {
+   "de": "der Monat",
+   "ar": "الشهر",
+   "ex_de": "Der Monat hat 30 Tage.",
+   "ex_ar": "الشهر فيه ٣٠ يوم.",
+   "audio": "de/a2/l15_w04.mp3",
+   "ex_audio": "de/a2/l15_e04.mp3"
+  },
+  {
+   "de": "das Jahr",
+   "ar": "السنة",
+   "ex_de": "Das Jahr hat zwölf Monate.",
+   "ex_ar": "السنة فيها اتناشر شهر.",
+   "audio": "de/a2/l15_w05.mp3",
+   "ex_audio": "de/a2/l15_e05.mp3"
+  },
+  {
+   "de": "geboren",
+   "ar": "مولود",
+   "ex_de": "Ich bin 1991 geboren.",
+   "ex_ar": "أنا مولود سنة ١٩٩١.",
+   "audio": "de/a2/l15_w06.mp3",
+   "ex_audio": "de/a2/l15_e06.mp3"
+  },
+  {
+   "de": "feiern",
+   "ar": "يحتفل",
+   "ex_de": "Wir feiern meinen Geburtstag.",
+   "ex_ar": "بنحتفل بعيد ميلادي.",
+   "audio": "de/a2/l15_w07.mp3",
+   "ex_audio": "de/a2/l15_e07.mp3"
+  },
+  {
+   "de": "einladen",
+   "ar": "يعزم",
+   "ex_de": "Ich lade dich ein.",
+   "ex_ar": "بعزمك.",
+   "audio": "de/a2/l15_w08.mp3",
+   "ex_audio": "de/a2/l15_e08.mp3"
+  },
+  {
+   "de": "das Geschenk",
+   "ar": "الهدية",
+   "ex_de": "Das Geschenk ist schön.",
+   "ex_ar": "الهدية حلوة.",
+   "audio": "de/a2/l15_w09.mp3",
+   "ex_audio": "de/a2/l15_e09.mp3"
+  },
+  {
+   "de": "der Feiertag",
+   "ar": "العطلة / الإجازة الرسمية",
+   "ex_de": "Morgen ist ein Feiertag.",
+   "ex_ar": "بكرة إجازة رسمية.",
+   "audio": "de/a2/l15_w10.mp3",
+   "ex_audio": "de/a2/l15_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Heute ist der dritte Mai.",
+   "ar": "النهاردة تالت مايو.",
+   "audio": "de/a2/l15_s01.mp3"
+  },
+  {
+   "de": "Mein Geburtstag ist am zwölften März.",
+   "ar": "عيد ميلادي في ١٢ مارس.",
+   "audio": "de/a2/l15_s02.mp3"
+  },
+  {
+   "de": "Ich bin am achten Januar geboren.",
+   "ar": "أنا مولود في ٨ يناير.",
+   "audio": "de/a2/l15_s03.mp3"
+  },
+  {
+   "de": "Wann hast du Geburtstag?",
+   "ar": "عيد ميلادك إمتى؟",
+   "audio": "de/a2/l15_s04.mp3"
+  },
+  {
+   "de": "Wir feiern am Samstag.",
+   "ar": "بنحتفل يوم السبت.",
+   "audio": "de/a2/l15_s05.mp3"
+  },
+  {
+   "de": "Ich lade dich zu meiner Party ein.",
+   "ar": "بعزمك على الحفلة بتاعتي.",
+   "audio": "de/a2/l15_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Geburtstag",
+  "de": "Mein Geburtstag ist am achten Januar. Dieses Jahr feiern wir am Samstag. Ich lade meine Freunde ein. Wir essen und trinken zusammen. Mein Bruder kommt auch, er hat am dritten März Geburtstag. Ich kaufe ein Geschenk für ihn. Am ersten Mai ist ein Feiertag.",
+  "ar": "عيد ميلادي في ٨ يناير. السنة دي بنحتفل يوم السبت. بعزم أصحابي. بناكل ونشرب مع بعض. أخويا كمان جاي، عيد ميلاده في ٣ مارس. هشتريله هدية. أول مايو إجازة رسمية.",
+  "notes": [
+   "dieses Jahr = السنة دي.",
+   "für ihn = ليه.",
+   "der Feiertag = العطلة الرسمية."
+  ],
+  "audio": "de/a2/l15_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: النهاردة تالت مايو",
+   "answer": "Heute ist der dritte Mai",
+   "hint": "der dritte"
+  },
+  {
+   "prompt": "اكتب بالألماني: عيد ميلادك إمتى؟",
+   "answer": "Wann hast du Geburtstag",
+   "hint": "Geburtstag"
+  },
+  {
+   "prompt": "اكتب بالألماني: عيد ميلادي في يناير",
+   "answer": "Mein Geburtstag ist im Januar",
+   "hint": "im Januar"
+  },
+  {
+   "prompt": "اكتب بالألماني: بعزمك",
+   "answer": "Ich lade dich ein",
+   "hint": "einladen — ein في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«التالت» =",
+   "options": [
+    "der dritte",
+    "der dreite",
+    "der drei",
+    "der dritter"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«في أول مايو» =",
+   "options": [
+    "am ersten Mai",
+    "am erste Mai",
+    "im ersten Mai",
+    "am ein Mai"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l15_w03.mp3",
+   "options": [
+    "الشهر",
+    "عيد الميلاد",
+    "الأول",
+    "التالت"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«عيد ميلادي في يناير» =",
+   "options": [
+    "Mein Geburtstag ist im Januar",
+    "Mein Geburtstag ist am Januar",
+    "Mein Geburtstag ist in Januar",
+    "Mein Geburtstag ist der Januar"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: بنحتفل يوم السبت",
+   "answer": "Wir feiern am Samstag"
+  },
+  {
+   "type": "mcq",
+   "q": "«Herzlichen Glückwunsch!» بتتقال:",
+   "options": [
+    "في عيد الميلاد",
+    "في المطعم",
+    "عند الدكتور",
+    "في المحطة"
+   ],
+   "a": 0
+  }
+ ]
+}

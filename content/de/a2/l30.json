@@ -1,0 +1,253 @@
+{
+ "id": "de-a2-l30",
+ "level": "A2",
+ "num": 30,
+ "title": "مراجعة A2 وامتحان المستوى",
+ "goal": "تراجع كل حاجة في A2 وتختبر نفسك في امتحان كامل.",
+ "explain": [
+  {
+   "title": "اللي خدته في A2",
+   "body": "الماضي البسيط (war، hatte، konnte، musste).\nالماضي البسيط للأفعال العادية (machte، arbeitete).\nالجمل الفرعية: wenn، als، obwohl، weil، dass، nachdem، bevor.\nالجمل الموصولة: der، die، das.\nالمستقبل بـ werden.\nروابط الكلام: deshalb، trotzdem، außerdem.\nحروف الجر Akkusativ/Dativ.\nالصفة قبل الاسم.\nالمجهول بـ werden + اسم المفعول.\nje ... desto."
+  },
+  {
+   "title": "قبل الامتحان",
+   "body": "راجع ترتيب الجملة:\nالجملة العادية: الفعل تاني.\nالسؤال: الفعل الأول أو أداة استفهام + فعل.\nالجملة الفرعية: الفعل في الآخر.\ndeshalb/trotzdem: بعدهم فعل + فاعل."
+  },
+  {
+   "title": "بعد كده",
+   "body": "لو عدّيت بـ٧٠٪، تبقى جاهز لـ B1:\nالجمل الشرطية بـ Konjunktiv II.\nالمجهول في كل الأزمنة.\nالكلام الحر عن مواضيع عامة.\nوالكتابة الرسمية الطويلة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "die Prüfung",
+   "ar": "الامتحان",
+   "ex_de": "Ich mache die Prüfung.",
+   "ex_ar": "بعمل الامتحان.",
+   "audio": "de/a2/l30_w01.mp3",
+   "ex_audio": "de/a2/l30_e01.mp3"
+  },
+  {
+   "de": "die Grammatik",
+   "ar": "القواعد",
+   "ex_de": "Die Grammatik ist wichtig.",
+   "ex_ar": "القواعد مهمة.",
+   "audio": "de/a2/l30_w02.mp3",
+   "ex_audio": "de/a2/l30_e02.mp3"
+  },
+  {
+   "de": "das Wort",
+   "ar": "الكلمة",
+   "ex_de": "Ich lerne jeden Tag zehn Wörter.",
+   "ex_ar": "بتعلم كل يوم عشر كلمات.",
+   "audio": "de/a2/l30_w03.mp3",
+   "ex_audio": "de/a2/l30_e03.mp3"
+  },
+  {
+   "de": "üben",
+   "ar": "يتمرن",
+   "ex_de": "Ich übe jeden Tag.",
+   "ex_ar": "بتدرب كل يوم.",
+   "audio": "de/a2/l30_w04.mp3",
+   "ex_audio": "de/a2/l30_e04.mp3"
+  },
+  {
+   "de": "wiederholen",
+   "ar": "يعيد / يراجع",
+   "ex_de": "Ich wiederhole die Lektion.",
+   "ex_ar": "براجع الدرس.",
+   "audio": "de/a2/l30_w05.mp3",
+   "ex_audio": "de/a2/l30_e05.mp3"
+  },
+  {
+   "de": "verstehen",
+   "ar": "يفهم",
+   "ex_de": "Ich verstehe alles.",
+   "ex_ar": "أنا فاهم كل حاجة.",
+   "audio": "de/a2/l30_w06.mp3",
+   "ex_audio": "de/a2/l30_e06.mp3"
+  },
+  {
+   "de": "sprechen",
+   "ar": "يتكلم",
+   "ex_de": "Ich spreche ein bisschen Deutsch.",
+   "ex_ar": "بتكلم ألماني شوية.",
+   "audio": "de/a2/l30_w07.mp3",
+   "ex_audio": "de/a2/l30_e07.mp3"
+  },
+  {
+   "de": "schreiben",
+   "ar": "يكتب",
+   "ex_de": "Ich schreibe einen Text.",
+   "ex_ar": "بكتب نص.",
+   "audio": "de/a2/l30_w08.mp3",
+   "ex_audio": "de/a2/l30_e08.mp3"
+  },
+  {
+   "de": "das Ergebnis",
+   "ar": "النتيجة",
+   "ex_de": "Das Ergebnis ist gut.",
+   "ex_ar": "النتيجة كويسة.",
+   "audio": "de/a2/l30_w09.mp3",
+   "ex_audio": "de/a2/l30_e09.mp3"
+  },
+  {
+   "de": "der Kurs",
+   "ar": "الكورس",
+   "ex_de": "Der Kurs beginnt im Juni.",
+   "ex_ar": "الكورس بيبدأ في يونيو.",
+   "audio": "de/a2/l30_w10.mp3",
+   "ex_audio": "de/a2/l30_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich lerne seit sechs Monaten Deutsch.",
+   "ar": "بتعلم ألماني من ست شهور.",
+   "audio": "de/a2/l30_s01.mp3"
+  },
+  {
+   "de": "Gestern habe ich die Grammatik wiederholt.",
+   "ar": "امبارح راجعت القواعد.",
+   "audio": "de/a2/l30_s02.mp3"
+  },
+  {
+   "de": "Obwohl die Prüfung schwer war, habe ich sie gemacht.",
+   "ar": "رغم إن الامتحان كان صعب، عملته.",
+   "audio": "de/a2/l30_s03.mp3"
+  },
+  {
+   "de": "Ich hoffe, dass ich die Prüfung bestehe.",
+   "ar": "أتمنى إني أعدي الامتحان.",
+   "audio": "de/a2/l30_s04.mp3"
+  },
+  {
+   "de": "Nächsten Monat werde ich einen neuen Kurs machen.",
+   "ar": "الشهر الجاي هعمل كورس جديد.",
+   "audio": "de/a2/l30_s05.mp3"
+  },
+  {
+   "de": "Je mehr ich übe, desto besser verstehe ich.",
+   "ar": "كل ما أتمرن أكتر، أفهم أحسن.",
+   "audio": "de/a2/l30_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Meine Erfahrung",
+  "de": "Ich lerne seit sechs Monaten Deutsch. Am Anfang war es schwer, weil die Grammatik anders ist. Ich habe jeden Tag geübt und ich habe viele Wörter gelernt. Jetzt verstehe ich viel mehr. Nächsten Monat werde ich die A2-Prüfung machen. Ich hoffe, dass ich sie bestehe.",
+  "ar": "بتعلم ألماني من ست شهور. في الأول كان صعب عشان القواعد مختلفة. تمرنت كل يوم واتعلمت كلمات كتير. دلوقتي بفهم أكتر بكتير. الشهر الجاي هعمل امتحان A2. أتمنى إني أعديه.",
+  "notes": [
+   "am Anfang = في الأول.",
+   "bestehen = يعدي (امتحان).",
+   "viel mehr = أكتر بكتير."
+  ],
+  "audio": "de/a2/l30_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: ich ___ (sein) krank (الماضي)",
+   "answer": "war",
+   "hint": "sein → war"
+  },
+  {
+   "prompt": "صرّف: ich ___ (haben) keine Zeit (الماضي)",
+   "answer": "hatte",
+   "hint": "haben → hatte"
+  },
+  {
+   "prompt": "اكتب بالألماني: بتعلم ألماني من ست شهور",
+   "answer": "Ich lerne seit sechs Monaten Deutsch",
+   "hint": "seit sechs Monaten"
+  },
+  {
+   "prompt": "اكتب بالألماني: كل ما أتمرن أكتر، أفهم أحسن",
+   "answer": "Je mehr ich übe, desto besser verstehe ich",
+   "hint": "je ... desto"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الماضي من sein مع ich =",
+   "options": [
+    "war",
+    "bin",
+    "gewesen",
+    "hatte"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«رغم إن الامتحان كان صعب» =",
+   "options": [
+    "Obwohl die Prüfung schwer war",
+    "Trotzdem die Prüfung schwer war",
+    "Weil die Prüfung schwer war",
+    "Wenn die Prüfung schwer war"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l30_w04.mp3",
+   "options": [
+    "القواعد",
+    "الكلمة",
+    "يتمرن",
+    "الامتحان"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "المجهول بيتكون من:",
+   "options": [
+    "werden + اسم المفعول",
+    "haben + المصدر",
+    "sein + المصدر",
+    "werden + المصدر"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: أتمنى إني أعدي الامتحان",
+   "answer": "Ich hoffe, dass ich die Prüfung bestehe"
+  },
+  {
+   "type": "mcq",
+   "q": "«Je mehr ich übe, desto besser verstehe ich» معناها:",
+   "options": [
+    "كل ما أتمرن أكتر، أفهم أحسن",
+    "كل ما أتمرن أقل، أفهم أحسن",
+    "مش بفهم",
+    "بتمرن كتير"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "بعد deshalb الترتيب:",
+   "options": [
+    "فعل + فاعل",
+    "فاعل + فعل",
+    "فعل في الآخر",
+    "مفيش قاعدة"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الصفة قبل الاسم المؤنث مع eine =",
+   "options": [
+    "eine kleine Wohnung",
+    "eine klein Wohnung",
+    "eine kleinen Wohnung",
+    "eine kleiner Wohnung"
+   ],
+   "a": 0
+  }
+ ]
+}

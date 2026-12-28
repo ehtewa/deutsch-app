@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l14",
+ "level": "A2",
+ "num": 14,
+ "title": "الصفة قبل الاسم: ein و kein",
+ "goal": "تقول «عربية جديدة» و«شقة صغيرة» و«مفيش وقت كتير».",
+ "explain": [
+  {
+   "title": "مع ein و kein",
+   "body": "المذكر: ein großer Mann، keinen großen Mann.\nالمؤنث: eine kleine Wohnung، keine kleine Wohnung.\nالمحايد: ein neues Auto، kein neues Auto.\nفي Nominativ: ein + er / e / es.\nفي Akkusativ: المذكر بيبقى en: einen großen Mann."
+  },
+  {
+   "title": "أمثلة",
+   "body": "Das ist ein guter Lehrer = ده مدرس كويس.\nIch habe einen guten Lehrer = عندي مدرس كويس.\nDas ist eine schöne Wohnung = دي شقة حلوة.\nIch habe keine Zeit = مفيش عندي وقت."
+  },
+  {
+   "title": "ليه مهم",
+   "body": "لو نسيت النهاية، الجملة بتبقى غلط.\nالحل: احفظ الشكل مع الجنس:\nمذكر → er (Nominativ) / en (Akkusativ).\nمؤنث → e.\nمحايد → es (Nominativ) / es (Akkusativ)."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "ein großer Mann",
+   "ar": "راجل طويل",
+   "ex_de": "Das ist ein großer Mann.",
+   "ex_ar": "ده راجل طويل.",
+   "audio": "de/a2/l14_w01.mp3",
+   "ex_audio": "de/a2/l14_e01.mp3"
+  },
+  {
+   "de": "einen guten Lehrer",
+   "ar": "مدرس كويس (مفعول)",
+   "ex_de": "Ich habe einen guten Lehrer.",
+   "ex_ar": "عندي مدرس كويس.",
+   "audio": "de/a2/l14_w02.mp3",
+   "ex_audio": "de/a2/l14_e02.mp3"
+  },
+  {
+   "de": "eine schöne Wohnung",
+   "ar": "شقة حلوة",
+   "ex_de": "Das ist eine schöne Wohnung.",
+   "ex_ar": "دي شقة حلوة.",
+   "audio": "de/a2/l14_w03.mp3",
+   "ex_audio": "de/a2/l14_e03.mp3"
+  },
+  {
+   "de": "ein neues Auto",
+   "ar": "عربية جديدة",
+   "ex_de": "Er hat ein neues Auto.",
+   "ex_ar": "عنده عربية جديدة.",
+   "audio": "de/a2/l14_w04.mp3",
+   "ex_audio": "de/a2/l14_e04.mp3"
+  },
+  {
+   "de": "keine Zeit",
+   "ar": "مفيش وقت",
+   "ex_de": "Ich habe keine Zeit.",
+   "ex_ar": "مفيش عندي وقت.",
+   "audio": "de/a2/l14_w05.mp3",
+   "ex_audio": "de/a2/l14_e05.mp3"
+  },
+  {
+   "de": "kein Geld",
+   "ar": "مفيش فلوس",
+   "ex_de": "Ich habe kein Geld.",
+   "ex_ar": "مفيش عندي فلوس.",
+   "audio": "de/a2/l14_w06.mp3",
+   "ex_audio": "de/a2/l14_e06.mp3"
+  },
+  {
+   "de": "gut",
+   "ar": "كويس",
+   "ex_de": "Das ist ein gutes Buch.",
+   "ex_ar": "ده كتاب كويس.",
+   "audio": "de/a2/l14_w07.mp3",
+   "ex_audio": "de/a2/l14_e07.mp3"
+  },
+  {
+   "de": "schön",
+   "ar": "حلو",
+   "ex_de": "Das ist eine schöne Stadt.",
+   "ex_ar": "دي مدينة حلوة.",
+   "audio": "de/a2/l14_w08.mp3",
+   "ex_audio": "de/a2/l14_e08.mp3"
+  },
+  {
+   "de": "neu",
+   "ar": "جديد",
+   "ex_de": "Ich brauche ein neues Handy.",
+   "ex_ar": "محتاج موبايل جديد.",
+   "audio": "de/a2/l14_w09.mp3",
+   "ex_audio": "de/a2/l14_e09.mp3"
+  },
+  {
+   "de": "alt",
+   "ar": "قديم",
+   "ex_de": "Das ist ein altes Haus.",
+   "ex_ar": "ده بيت قديم.",
+   "audio": "de/a2/l14_w10.mp3",
+   "ex_audio": "de/a2/l14_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Das ist ein guter Lehrer.",
+   "ar": "ده مدرس كويس.",
+   "audio": "de/a2/l14_s01.mp3"
+  },
+  {
+   "de": "Ich habe einen guten Lehrer.",
+   "ar": "عندي مدرس كويس.",
+   "audio": "de/a2/l14_s02.mp3"
+  },
+  {
+   "de": "Das ist eine schöne Wohnung.",
+   "ar": "دي شقة حلوة.",
+   "audio": "de/a2/l14_s03.mp3"
+  },
+  {
+   "de": "Er hat ein neues Auto.",
+   "ar": "عنده عربية جديدة.",
+   "audio": "de/a2/l14_s04.mp3"
+  },
+  {
+   "de": "Ich habe keine Zeit.",
+   "ar": "مفيش عندي وقت.",
+   "audio": "de/a2/l14_s05.mp3"
+  },
+  {
+   "de": "Wir suchen eine kleine Wohnung.",
+   "ar": "بدور على شقة صغيرة.",
+   "audio": "de/a2/l14_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Eine neue Wohnung",
+  "de": "Ich suche eine kleine Wohnung in der Stadt. Ich habe keine Zeit, deshalb suche ich im Internet. Gestern habe ich eine schöne Wohnung gesehen. Sie hat ein großes Zimmer und eine neue Küche. Leider ist die Miete hoch. Ich brauche einen guten Job.",
+  "ar": "بدور على شقة صغيرة في المدينة. مفيش عندي وقت، عشان كده بدور على النت. امبارح شفت شقة حلوة. فيها أوضة كبيرة ومطبخ جديد. للأسف الإيجار عالي. محتاج شغل كويس.",
+  "notes": [
+   "hoch = عالي.",
+   "der Job = الشغل.",
+   "im Internet = على النت."
+  ],
+  "audio": "de/a2/l14_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Das ist ein ___ Lehrer. (gut)",
+   "answer": "guter",
+   "hint": "مذكر Nominativ → er"
+  },
+  {
+   "prompt": "كمّل: Ich habe einen ___ Lehrer. (gut)",
+   "answer": "guten",
+   "hint": "مذكر Akkusativ → en"
+  },
+  {
+   "prompt": "اكتب بالألماني: دي شقة حلوة",
+   "answer": "Das ist eine schöne Wohnung",
+   "hint": "eine + e"
+  },
+  {
+   "prompt": "اكتب بالألماني: مفيش عندي وقت",
+   "answer": "Ich habe keine Zeit",
+   "hint": "keine + مؤنث"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«راجل طويل» =",
+   "options": [
+    "ein großer Mann",
+    "ein großen Mann",
+    "ein große Mann",
+    "ein großes Mann"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«عندي مدرس كويس» =",
+   "options": [
+    "Ich habe ein guter Lehrer",
+    "Ich habe einen guten Lehrer",
+    "Ich habe eine gute Lehrer",
+    "Ich habe ein gutes Lehrer"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l14_w09.mp3",
+   "options": [
+    "مدرس كويس (مفعول)",
+    "شقة حلوة",
+    "جديد",
+    "راجل طويل"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«مفيش عندي فلوس» =",
+   "options": [
+    "Ich habe kein Geld",
+    "Ich habe keine Geld",
+    "Ich habe keinen Geld",
+    "Ich habe nicht Geld"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: عندي عربية جديدة",
+   "answer": "Ich habe ein neues Auto"
+  },
+  {
+   "type": "mcq",
+   "q": "الصفة قبل الاسم المحايد مع ein =",
+   "options": [
+    "ein neues Auto",
+    "ein neuer Auto",
+    "ein neue Auto",
+    "ein neuen Auto"
+   ],
+   "a": 0
+  }
+ ]
+}

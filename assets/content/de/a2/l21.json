@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l21",
+ "level": "A2",
+ "num": 21,
+ "title": "الصحة والرياضة: sollte",
+ "goal": "تنصح حد: المفروض تعمل كذا، والأحسن كذا.",
+ "explain": [
+  {
+   "title": "sollte = المفروض",
+   "body": "sollte نصيحة مش أمر.\nDu solltest mehr Sport machen = المفروض تعمل رياضة أكتر.\nDu solltest zum Arzt gehen = المفروض تروح للدكتور.\nich sollte، du solltest، er sollte، wir sollten.\nمعناها أخف من musst (لازم)."
+  },
+  {
+   "title": "نصايح صحية",
+   "body": "Du solltest mehr schlafen = المفروض تنام أكتر.\nDu solltest weniger Zucker essen = المفروض تاكل سكر أقل.\nDu solltest viel Wasser trinken = المفروض تشرب مية كتير.\nDu solltest nicht so viel sitzen = المفروض متقعدش كتير."
+  },
+  {
+   "title": "الرياضة",
+   "body": "Sport machen = يعمل رياضة.\nins Fitnessstudio gehen = يروح الجيم.\nlaufen = يجري.\nschwimmen = يعوم.\nsich fit halten = يفضل متناسق/رياضي.\nIch fühle mich besser, wenn ich Sport mache = بحس إني أحسن لما بعمل رياضة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "sollte",
+   "ar": "المفروض",
+   "ex_de": "Du solltest mehr schlafen.",
+   "ex_ar": "المفروض تنام أكتر.",
+   "audio": "de/a2/l21_w01.mp3",
+   "ex_audio": "de/a2/l21_e01.mp3"
+  },
+  {
+   "de": "der Sport",
+   "ar": "الرياضة",
+   "ex_de": "Ich mache jeden Tag Sport.",
+   "ex_ar": "بعمل رياضة كل يوم.",
+   "audio": "de/a2/l21_w02.mp3",
+   "ex_audio": "de/a2/l21_e02.mp3"
+  },
+  {
+   "de": "schlafen",
+   "ar": "ينام",
+   "ex_de": "Ich schlafe acht Stunden.",
+   "ex_ar": "بنام تمان ساعات.",
+   "audio": "de/a2/l21_w03.mp3",
+   "ex_audio": "de/a2/l21_e03.mp3"
+  },
+  {
+   "de": "das Wasser",
+   "ar": "المية",
+   "ex_de": "Ich trinke viel Wasser.",
+   "ex_ar": "بشرب مية كتير.",
+   "audio": "de/a2/l21_w04.mp3",
+   "ex_audio": "de/a2/l21_e04.mp3"
+  },
+  {
+   "de": "der Zucker",
+   "ar": "السكر",
+   "ex_de": "Zucker ist nicht gesund.",
+   "ex_ar": "السكر مش صحي.",
+   "audio": "de/a2/l21_w05.mp3",
+   "ex_audio": "de/a2/l21_e05.mp3"
+  },
+  {
+   "de": "gesund",
+   "ar": "صحي",
+   "ex_de": "Gemüse ist gesund.",
+   "ex_ar": "الخضار صحي.",
+   "audio": "de/a2/l21_w06.mp3",
+   "ex_audio": "de/a2/l21_e06.mp3"
+  },
+  {
+   "de": "das Gemüse",
+   "ar": "الخضار",
+   "ex_de": "Ich esse viel Gemüse.",
+   "ex_ar": "باكل خضار كتير.",
+   "audio": "de/a2/l21_w07.mp3",
+   "ex_audio": "de/a2/l21_e07.mp3"
+  },
+  {
+   "de": "laufen",
+   "ar": "يجري",
+   "ex_de": "Ich laufe im Park.",
+   "ex_ar": "بجري في الجنينة.",
+   "audio": "de/a2/l21_w08.mp3",
+   "ex_audio": "de/a2/l21_e08.mp3"
+  },
+  {
+   "de": "schwimmen",
+   "ar": "يعوم",
+   "ex_de": "Er schwimmt sehr gut.",
+   "ex_ar": "هو بيعوم كويس جداً.",
+   "audio": "de/a2/l21_w09.mp3",
+   "ex_audio": "de/a2/l21_e09.mp3"
+  },
+  {
+   "de": "sich fühlen",
+   "ar": "يحس",
+   "ex_de": "Ich fühle mich gut.",
+   "ex_ar": "حاسس إني كويس.",
+   "audio": "de/a2/l21_w10.mp3",
+   "ex_audio": "de/a2/l21_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Du solltest mehr Sport machen.",
+   "ar": "المفروض تعمل رياضة أكتر.",
+   "audio": "de/a2/l21_s01.mp3"
+  },
+  {
+   "de": "Du solltest mehr Wasser trinken.",
+   "ar": "المفروض تشرب مية كتير.",
+   "audio": "de/a2/l21_s02.mp3"
+  },
+  {
+   "de": "Ich sollte weniger Zucker essen.",
+   "ar": "المفروض آكل سكر أقل.",
+   "audio": "de/a2/l21_s03.mp3"
+  },
+  {
+   "de": "Ich fühle mich besser, wenn ich Sport mache.",
+   "ar": "بحس إني أحسن لما بعمل رياضة.",
+   "audio": "de/a2/l21_s04.mp3"
+  },
+  {
+   "de": "Du solltest nicht so viel sitzen.",
+   "ar": "المفروض متقعدش كتير.",
+   "audio": "de/a2/l21_s05.mp3"
+  },
+  {
+   "de": "Er geht dreimal pro Woche ins Fitnessstudio.",
+   "ar": "بيروح الجيم تلات مرات في الأسبوع.",
+   "audio": "de/a2/l21_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Gesund leben",
+  "de": "Mein Arzt sagt, ich sollte mehr Sport machen und weniger Zucker essen. Ich sollte auch mehr schlafen. Jetzt laufe ich dreimal pro Woche im Park und ich schwimme am Wochenende. Ich trinke viel Wasser und ich esse viel Gemüse. Ich fühle mich viel besser.",
+  "ar": "دكتوري بيقول المفروض أعمل رياضة أكتر وآكل سكر أقل. المفروض كمان أنام أكتر. دلوقتي بجري تلات مرات في الأسبوع في الجنينة وبعوم الويك إند. بشرب مية كتير وباكل خضار كتير. حاسس إني أحسن بكتير.",
+  "notes": [
+   "dreimal pro Woche = تلات مرات في الأسبوع.",
+   "besser = أحسن.",
+   "der Arzt sagt = الدكتور بيقول."
+  ],
+  "audio": "de/a2/l21_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: المفروض تنام أكتر",
+   "answer": "Du solltest mehr schlafen",
+   "hint": "solltest + schlafen"
+  },
+  {
+   "prompt": "اكتب بالألماني: بعمل رياضة كل يوم",
+   "answer": "Ich mache jeden Tag Sport",
+   "hint": "Sport machen"
+  },
+  {
+   "prompt": "اكتب بالألماني: بشرب مية كتير",
+   "answer": "Ich trinke viel Wasser",
+   "hint": "viel Wasser"
+  },
+  {
+   "prompt": "اكتب بالألماني: الخضار صحي",
+   "answer": "Gemüse ist gesund",
+   "hint": "gesund"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«المفروض تنام أكتر» =",
+   "options": [
+    "Du solltest mehr schlafen",
+    "Du musst mehr schlafen",
+    "Du willst mehr schlafen",
+    "Du kannst mehr schlafen"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى gesund؟",
+   "options": [
+    "صحي",
+    "غالي",
+    "سريع",
+    "صعب"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l21_w08.mp3",
+   "options": [
+    "المفروض",
+    "الرياضة",
+    "ينام",
+    "يجري"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«sollte» معناها:",
+   "options": [
+    "المفروض",
+    "لازم جداً",
+    "ممنوع",
+    "عايز"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: بحس إني كويس",
+   "answer": "Ich fühle mich gut"
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich esse viel Gemüse» معناها:",
+   "options": [
+    "باكل خضار كتير",
+    "مش باكل خضار",
+    "باكل لحمة كتير",
+    "بشرب مية كتير"
+   ],
+   "a": 0
+  }
+ ]
+}

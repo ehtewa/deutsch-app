@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l19",
+ "level": "A2",
+ "num": 19,
+ "title": "الروابط المزدوجة",
+ "goal": "تقول: مش بس كذا لكن كمان، يا إما كذا يا إما كذا.",
+ "explain": [
+  {
+   "title": "nicht nur ... sondern auch",
+   "body": "مش بس ... لكن كمان.\nIch spreche nicht nur Arabisch, sondern auch Deutsch = بتكلم مش بس عربي، لكن ألماني كمان.\nخد بالك: sondern بعد النفي، مش aber."
+  },
+  {
+   "title": "sowohl ... als auch",
+   "body": "كذا وكذا (الإتنين).\nIch spreche sowohl Arabisch als auch Englisch = بتكلم عربي وإنجليزي.\nSowohl mein Bruder als auch meine Schwester lernen Deutsch."
+  },
+  {
+   "title": "entweder ... oder",
+   "body": "يا إما ... يا إما.\nEntweder wir gehen heute oder morgen = يا إما نروح النهاردة يا بكرة.\nEntweder du oder ich = يا إما أنت يا أنا.\nوأيضًا: weder ... noch = لا كذا ولا كذا.\nIch habe weder Zeit noch Geld = مفيش عندي وقت ولا فلوس."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "nicht nur ... sondern auch",
+   "ar": "مش بس ... لكن كمان",
+   "ex_de": "Ich spreche nicht nur Arabisch, sondern auch Deutsch.",
+   "ex_ar": "بتكلم مش بس عربي، لكن ألماني كمان.",
+   "audio": "de/a2/l19_w01.mp3",
+   "ex_audio": "de/a2/l19_e01.mp3"
+  },
+  {
+   "de": "sowohl ... als auch",
+   "ar": "كذا وكذا",
+   "ex_de": "Ich spreche sowohl Arabisch als auch Englisch.",
+   "ex_ar": "بتكلم عربي وإنجليزي.",
+   "audio": "de/a2/l19_w02.mp3",
+   "ex_audio": "de/a2/l19_e02.mp3"
+  },
+  {
+   "de": "entweder ... oder",
+   "ar": "يا إما ... يا إما",
+   "ex_de": "Entweder wir gehen heute oder morgen.",
+   "ex_ar": "يا إما نروح النهاردة يا بكرة.",
+   "audio": "de/a2/l19_w03.mp3",
+   "ex_audio": "de/a2/l19_e03.mp3"
+  },
+  {
+   "de": "weder ... noch",
+   "ar": "لا كذا ولا كذا",
+   "ex_de": "Ich habe weder Zeit noch Geld.",
+   "ex_ar": "مفيش عندي وقت ولا فلوس.",
+   "audio": "de/a2/l19_w04.mp3",
+   "ex_audio": "de/a2/l19_e04.mp3"
+  },
+  {
+   "de": "sondern",
+   "ar": "لكن (بعد النفي)",
+   "ex_de": "Das ist nicht mein Buch, sondern dein Buch.",
+   "ex_ar": "ده مش كتابي، لكن كتابك.",
+   "audio": "de/a2/l19_w05.mp3",
+   "ex_audio": "de/a2/l19_e05.mp3"
+  },
+  {
+   "de": "aber",
+   "ar": "لكن",
+   "ex_de": "Ich bin müde, aber ich arbeite.",
+   "ex_ar": "أنا تعبان، لكن بشتغل.",
+   "audio": "de/a2/l19_w06.mp3",
+   "ex_audio": "de/a2/l19_e06.mp3"
+  },
+  {
+   "de": "sprechen",
+   "ar": "يتكلم",
+   "ex_de": "Ich spreche drei Sprachen.",
+   "ex_ar": "بتكلم تلات لغات.",
+   "audio": "de/a2/l19_w07.mp3",
+   "ex_audio": "de/a2/l19_e07.mp3"
+  },
+  {
+   "de": "die Sprache",
+   "ar": "اللغة",
+   "ex_de": "Deutsch ist eine schöne Sprache.",
+   "ex_ar": "الألماني لغة حلوة.",
+   "audio": "de/a2/l19_w08.mp3",
+   "ex_audio": "de/a2/l19_e08.mp3"
+  },
+  {
+   "de": "heute",
+   "ar": "النهاردة",
+   "ex_de": "Heute habe ich Zeit.",
+   "ex_ar": "النهاردة عندي وقت.",
+   "audio": "de/a2/l19_w09.mp3",
+   "ex_audio": "de/a2/l19_e09.mp3"
+  },
+  {
+   "de": "morgen",
+   "ar": "بكرة",
+   "ex_de": "Morgen arbeite ich.",
+   "ex_ar": "بكرة بشتغل.",
+   "audio": "de/a2/l19_w10.mp3",
+   "ex_audio": "de/a2/l19_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich spreche nicht nur Arabisch, sondern auch Deutsch.",
+   "ar": "بتكلم مش بس عربي، لكن ألماني كمان.",
+   "audio": "de/a2/l19_s01.mp3"
+  },
+  {
+   "de": "Ich spreche sowohl Arabisch als auch Englisch.",
+   "ar": "بتكلم عربي وإنجليزي.",
+   "audio": "de/a2/l19_s02.mp3"
+  },
+  {
+   "de": "Entweder wir gehen heute oder morgen.",
+   "ar": "يا إما نروح النهاردة يا بكرة.",
+   "audio": "de/a2/l19_s03.mp3"
+  },
+  {
+   "de": "Ich habe weder Zeit noch Geld.",
+   "ar": "مفيش عندي وقت ولا فلوس.",
+   "audio": "de/a2/l19_s04.mp3"
+  },
+  {
+   "de": "Das ist nicht mein Buch, sondern dein Buch.",
+   "ar": "ده مش كتابي، لكن كتابك.",
+   "audio": "de/a2/l19_s05.mp3"
+  },
+  {
+   "de": "Ich bin müde, aber ich arbeite weiter.",
+   "ar": "أنا تعبان، لكن بكمّل شغل.",
+   "audio": "de/a2/l19_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Meine Ziele",
+  "de": "Ich lerne Deutsch, weil ich sowohl in Deutschland arbeiten als auch studieren möchte. Ich habe nicht nur einen Kurs, sondern auch einen Privatlehrer. Entweder ich fahre im Juli oder im August nach Berlin. Ich habe weder viel Zeit noch viel Geld, aber ich lerne jeden Tag.",
+  "ar": "بتعلم ألماني عشان عايز أشتغل وأدرس في ألمانيا. عندي مش بس كورس، لكن كمان مدرس خصوصي. يا إما أسافر في يوليو يا في أغسطس. مفيش عندي وقت كتير ولا فلوس كتيرة، لكن بتعلم كل يوم.",
+  "notes": [
+   "der Privatlehrer = مدرس خصوصي.",
+   "das Ziel = الهدف.",
+   "studieren = يدرس في جامعة."
+  ],
+  "audio": "de/a2/l19_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Ich spreche nicht nur Arabisch, ___ auch Deutsch.",
+   "answer": "sondern",
+   "hint": "لكن (بعد النفي)"
+  },
+  {
+   "prompt": "كمّل: Ich habe ___ Zeit noch Geld.",
+   "answer": "weder",
+   "hint": "لا ... ولا"
+  },
+  {
+   "prompt": "اكتب بالألماني: يا إما النهاردة يا بكرة",
+   "answer": "Entweder heute oder morgen",
+   "hint": "entweder ... oder"
+  },
+  {
+   "prompt": "اكتب بالألماني: بتكلم عربي وإنجليزي",
+   "answer": "Ich spreche sowohl Arabisch als auch Englisch",
+   "hint": "sowohl ... als auch"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "بعد النفي بنستخدم:",
+   "options": [
+    "sondern",
+    "aber",
+    "oder",
+    "denn"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«لا وقت ولا فلوس» =",
+   "options": [
+    "weder Zeit noch Geld",
+    "entweder Zeit oder Geld",
+    "nicht nur Zeit sondern auch Geld",
+    "sowohl Zeit als auch Geld"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l19_w08.mp3",
+   "options": [
+    "يا إما ... يا إما",
+    "اللغة",
+    "مش بس ... لكن كمان",
+    "كذا وكذا"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«sowohl ... als auch» معناها:",
+   "options": [
+    "كذا وكذا",
+    "يا إما",
+    "لا ولا",
+    "مش بس"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: بتكلم مش بس عربي، لكن ألماني كمان",
+   "answer": "Ich spreche nicht nur Arabisch, sondern auch Deutsch"
+  },
+  {
+   "type": "mcq",
+   "q": "«Entweder du oder ich» معناها:",
+   "options": [
+    "يا إما أنت يا أنا",
+    "أنا وأنت",
+    "لا أنا ولا أنت",
+    "مش أنت"
+   ],
+   "a": 0
+  }
+ ]
+}

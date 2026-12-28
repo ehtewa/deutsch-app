@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l17",
+ "level": "A2",
+ "num": 17,
+ "title": "الطلبات المؤدبة: könnte و würde",
+ "goal": "تطلب بأدب: ممكن تساعدني؟ ياريت لو تقدر.",
+ "explain": [
+  {
+   "title": "könnte = ممكن (بأدب)",
+   "body": "könnte أ softer من kann.\nKönnten Sie mir helfen? = ممكن تساعدني؟ (بأدب)\nKönnte ich das haben? = ممكن آخد ده؟\nKönnten Sie das wiederholen? = ممكن تعيدها؟"
+  },
+  {
+   "title": "würde = كان هيعمل (بأدب)",
+   "body": "würde + المصدر.\nIch würde gern einen Kaffee trinken = ياريت أشرب قهوة.\nWürden Sie bitte warten? = ممكن تستنى لو سمحت؟\nIch würde sagen, ... = أنا كنت هقول..."
+  },
+  {
+   "title": "hätte و wäre",
+   "body": "hätte = كان عنده (بأدب).\nIch hätte gern ein Wasser = ياريت مية.\nwäre = كان (بأدب).\nEs wäre schön = كان هيبقى حلو.\nDas wäre alles = كده كفاية (في المحل)."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "könnte",
+   "ar": "ممكن (بأدب)",
+   "ex_de": "Könnten Sie mir helfen?",
+   "ex_ar": "ممكن تساعدني؟",
+   "audio": "de/a2/l17_w01.mp3",
+   "ex_audio": "de/a2/l17_e01.mp3"
+  },
+  {
+   "de": "würde",
+   "ar": "كان هيعمل (بأدب)",
+   "ex_de": "Ich würde gern einen Kaffee trinken.",
+   "ex_ar": "ياريت أشرب قهوة.",
+   "audio": "de/a2/l17_w02.mp3",
+   "ex_audio": "de/a2/l17_e02.mp3"
+  },
+  {
+   "de": "hätte",
+   "ar": "كان عنده (بأدب)",
+   "ex_de": "Ich hätte gern ein Wasser.",
+   "ex_ar": "ياريت مية.",
+   "audio": "de/a2/l17_w03.mp3",
+   "ex_audio": "de/a2/l17_e03.mp3"
+  },
+  {
+   "de": "wäre",
+   "ar": "كان (بأدب)",
+   "ex_de": "Es wäre schön.",
+   "ex_ar": "كان هيبقى حلو.",
+   "audio": "de/a2/l17_w04.mp3",
+   "ex_audio": "de/a2/l17_e04.mp3"
+  },
+  {
+   "de": "gern",
+   "ar": "بحب / ياريت",
+   "ex_de": "Ich trinke gern Tee.",
+   "ex_ar": "بحب أشرب شاي.",
+   "audio": "de/a2/l17_w05.mp3",
+   "ex_audio": "de/a2/l17_e05.mp3"
+  },
+  {
+   "de": "wiederholen",
+   "ar": "يعيد",
+   "ex_de": "Könnten Sie das wiederholen?",
+   "ex_ar": "ممكن تعيدها؟",
+   "audio": "de/a2/l17_w06.mp3",
+   "ex_audio": "de/a2/l17_e06.mp3"
+  },
+  {
+   "de": "bitte",
+   "ar": "لو سمحت",
+   "ex_de": "Bitte warten Sie.",
+   "ex_ar": "استنى لو سمحت.",
+   "audio": "de/a2/l17_w07.mp3",
+   "ex_audio": "de/a2/l17_e07.mp3"
+  },
+  {
+   "de": "die Hilfe",
+   "ar": "المساعدة",
+   "ex_de": "Danke für die Hilfe.",
+   "ex_ar": "شكراً على المساعدة.",
+   "audio": "de/a2/l17_w08.mp3",
+   "ex_audio": "de/a2/l17_e08.mp3"
+  },
+  {
+   "de": "das Wasser",
+   "ar": "المية",
+   "ex_de": "Ich hätte gern ein Wasser.",
+   "ex_ar": "ياريت مية.",
+   "audio": "de/a2/l17_w09.mp3",
+   "ex_audio": "de/a2/l17_e09.mp3"
+  },
+  {
+   "de": "der Kaffee",
+   "ar": "القهوة",
+   "ex_de": "Ich möchte einen Kaffee.",
+   "ex_ar": "عايز قهوة.",
+   "audio": "de/a2/l17_w10.mp3",
+   "ex_audio": "de/a2/l17_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Könnten Sie mir bitte helfen?",
+   "ar": "ممكن تساعدني لو سمحت؟",
+   "audio": "de/a2/l17_s01.mp3"
+  },
+  {
+   "de": "Könnten Sie das wiederholen?",
+   "ar": "ممكن تعيدها؟",
+   "audio": "de/a2/l17_s02.mp3"
+  },
+  {
+   "de": "Ich würde gern einen Kaffee trinken.",
+   "ar": "ياريت أشرب قهوة.",
+   "audio": "de/a2/l17_s03.mp3"
+  },
+  {
+   "de": "Ich hätte gern ein Wasser.",
+   "ar": "ياريت مية.",
+   "audio": "de/a2/l17_s04.mp3"
+  },
+  {
+   "de": "Es wäre schön, wenn du kommst.",
+   "ar": "كان هيبقى حلو لو تيجي.",
+   "audio": "de/a2/l17_s05.mp3"
+  },
+  {
+   "de": "Würden Sie bitte warten?",
+   "ar": "ممكن تستنى لو سمحت؟",
+   "audio": "de/a2/l17_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Im Hotel",
+  "de": "Guten Abend. Ich hätte gern ein Zimmer für zwei Nächte. Könnten Sie mir sagen, ob das Frühstück inklusive ist? Und ich würde gern wissen, wann das Frühstück beginnt. Könnten Sie mir bitte helfen? Mein Koffer ist sehr schwer. Das wäre sehr nett.",
+  "ar": "مساء الخير. ياريت أوضة لمدة ليلتين. ممكن تقولي إذا كان الفطار داخل؟ وعايز أعرف الفطار بيبدأ إمتى. ممكن تساعدني لو سمحت؟ شنطتي تقيلة جداً. ده هيبقى لطيف جداً.",
+  "notes": [
+   "nett = لطيف.",
+   "inklusive = داخل.",
+   "schwer = تقيل."
+  ],
+  "audio": "de/a2/l17_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: ممكن تساعدني لو سمحت؟",
+   "answer": "Könnten Sie mir bitte helfen",
+   "hint": "könnten + helfen"
+  },
+  {
+   "prompt": "اكتب بالألماني: ياريت مية",
+   "answer": "Ich hätte gern ein Wasser",
+   "hint": "hätte gern"
+  },
+  {
+   "prompt": "اكتب بالألماني: ممكن تعيدها؟",
+   "answer": "Könnten Sie das wiederholen",
+   "hint": "wiederholen"
+  },
+  {
+   "prompt": "اكتب بالألماني: ياريت أشرب قهوة",
+   "answer": "Ich würde gern einen Kaffee trinken",
+   "hint": "würde gern + trinken"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "أدب أكتر: «ممكن تساعدني؟» =",
+   "options": [
+    "Könnten Sie mir helfen?",
+    "Kannst du helfen?",
+    "Hilf mir!",
+    "Du hilfst mir"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«ياريت مية» =",
+   "options": [
+    "Ich hätte gern ein Wasser",
+    "Ich habe ein Wasser",
+    "Ich will Wasser",
+    "Wasser!"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l17_w06.mp3",
+   "options": [
+    "ممكن (بأدب)",
+    "كان هيعمل (بأدب)",
+    "كان عنده (بأدب)",
+    "يعيد"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "würde بييجي معاه إيه؟",
+   "options": [
+    "المصدر",
+    "اسم المفعول",
+    "الصفة",
+    "حرف جر"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ممكن تستنى لو سمحت؟",
+   "answer": "Würden Sie bitte warten"
+  },
+  {
+   "type": "mcq",
+   "q": "«Es wäre schön» معناها:",
+   "options": [
+    "كان هيبقى حلو",
+    "هو حلو",
+    "مش حلو",
+    "كان وحش"
+   ],
+   "a": 0
+  }
+ ]
+}
