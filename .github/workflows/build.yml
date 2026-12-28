@@ -34,13 +34,4 @@ jobs:
         with:
           name: deutsch-app-apk
           path: deutsch-app.apk
-      - name: Release
-        if: github.ref == 'refs/heads/main'
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: نسخة v1.0.${{ github.run_number }}
-          body: "نسخة جديدة من أبلكيشن تعلّم الألماني"
-          files: deutsch-app.apk
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # النسخ بتتنشر من build موقّع بمفتاح ثابت بره CI (عشان التحديثات تتسطب فوق بعضها)
