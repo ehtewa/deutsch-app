@@ -41,7 +41,7 @@ class AppState extends ChangeNotifier {
   final Set<String> completedLessons = {};
   final Set<String> quizPassed = {};
   final List<String> streakDays = [];
-  String lang = 'fr';
+  String lang = 'de';
   String reminderTime = '20:00';
   bool reminderOn = true;
   String voiceSpeed = '1.0';
@@ -80,7 +80,9 @@ class AppState extends ChangeNotifier {
     streakDays
       ..clear()
       ..addAll((_prefs?.getStringList('streak') ?? []));
-    lang = _prefs?.getString('lang') ?? (manifest?.languages.isNotEmpty == true ? manifest!.languages.first.code : 'fr');
+    final firstLang = (manifest?.languages.isNotEmpty == true) ? manifest!.languages.first.code : 'de';
+    final picked = _prefs?.getBool('langPicked') ?? false;
+    lang = picked ? (_prefs?.getString('lang') ?? firstLang) : firstLang;
     reminderTime = _prefs?.getString('reminderTime') ?? '20:00';
     reminderOn = _prefs?.getBool('reminderOn') ?? true;
     voiceSpeed = _prefs?.getString('voiceSpeed') ?? '1.0';
@@ -163,6 +165,7 @@ class AppState extends ChangeNotifier {
   Future<void> setLang(String code) async {
     lang = code;
     await _prefs?.setString('lang', code);
+    await _prefs?.setBool('langPicked', true);
     notifyListeners();
   }
 
