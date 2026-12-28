@@ -1,0 +1,223 @@
+{
+ "id": "de-de-de-de-de-de-a1-l06",
+ "level": "A1",
+ "num": 6,
+ "title": "أدوات الاستفهام",
+ "goal": "تسأل أي سؤال: مين، إيه، فين، إمتى، ليه، إزاي، وكام.",
+ "explain": [
+  {
+   "title": "أدوات الاستفهام",
+   "body": "wer = مين.\nwas = إيه.\nwo = فين.\nwoher = منين.\nwohin = رايح فين.\nwann = إمتى.\nwie = إزاي.\nwarum = ليه.\nwie viel = كام."
+  },
+  {
+   "title": "ترتيب السؤال",
+   "body": "أداة الاستفهام أول كلمة، وبعدها الفعل، وبعدها الفاعل:\nWo wohnst du? = أنت ساكن فين؟\nWas machst du? = أنت بتعمل إيه؟\nWann kommst du? = هتيجي إمتى؟"
+  },
+  {
+   "title": "سؤال بـ نعم/لا",
+   "body": "لو مفيش أداة استفهام، الفعل بييجي الأول:\nKommst du morgen? = هتيجي بكرة؟\nSprichst du Deutsch? = بتتكلم ألماني؟\nالرد: Ja (أيوه) / Nein (لأ)."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "wer",
+   "ar": "مين",
+   "ex_de": "Wer ist das?",
+   "ex_ar": "ده مين؟",
+   "audio": "de/a1/l06_w01.mp3",
+   "ex_audio": "de/a1/l06_e01.mp3"
+  },
+  {
+   "de": "was",
+   "ar": "إيه",
+   "ex_de": "Was ist das?",
+   "ex_ar": "ده إيه؟",
+   "audio": "de/a1/l06_w02.mp3",
+   "ex_audio": "de/a1/l06_e02.mp3"
+  },
+  {
+   "de": "wo",
+   "ar": "فين",
+   "ex_de": "Wo wohnst du?",
+   "ex_ar": "أنت ساكن فين؟",
+   "audio": "de/a1/l06_w03.mp3",
+   "ex_audio": "de/a1/l06_e03.mp3"
+  },
+  {
+   "de": "wann",
+   "ar": "إمتى",
+   "ex_de": "Wann kommst du?",
+   "ex_ar": "هتيجي إمتى؟",
+   "audio": "de/a1/l06_w04.mp3",
+   "ex_audio": "de/a1/l06_e04.mp3"
+  },
+  {
+   "de": "wie",
+   "ar": "إزاي",
+   "ex_de": "Wie geht das?",
+   "ex_ar": "ده بيحصل إزاي؟",
+   "audio": "de/a1/l06_w05.mp3",
+   "ex_audio": "de/a1/l06_e05.mp3"
+  },
+  {
+   "de": "warum",
+   "ar": "ليه",
+   "ex_de": "Warum lernst du Deutsch?",
+   "ex_ar": "بتتعلم ألماني ليه؟",
+   "audio": "de/a1/l06_w06.mp3",
+   "ex_audio": "de/a1/l06_e06.mp3"
+  },
+  {
+   "de": "wohin",
+   "ar": "رايح فين",
+   "ex_de": "Wohin gehst du?",
+   "ex_ar": "رايح فين؟",
+   "audio": "de/a1/l06_w07.mp3",
+   "ex_audio": "de/a1/l06_e07.mp3"
+  },
+  {
+   "de": "woher",
+   "ar": "منين",
+   "ex_de": "Woher kommst du?",
+   "ex_ar": "أنت منين؟",
+   "audio": "de/a1/l06_w08.mp3",
+   "ex_audio": "de/a1/l06_e08.mp3"
+  },
+  {
+   "de": "morgen",
+   "ar": "بكرة",
+   "ex_de": "Ich komme morgen.",
+   "ex_ar": "هاجي بكرة.",
+   "audio": "de/a1/l06_w09.mp3",
+   "ex_audio": "de/a1/l06_e09.mp3"
+  },
+  {
+   "de": "heute",
+   "ar": "النهاردة",
+   "ex_de": "Heute arbeite ich.",
+   "ex_ar": "النهاردة بشتغل.",
+   "audio": "de/a1/l06_w10.mp3",
+   "ex_audio": "de/a1/l06_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Wer ist das?",
+   "ar": "ده مين؟",
+   "audio": "de/a1/l06_s01.mp3"
+  },
+  {
+   "de": "Wo wohnen Sie?",
+   "ar": "حضرتك ساكن فين؟",
+   "audio": "de/a1/l06_s02.mp3"
+  },
+  {
+   "de": "Warum lernst du Deutsch?",
+   "ar": "بتتعلم ألماني ليه؟",
+   "audio": "de/a1/l06_s03.mp3"
+  },
+  {
+   "de": "Wann beginnt der Kurs?",
+   "ar": "الكورس بيبدأ إمتى؟",
+   "audio": "de/a1/l06_s04.mp3"
+  },
+  {
+   "de": "Wie heißen Sie?",
+   "ar": "اسمك إيه؟",
+   "audio": "de/a1/l06_s05.mp3"
+  },
+  {
+   "de": "Sprichst du Englisch?",
+   "ar": "بتتكلم إنجليزي؟",
+   "audio": "de/a1/l06_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Fragen im Kurs",
+  "de": "Der Lehrer fragt: Wer kommt aus Ägypten? Ahmed sagt: Ich. Wo wohnst du? Ich wohne in Gizeh. Warum lernst du Deutsch? Weil ich in Deutschland arbeiten möchte. Wann lernst du? Ich lerne am Abend.",
+  "ar": "المدرس بيسأل: مين من مصر؟ أحمد بيقول: أنا. أنت ساكن فين؟ ساكن في الجيزة. بتتعلم ألماني ليه؟ عشان عايز أشتغل في ألمانيا. بتتعلم إمتى؟ بتعلم بالليل.",
+  "notes": [
+   "weil = عشان (بتحط الفعل في الآخر).",
+   "am Abend = بالليل."
+  ],
+  "audio": "de/a1/l06_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب أداة الاستفهام: ___ wohnst du? (فين)",
+   "answer": "Wo",
+   "hint": "فين = W..."
+  },
+  {
+   "prompt": "اكتب أداة الاستفهام: ___ kommst du? (إمتى)",
+   "answer": "Wann",
+   "hint": "إمتى = W..."
+  },
+  {
+   "prompt": "اكتب بالألماني: بتتعلم ألماني ليه؟",
+   "answer": "Warum lernst du Deutsch",
+   "hint": "Warum ..."
+  },
+  {
+   "prompt": "اكتب بالألماني: ده إيه؟",
+   "answer": "Was ist das",
+   "hint": "Was ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى warum؟",
+   "options": [
+    "إمتى",
+    "ليه",
+    "فين",
+    "مين"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تسأل «أنت منين؟»",
+   "options": [
+    "Wohin kommst du?",
+    "Woher kommst du?",
+    "Wo kommst du?",
+    "Wann kommst du?"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "السؤال اللي سمعته معناه إيه؟",
+   "audio": "de/a1/l06_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "ترتيب السؤال الصح:",
+   "options": [
+    "Du wohnst wo?",
+    "Wo du wohnst?",
+    "Wo wohnst du?",
+    "Wo wohnen du?"
+   ],
+   "a": 2
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: اسمك إيه؟ (رسمي)",
+   "answer": "Wie heißen Sie"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى heute؟",
+   "options": [
+    "بكرة",
+    "امبارح",
+    "النهاردة",
+    "دلوقتي"
+   ],
+   "a": 2
+  }
+ ]
+}

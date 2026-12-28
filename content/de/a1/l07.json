@@ -1,0 +1,223 @@
+{
+ "id": "de-de-de-de-de-de-a1-l07",
+ "level": "A1",
+ "num": 7,
+ "title": "الفعلين sein و haben",
+ "goal": "تقول أنا كويس، أنا تعبان، عندي وقت، معنديش فلوس.",
+ "explain": [
+  {
+   "title": "sein = يكون",
+   "body": "أهم فعل في الألماني وكل تصريفه شاذ:\nich bin، du bist، er/sie/es ist، wir sind، ihr seid، sie/Sie sind.\nIch bin Ahmed. Ich bin müde. Das ist gut."
+  },
+  {
+   "title": "haben = يملك",
+   "body": "ich habe، du hast، er/sie/es hat، wir haben، ihr habt، sie/Sie haben.\nIch habe Zeit. = عندي وقت.\nHast du Hunger? = أنت جعان؟"
+  },
+  {
+   "title": "استخدامات مهمة",
+   "body": "السن: Ich bin 35 Jahre alt (بـ sein مش haben).\nالحالة: Mir ist kalt = أنا ساقع (تعبير ثابت).\nالوظيفة: Ich bin Lehrer.\nالملكية: Ich habe ein Auto."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "sein",
+   "ar": "يكون",
+   "ex_de": "Ich bin Ahmed.",
+   "ex_ar": "أنا أحمد.",
+   "audio": "de/a1/l07_w01.mp3",
+   "ex_audio": "de/a1/l07_e01.mp3"
+  },
+  {
+   "de": "haben",
+   "ar": "يملك / عنده",
+   "ex_de": "Ich habe ein Handy.",
+   "ex_ar": "عندي موبايل.",
+   "audio": "de/a1/l07_w02.mp3",
+   "ex_audio": "de/a1/l07_e02.mp3"
+  },
+  {
+   "de": "müde",
+   "ar": "تعبان",
+   "ex_de": "Ich bin müde.",
+   "ex_ar": "أنا تعبان.",
+   "audio": "de/a1/l07_w03.mp3",
+   "ex_audio": "de/a1/l07_e03.mp3"
+  },
+  {
+   "de": "Hunger",
+   "ar": "جوع",
+   "ex_de": "Ich habe Hunger.",
+   "ex_ar": "أنا جعان.",
+   "audio": "de/a1/l07_w04.mp3",
+   "ex_audio": "de/a1/l07_e04.mp3"
+  },
+  {
+   "de": "Durst",
+   "ar": "عطش",
+   "ex_de": "Hast du Durst?",
+   "ex_ar": "أنت عطشان؟",
+   "audio": "de/a1/l07_w05.mp3",
+   "ex_audio": "de/a1/l07_e05.mp3"
+  },
+  {
+   "de": "Zeit",
+   "ar": "وقت",
+   "ex_de": "Ich habe keine Zeit.",
+   "ex_ar": "معنديش وقت.",
+   "audio": "de/a1/l07_w06.mp3",
+   "ex_audio": "de/a1/l07_e06.mp3"
+  },
+  {
+   "de": "krank",
+   "ar": "عيان",
+   "ex_de": "Er ist krank.",
+   "ex_ar": "هو عيان.",
+   "audio": "de/a1/l07_w07.mp3",
+   "ex_audio": "de/a1/l07_e07.mp3"
+  },
+  {
+   "de": "glücklich",
+   "ar": "مبسوط",
+   "ex_de": "Wir sind glücklich.",
+   "ex_ar": "إحنا مبسوطين.",
+   "audio": "de/a1/l07_w08.mp3",
+   "ex_audio": "de/a1/l07_e08.mp3"
+  },
+  {
+   "de": "das Auto",
+   "ar": "العربية",
+   "ex_de": "Sie hat ein Auto.",
+   "ex_ar": "عندها عربية.",
+   "audio": "de/a1/l07_w09.mp3",
+   "ex_audio": "de/a1/l07_e09.mp3"
+  },
+  {
+   "de": "der Lehrer",
+   "ar": "المدرس",
+   "ex_de": "Ich bin Lehrer.",
+   "ex_ar": "أنا مدرس.",
+   "audio": "de/a1/l07_w10.mp3",
+   "ex_audio": "de/a1/l07_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich bin heute sehr müde.",
+   "ar": "أنا النهاردة تعبان جداً.",
+   "audio": "de/a1/l07_s01.mp3"
+  },
+  {
+   "de": "Hast du Zeit?",
+   "ar": "عندك وقت؟",
+   "audio": "de/a1/l07_s02.mp3"
+  },
+  {
+   "de": "Ich habe keinen Hunger.",
+   "ar": "أنا مش جعان.",
+   "audio": "de/a1/l07_s03.mp3"
+  },
+  {
+   "de": "Wir sind zu Hause.",
+   "ar": "إحنا في البيت.",
+   "audio": "de/a1/l07_s04.mp3"
+  },
+  {
+   "de": "Sie ist Lehrerin.",
+   "ar": "هي مدرسة.",
+   "audio": "de/a1/l07_s05.mp3"
+  },
+  {
+   "de": "Ich bin nicht krank.",
+   "ar": "أنا مش عيان.",
+   "audio": "de/a1/l07_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Wie geht es dir?",
+  "de": "Hallo Sara, wie geht es dir? Danke, ich bin heute müde, aber ich bin nicht krank. Hast du Zeit für einen Kaffee? Ja, ich habe Zeit um vier. Ich habe auch Hunger. Dann essen wir zusammen.",
+  "ar": "أهلاً سارة، إزيك؟ شكراً، أنا النهاردة تعبانة، بس مش عيانة. عندك وقت لفنجان قهوة؟ أيوه، عندي وقت الساعة أربعة. أنا كمان جعانة. يبقى ناكل مع بعض.",
+  "notes": [
+   "aber = بس.",
+   "um vier = الساعة أربعة."
+  ],
+  "audio": "de/a1/l07_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: ich ___ (sein)",
+   "answer": "bin",
+   "hint": "sein شاذ"
+  },
+  {
+   "prompt": "صرّف: du ___ (haben)",
+   "answer": "hast",
+   "hint": "du + hast"
+  },
+  {
+   "prompt": "صرّف: er ___ (sein)",
+   "answer": "ist",
+   "hint": "er ist"
+  },
+  {
+   "prompt": "اكتب بالألماني: عندي وقت",
+   "answer": "Ich habe Zeit",
+   "hint": "Ich habe ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "wir مع الفعل sein =",
+   "options": [
+    "sind",
+    "seid",
+    "ist",
+    "bin"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تقول «أنا جعان»؟",
+   "options": [
+    "Ich bin Hunger",
+    "Ich habe Hunger",
+    "Ich habe jemand",
+    "Ich bin hungrig nicht"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l07_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "ihr مع الفعل haben =",
+   "options": [
+    "habt",
+    "haben",
+    "hast",
+    "habe"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: إحنا في البيت",
+   "answer": "Wir sind zu Hause"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى krank؟",
+   "options": [
+    "مبسوط",
+    "عيان",
+    "تعبان",
+    "غالي"
+   ],
+   "a": 1
+  }
+ ]
+}

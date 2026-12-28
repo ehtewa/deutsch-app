@@ -1,0 +1,223 @@
+{
+ "id": "de-de-de-de-de-de-a1-l02",
+ "level": "A1",
+ "num": 2,
+ "title": "التحيات والتعريف بالنفس",
+ "goal": "تسلّم على أي حد وتعرف نفسك وتسأله عن اسمه وحاله.",
+ "explain": [
+  {
+   "title": "التحيات حسب الوقت",
+   "body": "Guten Morgen = صباح الخير (قبل الظهر).\nGuten Tag = نهارك سعيد (طول النهار، الرسمي).\nGuten Abend = مساء الخير.\nHallo = أهلاً (أي وقت، ودّي).\nTschüss = باي."
+  },
+  {
+   "title": "تعرف بنفسك",
+   "body": "Ich heiße Ahmed = اسمي أحمد.\nIch bin Ahmed = أنا أحمد.\nIch komme aus Ägypten = أنا من مصر.\nIch bin 35 Jahre alt = عندي ٣٥ سنة."
+  },
+  {
+   "title": "تسأل عن حد",
+   "body": "Wie heißen Sie? = اسمك إيه؟ (رسمي)\nWie heißt du? = اسمك إيه؟ (ودّي)\nWoher kommen Sie? = أنت منين؟\nWie geht es dir? = إزيك؟"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "Guten Morgen",
+   "ar": "صباح الخير",
+   "ex_de": "Guten Morgen, Frau Müller!",
+   "ex_ar": "صباح الخير يا مدام مولر!",
+   "audio": "de/a1/l02_w01.mp3",
+   "ex_audio": "de/a1/l02_e01.mp3"
+  },
+  {
+   "de": "Guten Tag",
+   "ar": "نهارك سعيد",
+   "ex_de": "Guten Tag, wie geht es Ihnen?",
+   "ex_ar": "نهارك سعيد، إزيك؟",
+   "audio": "de/a1/l02_w02.mp3",
+   "ex_audio": "de/a1/l02_e02.mp3"
+  },
+  {
+   "de": "Guten Abend",
+   "ar": "مساء الخير",
+   "ex_de": "Guten Abend, Herr Klein.",
+   "ex_ar": "مساء الخير يا مستر كلاين.",
+   "audio": "de/a1/l02_w03.mp3",
+   "ex_audio": "de/a1/l02_e03.mp3"
+  },
+  {
+   "de": "Hallo",
+   "ar": "أهلاً",
+   "ex_de": "Hallo, ich bin Sara.",
+   "ex_ar": "أهلاً، أنا سارة.",
+   "audio": "de/a1/l02_w04.mp3",
+   "ex_audio": "de/a1/l02_e04.mp3"
+  },
+  {
+   "de": "Tschüss",
+   "ar": "باي",
+   "ex_de": "Tschüss, bis morgen!",
+   "ex_ar": "باي، لبكرة!",
+   "audio": "de/a1/l02_w05.mp3",
+   "ex_audio": "de/a1/l02_e05.mp3"
+  },
+  {
+   "de": "der Name",
+   "ar": "الاسم",
+   "ex_de": "Mein Name ist Ahmed.",
+   "ex_ar": "اسمي أحمد.",
+   "audio": "de/a1/l02_w06.mp3",
+   "ex_audio": "de/a1/l02_e06.mp3"
+  },
+  {
+   "de": "heißen",
+   "ar": "يتسمى",
+   "ex_de": "Wie heißen Sie?",
+   "ex_ar": "اسمك إيه؟",
+   "audio": "de/a1/l02_w07.mp3",
+   "ex_audio": "de/a1/l02_e07.mp3"
+  },
+  {
+   "de": "kommen",
+   "ar": "يجي",
+   "ex_de": "Ich komme aus Ägypten.",
+   "ex_ar": "أنا من مصر.",
+   "audio": "de/a1/l02_w08.mp3",
+   "ex_audio": "de/a1/l02_e08.mp3"
+  },
+  {
+   "de": "das Jahr",
+   "ar": "السنة",
+   "ex_de": "Ich bin 35 Jahre alt.",
+   "ex_ar": "عندي ٣٥ سنة.",
+   "audio": "de/a1/l02_w09.mp3",
+   "ex_audio": "de/a1/l02_e09.mp3"
+  },
+  {
+   "de": "gut",
+   "ar": "كويس",
+   "ex_de": "Mir geht es gut.",
+   "ex_ar": "أنا كويس.",
+   "audio": "de/a1/l02_w10.mp3",
+   "ex_audio": "de/a1/l02_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Guten Morgen! Wie geht es dir?",
+   "ar": "صباح الخير! إزيك؟",
+   "audio": "de/a1/l02_s01.mp3"
+  },
+  {
+   "de": "Mir geht es gut, danke.",
+   "ar": "أنا كويس، شكراً.",
+   "audio": "de/a1/l02_s02.mp3"
+  },
+  {
+   "de": "Wie heißen Sie?",
+   "ar": "اسمك إيه؟",
+   "audio": "de/a1/l02_s03.mp3"
+  },
+  {
+   "de": "Ich heiße Ahmed und komme aus Ägypten.",
+   "ar": "اسمي أحمد وأنا من مصر.",
+   "audio": "de/a1/l02_s04.mp3"
+  },
+  {
+   "de": "Woher kommen Sie?",
+   "ar": "أنت منين؟",
+   "audio": "de/a1/l02_s05.mp3"
+  },
+  {
+   "de": "Freut mich, Sie kennenzulernen.",
+   "ar": "تشرّفت بمعرفتك.",
+   "audio": "de/a1/l02_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Im Kurs",
+  "de": "Guten Tag! Ich heiße Sara und komme aus Spanien. Ich lerne Deutsch in Berlin. Der Lehrer heißt Herr Weber. Er sagt: Guten Morgen! Wie geht es Ihnen? Wir antworten: Danke, gut!",
+  "ar": "نهارك سعيد! أنا اسمي سارة وأنا من إسبانيا. بتعلم ألماني في برلين. المدرس اسمه مستر ڤيبر. بيقول: صباح الخير! إزيكم؟ إحنا بنرد: شكراً، كويسين!",
+  "notes": [
+   "der Lehrer = المدرس (المؤنث die Lehrerin).",
+   "wir = إحنا."
+  ],
+  "audio": "de/a1/l02_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: اسمي أحمد",
+   "answer": "Ich heiße Ahmed",
+   "hint": "Ich heiße ..."
+  },
+  {
+   "prompt": "اكتب بالألماني: أنا من مصر",
+   "answer": "Ich komme aus Ägypten",
+   "hint": "Ich komme aus ..."
+  },
+  {
+   "prompt": "اكتب بالألماني: مساء الخير",
+   "answer": "Guten Abend",
+   "hint": "تحية المساء"
+  },
+  {
+   "prompt": "اكتب بالألماني: إزيك؟ (ودّي)",
+   "answer": "Wie geht es dir",
+   "hint": "dir مش Ihnen"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى Guten Abend؟",
+   "options": [
+    "صباح الخير",
+    "مساء الخير",
+    "باي",
+    "شكراً"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "تقول إيه الساعة ٩ الصبح؟",
+   "options": [
+    "Guten Abend",
+    "Guten Morgen",
+    "Tschüss",
+    "Gute Nacht"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "إيه التحية اللي سمعتها؟",
+   "audio": "de/a1/l02_w03.mp3"
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تسأل حد رسمي عن اسمه؟",
+   "options": [
+    "Wie heißt du?",
+    "Wie heißen Sie?",
+    "Wer bist du?",
+    "Was ist das?"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: أنا كويس، شكراً",
+   "answer": "Mir geht es gut, danke"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى Woher kommen Sie؟",
+   "options": [
+    "أنت منين؟",
+    "اسمك إيه؟",
+    "إزيك؟",
+    "عندك كام سنة؟"
+   ],
+   "a": 0
+  }
+ ]
+}
