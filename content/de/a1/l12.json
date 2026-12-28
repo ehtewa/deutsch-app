@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l12",
+ "level": "A1",
+ "num": 12,
+ "title": "الملكية: mein و dein",
+ "goal": "تقول بتاعي وبتاعك وبتاعه، وتتكلم عن أهلك.",
+ "explain": [
+  {
+   "title": "الملكية في الفاعل",
+   "body": "mein = بتاعي، dein = بتاعك، sein = بتاعه، ihr = بتاعها، unser = بتاعنا، euer = بتاعكم، ihr = بتاعهم، Ihr = بتاع حضرتك.\nالمذكر والمحايد بياخدوا الشكل الأساسي: mein Vater، mein Kind.\nالمؤنث والجمع بياخدوا e: meine Mutter، meine Eltern."
+  },
+  {
+   "title": "في المفعول به (Akkusativ)",
+   "body": "المذكر بس هو اللي بيتغير: mein → meinen، dein → deinen، sein → seinen، ihr → ihren.\nIch sehe meinen Bruder.\nالمؤنث والجمع زي ما هما: Ich sehe meine Schwester."
+  },
+  {
+   "title": "الأهل",
+   "body": "mein Vater = أبوي.\nmeine Mutter = أمي.\nmein Bruder = أخويا.\nmeine Schwester = أختي.\nmeine Eltern = أهلي.\nmein Sohn = ابني.\nmeine Tochter = بنتي."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "der Vater",
+   "ar": "الأب",
+   "ex_de": "Mein Vater arbeitet in Kairo.",
+   "ex_ar": "أبوي بيشتغل في القاهرة.",
+   "audio": "de/a1/l12_w01.mp3",
+   "ex_audio": "de/a1/l12_e01.mp3"
+  },
+  {
+   "de": "die Mutter",
+   "ar": "الأم",
+   "ex_de": "Meine Mutter spricht gut Deutsch.",
+   "ex_ar": "أمي بتتكلم ألماني كويس.",
+   "audio": "de/a1/l12_w02.mp3",
+   "ex_audio": "de/a1/l12_e02.mp3"
+  },
+  {
+   "de": "der Bruder",
+   "ar": "الأخ",
+   "ex_de": "Mein Bruder wohnt in Berlin.",
+   "ex_ar": "أخويا ساكن في برلين.",
+   "audio": "de/a1/l12_w03.mp3",
+   "ex_audio": "de/a1/l12_e03.mp3"
+  },
+  {
+   "de": "die Schwester",
+   "ar": "الأخت",
+   "ex_de": "Meine Schwester ist Lehrerin.",
+   "ex_ar": "أختي مدرسة.",
+   "audio": "de/a1/l12_w04.mp3",
+   "ex_audio": "de/a1/l12_e04.mp3"
+  },
+  {
+   "de": "die Eltern",
+   "ar": "الأهل (الأب والأم)",
+   "ex_de": "Meine Eltern wohnen in Gizeh.",
+   "ex_ar": "أهلي ساكنين في الجيزة.",
+   "audio": "de/a1/l12_w05.mp3",
+   "ex_audio": "de/a1/l12_e05.mp3"
+  },
+  {
+   "de": "der Sohn",
+   "ar": "الابن",
+   "ex_de": "Mein Sohn ist fünf Jahre alt.",
+   "ex_ar": "ابني عنده خمس سنين.",
+   "audio": "de/a1/l12_w06.mp3",
+   "ex_audio": "de/a1/l12_e06.mp3"
+  },
+  {
+   "de": "die Tochter",
+   "ar": "البنت",
+   "ex_de": "Meine Tochter lernt Englisch.",
+   "ex_ar": "بنتي بتتعلم إنجليزي.",
+   "audio": "de/a1/l12_w07.mp3",
+   "ex_audio": "de/a1/l12_e07.mp3"
+  },
+  {
+   "de": "die Familie",
+   "ar": "العيلة",
+   "ex_de": "Meine Familie ist klein.",
+   "ex_ar": "عيلتي صغيرة.",
+   "audio": "de/a1/l12_w08.mp3",
+   "ex_audio": "de/a1/l12_e08.mp3"
+  },
+  {
+   "de": "der Mann",
+   "ar": "الراجل / الجوز",
+   "ex_de": "Ihr Mann arbeitet hier.",
+   "ex_ar": "جوزها بيشتغل هنا.",
+   "audio": "de/a1/l12_w09.mp3",
+   "ex_audio": "de/a1/l12_e09.mp3"
+  },
+  {
+   "de": "die Frau",
+   "ar": "المرأة / المرات",
+   "ex_de": "Seine Frau ist Ärztin.",
+   "ex_ar": "مراته دكتورة.",
+   "audio": "de/a1/l12_w10.mp3",
+   "ex_audio": "de/a1/l12_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Mein Vater arbeitet in Kairo.",
+   "ar": "أبوي بيشتغل في القاهرة.",
+   "audio": "de/a1/l12_s01.mp3"
+  },
+  {
+   "de": "Meine Mutter spricht gut Deutsch.",
+   "ar": "أمي بتتكلم ألماني كويس.",
+   "audio": "de/a1/l12_s02.mp3"
+  },
+  {
+   "de": "Mein Bruder wohnt mit seiner Frau in Berlin.",
+   "ar": "أخويا ساكن مع مراته في برلين.",
+   "audio": "de/a1/l12_s03.mp3"
+  },
+  {
+   "de": "Ich liebe meine Familie.",
+   "ar": "أنا بحب عيلتي.",
+   "audio": "de/a1/l12_s04.mp3"
+  },
+  {
+   "de": "Wie heißt deine Schwester?",
+   "ar": "أختك اسمها إيه؟",
+   "audio": "de/a1/l12_s05.mp3"
+  },
+  {
+   "de": "Ich sehe meinen Sohn jeden Tag.",
+   "ar": "بشوف ابني كل يوم.",
+   "audio": "de/a1/l12_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Meine Familie",
+  "de": "Ich heiße Ahmed. Mein Vater ist Lehrer und meine Mutter ist Ärztin. Ich habe einen Bruder und eine Schwester. Mein Bruder wohnt in Berlin mit seiner Frau. Meine Schwester wohnt in Gizeh mit ihren Kindern. Meine Eltern wohnen auch in Gizeh.",
+  "ar": "اسمي أحمد. أبوي مدرس وأمي دكتورة. عندي أخ وأخت. أخويا ساكن في برلين مع مراته. أختي ساكنة في الجيزة مع عيالها. أهلي كمان ساكنين في الجيزة.",
+  "notes": [
+   "der Lehrer = المدرس.",
+   "die Ärztin = الدكتورة.",
+   "mit = مع."
+  ],
+  "audio": "de/a1/l12_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: ___ Mutter (بتاعي)",
+   "answer": "meine",
+   "hint": "Mutter مؤنث"
+  },
+  {
+   "prompt": "كمّل: ___ Bruder (بتاعك)",
+   "answer": "dein",
+   "hint": "Bruder مذكر"
+  },
+  {
+   "prompt": "اكتب بالألماني: أختي بتشتغل هنا",
+   "answer": "Meine Schwester arbeitet hier",
+   "hint": "meine Schwester"
+  },
+  {
+   "prompt": "اكتب بالألماني: أنا بشوف أخويا",
+   "answer": "Ich sehe meinen Bruder",
+   "hint": "Akkusativ مذكر = meinen"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الأداة الصح: ___ Schwester (بتاعي)",
+   "options": [
+    "mein",
+    "meine",
+    "meinen",
+    "meiner"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "الأداة الصح: ___ Vater (بتاعك)",
+   "options": [
+    "deine",
+    "deinen",
+    "dein",
+    "deiner"
+   ],
+   "a": 2
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l12_w05.mp3",
+   "options": [
+    "الأهل (الأب والأم)",
+    "الأب",
+    "الأم",
+    "الأخ"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "Ich sehe ___ Bruder (بتاعي) =",
+   "options": [
+    "mein",
+    "meine",
+    "meinen",
+    "meines"
+   ],
+   "a": 2
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: أهلي ساكنين في الجيزة",
+   "answer": "Meine Eltern wohnen in Gizeh"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى die Tochter؟",
+   "options": [
+    "الابن",
+    "البنت",
+    "الأخ",
+    "الأم"
+   ],
+   "a": 1
+  }
+ ]
+}

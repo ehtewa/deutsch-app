@@ -1,0 +1,232 @@
+{
+ "id": "de-a1-l11",
+ "level": "A1",
+ "num": 11,
+ "title": "الأفعال اللي بتتقسم: aufstehen و einkaufen",
+ "goal": "تحكي يومك: بصحى، بفطر، ببدأ شغل، بشتري، وبتفرج تلفزيون.",
+ "explain": [
+  {
+   "title": "إيه الفعل اللي بيتقسم؟",
+   "body": "فيه أفعال ألماني أولها مقطع صغير زي auf- أو ein- أو an- أو fern-.\nالمقطع ده بينفصل عن الفعل ويروح آخر الجملة.\naufstehen = يصحى: Ich stehe um sechs Uhr auf.\neinkaufen = يشتري: Ich kaufe im Supermarkt ein.\nanrufen = يكلم بالتليفون: Er ruft seine Mutter an."
+  },
+  {
+   "title": "ترتيب الجملة",
+   "body": "الفعل المصرّف بيقعد تاني كلمة زي العادي، والمقطع بيروح آخر الجملة خالص.\nIch stehe jeden Tag früh auf.\nWann fängst du mit der Arbeit an?\nلو فيه سؤال بأداة استفهام، الأداة الأول وبعدها الفعل: Wann stehst du auf?"
+  },
+  {
+   "title": "أفعال اليوم",
+   "body": "aufstehen = يصحى.\nfrühstücken = يفطر.\nanfangen = يبدأ.\neinkaufen = يشتري / يعمل السوق.\naufräumen = يرتب.\nfernsehen = يتفرج تلفزيون.\nanrufen = يكلم بالتليفون.\nmitkommen = يجي مع."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "aufstehen",
+   "ar": "يصحى من النوم",
+   "ex_de": "Ich stehe um sechs Uhr auf.",
+   "ex_ar": "بصحى الساعة ستة.",
+   "audio": "de/a1/l11_w01.mp3",
+   "ex_audio": "de/a1/l11_e01.mp3"
+  },
+  {
+   "de": "frühstücken",
+   "ar": "يفطر",
+   "ex_de": "Wir frühstücken um sieben Uhr.",
+   "ex_ar": "بنفطر الساعة سبعة.",
+   "audio": "de/a1/l11_w02.mp3",
+   "ex_audio": "de/a1/l11_e02.mp3"
+  },
+  {
+   "de": "anfangen",
+   "ar": "يبدأ",
+   "ex_de": "Der Kurs fängt um neun Uhr an.",
+   "ex_ar": "الكورس بيبدأ الساعة تسعة.",
+   "audio": "de/a1/l11_w03.mp3",
+   "ex_audio": "de/a1/l11_e03.mp3"
+  },
+  {
+   "de": "einkaufen",
+   "ar": "يشتري / يعمل السوق",
+   "ex_de": "Ich kaufe am Samstag ein.",
+   "ex_ar": "بشتري يوم السبت.",
+   "audio": "de/a1/l11_w04.mp3",
+   "ex_audio": "de/a1/l11_e04.mp3"
+  },
+  {
+   "de": "aufräumen",
+   "ar": "يرتب",
+   "ex_de": "Ich räume mein Zimmer auf.",
+   "ex_ar": "برتب أوضتي.",
+   "audio": "de/a1/l11_w05.mp3",
+   "ex_audio": "de/a1/l11_e05.mp3"
+  },
+  {
+   "de": "fernsehen",
+   "ar": "يتفرج تلفزيون",
+   "ex_de": "Am Abend sehe ich fern.",
+   "ex_ar": "بالليل بتفرج تلفزيون.",
+   "audio": "de/a1/l11_w06.mp3",
+   "ex_audio": "de/a1/l11_e06.mp3"
+  },
+  {
+   "de": "anrufen",
+   "ar": "يكلم بالتليفون",
+   "ex_de": "Er ruft seine Mutter an.",
+   "ex_ar": "هو بيكلم مامته.",
+   "audio": "de/a1/l11_w07.mp3",
+   "ex_audio": "de/a1/l11_e07.mp3"
+  },
+  {
+   "de": "der Alltag",
+   "ar": "الحياة اليومية",
+   "ex_de": "Mein Alltag ist ruhig.",
+   "ex_ar": "حياتي اليومية هادية.",
+   "audio": "de/a1/l11_w08.mp3",
+   "ex_audio": "de/a1/l11_e08.mp3"
+  },
+  {
+   "de": "früh",
+   "ar": "بدري",
+   "ex_de": "Ich stehe früh auf.",
+   "ex_ar": "بصحى بدري.",
+   "audio": "de/a1/l11_w09.mp3",
+   "ex_audio": "de/a1/l11_e09.mp3"
+  },
+  {
+   "de": "spät",
+   "ar": "متأخر",
+   "ex_de": "Er kommt spät nach Hause.",
+   "ex_ar": "هو بييجي البيت متأخر.",
+   "audio": "de/a1/l11_w10.mp3",
+   "ex_audio": "de/a1/l11_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich stehe jeden Tag um sechs Uhr auf.",
+   "ar": "بصحى كل يوم الساعة ستة.",
+   "audio": "de/a1/l11_s01.mp3"
+  },
+  {
+   "de": "Wann fängst du mit der Arbeit an?",
+   "ar": "بتبدأ الشغل إمتى؟",
+   "audio": "de/a1/l11_s02.mp3"
+  },
+  {
+   "de": "Ich kaufe am Samstag im Supermarkt ein.",
+   "ar": "بشتري يوم السبت من السوبر ماركت.",
+   "audio": "de/a1/l11_s03.mp3"
+  },
+  {
+   "de": "Er ruft seine Mutter jeden Abend an.",
+   "ar": "هو بيكلم مامته كل ليلة.",
+   "audio": "de/a1/l11_s04.mp3"
+  },
+  {
+   "de": "Wir sehen am Abend fern.",
+   "ar": "إحنا بنتفرج تلفزيون بالليل.",
+   "audio": "de/a1/l11_s05.mp3"
+  },
+  {
+   "de": "Räum bitte dein Zimmer auf!",
+   "ar": "رتب أوضتك لو سمحت!",
+   "audio": "de/a1/l11_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mein Tag",
+  "de": "Ich stehe um sechs Uhr auf. Dann frühstücke ich mit meiner Familie. Um acht Uhr fange ich mit der Arbeit an. Am Abend kaufe ich im Supermarkt ein. Danach räume ich die Küche auf und ich sehe ein bisschen fern.",
+  "ar": "بصحى الساعة ستة. بعد كده بفطر مع أهلي. الساعة تمانية ببدأ الشغل. بالليل بشتري من السوبر ماركت. بعدها برتب المطبخ وبتفرج تلفزيون شوية.",
+  "notes": [
+   "dann = بعد كده.",
+   "danach = بعدها.",
+   "ein bisschen = شوية.",
+   "die Küche = المطبخ."
+  ],
+  "audio": "de/a1/l11_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: بصحى الساعة ستة",
+   "answer": "Ich stehe um sechs Uhr auf",
+   "hint": "aufstehen — المقطع auf بيروح الآخر"
+  },
+  {
+   "prompt": "صرّف: ich ___ (anrufen)",
+   "answer": "rufe an",
+   "hint": "rufe ... an"
+  },
+  {
+   "prompt": "اكتب بالألماني: هو بيتفرج تلفزيون",
+   "answer": "Er sieht fern",
+   "hint": "fernsehen"
+  },
+  {
+   "prompt": "اكتب بالألماني: أنا بشتري من السوق",
+   "answer": "Ich kaufe ein",
+   "hint": "einkaufen"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الجملة الصح لـ aufstehen مع ich =",
+   "options": [
+    "Ich aufstehe um sechs Uhr",
+    "Ich stehe um sechs Uhr auf",
+    "Ich stehe auf um sechs Uhr",
+    "Ich um sechs Uhr aufstehe"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى aufräumen؟",
+   "options": [
+    "يرتب",
+    "يصحى",
+    "يشتري",
+    "يكلم"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l11_w06.mp3",
+   "options": [
+    "يبدأ",
+    "يتفرج تلفزيون",
+    "يصحى من النوم",
+    "يفطر"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "فين بيروح مقطع الفعل المنفصل؟",
+   "options": [
+    "أول الجملة",
+    "آخر الجملة",
+    "قبل الفاعل",
+    "بعد حرف الجر"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: هو بيكلم مامته",
+   "answer": "Er ruft seine Mutter an"
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تقول «بفطر الساعة سبعة»؟",
+   "options": [
+    "Ich frühstücke um sieben Uhr",
+    "Ich frühstücke auf sieben Uhr",
+    "Ich um sieben Uhr frühstücke",
+    "Ich frühstückt um sieben Uhr"
+   ],
+   "a": 0
+  }
+ ]
+}

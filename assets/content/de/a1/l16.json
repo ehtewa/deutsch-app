@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l16",
+ "level": "A1",
+ "num": 16,
+ "title": "الماضي مع haben: أنا عملت",
+ "goal": "تحكي عن حاجة عملتها امبارح: أكلت، شربت، قريت، كتبت.",
+ "explain": [
+  {
+   "title": "التكوين",
+   "body": "الماضي في الألماني بيتكون من حاجتين: الفعل المساعد haben + اسم المفعول (Partizip II) في آخر الجملة.\nIch habe gelernt = اتعلمت.\nIch habe gegessen = أكلت.\nالفعل المساعد بيتصرّف، واسم المفعول بيفضل زي ما هو."
+  },
+  {
+   "title": "إزاي تعمل اسم المفعول",
+   "body": "الأفعال العادية: ge + الفعل من غير en + t.\n lernen → gelernt. kaufen → gekauft. machen → gemacht.\nالأفعال الشاذة: ge + الفعل + en، وبيتغير الجذر.\n essen → gegessen. trinken → getrunken. sehen → gesehen. lesen → gelesen. schreiben → geschrieben."
+  },
+  {
+   "title": "ترتيب الجملة",
+   "body": "haben تاني، واسم المفعول آخر الجملة.\nIch habe gestern Deutsch gelernt.\nWas hast du gemacht?\nالنفي: Ich habe das nicht verstanden."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "machen",
+   "ar": "يعمل",
+   "ex_de": "Was hast du gestern gemacht?",
+   "ex_ar": "عملت إيه امبارح؟",
+   "audio": "de/a1/l16_w01.mp3",
+   "ex_audio": "de/a1/l16_e01.mp3"
+  },
+  {
+   "de": "kaufen",
+   "ar": "يشتري",
+   "ex_de": "Ich habe Brot gekauft.",
+   "ex_ar": "اشتريت عيش.",
+   "audio": "de/a1/l16_w02.mp3",
+   "ex_audio": "de/a1/l16_e02.mp3"
+  },
+  {
+   "de": "lernen",
+   "ar": "يتعلم",
+   "ex_de": "Ich habe zwei Stunden gelernt.",
+   "ex_ar": "اتعلمت ساعتين.",
+   "audio": "de/a1/l16_w03.mp3",
+   "ex_audio": "de/a1/l16_e03.mp3"
+  },
+  {
+   "de": "essen",
+   "ar": "ياكل",
+   "ex_de": "Wir haben im Restaurant gegessen.",
+   "ex_ar": "أكلنا في المطعم.",
+   "audio": "de/a1/l16_w04.mp3",
+   "ex_audio": "de/a1/l16_e04.mp3"
+  },
+  {
+   "de": "trinken",
+   "ar": "يشرب",
+   "ex_de": "Ich habe Tee getrunken.",
+   "ex_ar": "شربت شاي.",
+   "audio": "de/a1/l16_w05.mp3",
+   "ex_audio": "de/a1/l16_e05.mp3"
+  },
+  {
+   "de": "sehen",
+   "ar": "يشوف",
+   "ex_de": "Ich habe einen Film gesehen.",
+   "ex_ar": "شفت فيلم.",
+   "audio": "de/a1/l16_w06.mp3",
+   "ex_audio": "de/a1/l16_e06.mp3"
+  },
+  {
+   "de": "lesen",
+   "ar": "يقرا",
+   "ex_de": "Er hat ein Buch gelesen.",
+   "ex_ar": "هو قرا كتاب.",
+   "audio": "de/a1/l16_w07.mp3",
+   "ex_audio": "de/a1/l16_e07.mp3"
+  },
+  {
+   "de": "schreiben",
+   "ar": "يكتب",
+   "ex_de": "Sie hat einen Brief geschrieben.",
+   "ex_ar": "هي كتبت جواب.",
+   "audio": "de/a1/l16_w08.mp3",
+   "ex_audio": "de/a1/l16_e08.mp3"
+  },
+  {
+   "de": "verstehen",
+   "ar": "يفهم",
+   "ex_de": "Ich habe das nicht verstanden.",
+   "ex_ar": "أنا مش فهمت ده.",
+   "audio": "de/a1/l16_w09.mp3",
+   "ex_audio": "de/a1/l16_e09.mp3"
+  },
+  {
+   "de": "gestern",
+   "ar": "امبارح",
+   "ex_de": "Gestern habe ich gearbeitet.",
+   "ex_ar": "امبارح اشتغلت.",
+   "audio": "de/a1/l16_w10.mp3",
+   "ex_audio": "de/a1/l16_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich habe gestern Deutsch gelernt.",
+   "ar": "امبارح اتعلمت ألماني.",
+   "audio": "de/a1/l16_s01.mp3"
+  },
+  {
+   "de": "Hast du das Buch gelesen?",
+   "ar": "قريت الكتاب؟",
+   "audio": "de/a1/l16_s02.mp3"
+  },
+  {
+   "de": "Wir haben im Restaurant gegessen.",
+   "ar": "إحنا أكلنا في المطعم.",
+   "audio": "de/a1/l16_s03.mp3"
+  },
+  {
+   "de": "Er hat einen Brief geschrieben.",
+   "ar": "هو كتب جواب.",
+   "audio": "de/a1/l16_s04.mp3"
+  },
+  {
+   "de": "Ich habe das nicht verstanden.",
+   "ar": "أنا مش فهمت ده.",
+   "audio": "de/a1/l16_s05.mp3"
+  },
+  {
+   "de": "Was hast du gestern gemacht?",
+   "ar": "عملت إيه امبارح؟",
+   "audio": "de/a1/l16_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Gestern",
+  "de": "Gestern habe ich lange gearbeitet. Am Abend habe ich mit meiner Familie gegessen. Danach habe ich einen Film gesehen und ein Buch gelesen. Ich habe auch Deutsch gelernt. Ich habe bis zwölf Uhr gelernt.",
+  "ar": "امبارح اشتغلت كتير. بالليل أكلت مع أهلي. بعدها شفت فيلم وقريت كتاب. كمان اتعلمت ألماني. فضلت اتعلم لحد الساعة اتناشر.",
+  "notes": [
+   "danach = بعدها.",
+   "erst = لسه / بس (بعد وقت طويل).",
+   "schlafen = ينام، واسم المفعول geschlafen."
+  ],
+  "audio": "de/a1/l16_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اسم المفعول من machen =",
+   "answer": "gemacht",
+   "hint": "ge + mach + t"
+  },
+  {
+   "prompt": "اسم المفعول من essen =",
+   "answer": "gegessen",
+   "hint": "فعل شاذ"
+  },
+  {
+   "prompt": "اكتب بالألماني: أكلت في المطعم امبارح",
+   "answer": "Ich habe gestern im Restaurant gegessen",
+   "hint": "habe + gegessen"
+  },
+  {
+   "prompt": "اكتب بالألماني: شفت فيلم",
+   "answer": "Ich habe einen Film gesehen",
+   "hint": "gesehen في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "اسم المفعول من kaufen =",
+   "options": [
+    "gekauft",
+    "kaufte",
+    "kaufen",
+    "kaufge"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«أنا قريت الكتاب» =",
+   "options": [
+    "Ich habe das Buch gelesen",
+    "Ich bin das Buch gelesen",
+    "Ich habe das Buch gelest",
+    "Ich lese das Buch"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l16_w05.mp3",
+   "options": [
+    "يشرب",
+    "يعمل",
+    "يشتري",
+    "يتعلم"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "اسم المفعول من trinken =",
+   "options": [
+    "getrunkt",
+    "getrunken",
+    "trinkte",
+    "getrinkt"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: هو كتب جواب",
+   "answer": "Er hat einen Brief geschrieben"
+  },
+  {
+   "type": "mcq",
+   "q": "فين بيقعد اسم المفعول في الجملة؟",
+   "options": [
+    "آخر الجملة",
+    "أول الجملة",
+    "بعد haben على طول",
+    "قبل الفاعل"
+   ],
+   "a": 0
+  }
+ ]
+}

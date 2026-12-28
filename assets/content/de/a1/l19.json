@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l19",
+ "level": "A1",
+ "num": 19,
+ "title": "صيغة الأمر: اعمل كذا",
+ "goal": "تقول اعمل كذا: تعالى، اسمع، استنى، رتب أوضتك.",
+ "explain": [
+  {
+   "title": "الأمر مع du",
+   "body": "بناخد الفعل من غير en.\nkommen → Komm! (تعالى)\nlernen → Lern! (اتعلم)\nwarten → Warte! (استنى) — بنزود e لو الجذر بينتهي بـ t أو d.\nالأفعال اللي فيها a→ä أو e→i/ie مبيتغيروش في الأمر: sprechen → Sprich! (اتكلم)."
+  },
+  {
+   "title": "الأمر مع ihr و Sie",
+   "body": "مع ihr: بنشيل t من التصريف.\nkommen → Kommt! (تعالوا)\narbeiten → Arbeitet! (اشتغلوا)\nمع Sie: الفعل + Sie.\nKommen Sie! (اتفضل)\nWarten Sie bitte! (استنى لو سمحت)"
+  },
+  {
+   "title": "مؤدب ونفي",
+   "body": "bitte = لو سمحت، وبتتحط في الأول أو الآخر.\nSprich bitte langsam = اتكلم بالراحة لو سمحت.\nالنفي: Mach das nicht! = ما تعملش كده!\nSprich nicht so schnell! = ماتتكلمش بسرعة كده!"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "kommen",
+   "ar": "يجي / تعالى",
+   "ex_de": "Komm bitte her!",
+   "ex_ar": "تعالى هنا لو سمحت!",
+   "audio": "de/a1/l19_w01.mp3",
+   "ex_audio": "de/a1/l19_e01.mp3"
+  },
+  {
+   "de": "gehen",
+   "ar": "يروح / روح",
+   "ex_de": "Geh nach Hause!",
+   "ex_ar": "روح البيت!",
+   "audio": "de/a1/l19_w02.mp3",
+   "ex_audio": "de/a1/l19_e02.mp3"
+  },
+  {
+   "de": "sprechen",
+   "ar": "يتكلم / اتكلم",
+   "ex_de": "Sprich bitte langsam!",
+   "ex_ar": "اتكلم بالراحة لو سمحت!",
+   "audio": "de/a1/l19_w03.mp3",
+   "ex_audio": "de/a1/l19_e03.mp3"
+  },
+  {
+   "de": "warten",
+   "ar": "يستنى / استنى",
+   "ex_de": "Warte einen Moment!",
+   "ex_ar": "استنى لحظة!",
+   "audio": "de/a1/l19_w04.mp3",
+   "ex_audio": "de/a1/l19_e04.mp3"
+  },
+  {
+   "de": "helfen",
+   "ar": "يساعد / ساعد",
+   "ex_de": "Hilf mir bitte!",
+   "ex_ar": "ساعدني لو سمحت!",
+   "audio": "de/a1/l19_w05.mp3",
+   "ex_audio": "de/a1/l19_e05.mp3"
+  },
+  {
+   "de": "aufstehen",
+   "ar": "يصحى / قوم",
+   "ex_de": "Steh um sechs Uhr auf!",
+   "ex_ar": "قوم الساعة ستة!",
+   "audio": "de/a1/l19_w06.mp3",
+   "ex_audio": "de/a1/l19_e06.mp3"
+  },
+  {
+   "de": "aufräumen",
+   "ar": "يرتب / رتب",
+   "ex_de": "Räum dein Zimmer auf!",
+   "ex_ar": "رتب أوضتك!",
+   "audio": "de/a1/l19_w07.mp3",
+   "ex_audio": "de/a1/l19_e07.mp3"
+  },
+  {
+   "de": "langsam",
+   "ar": "بالراحة",
+   "ex_de": "Sprich langsam, bitte.",
+   "ex_ar": "اتكلم بالراحة لو سمحت.",
+   "audio": "de/a1/l19_w08.mp3",
+   "ex_audio": "de/a1/l19_e08.mp3"
+  },
+  {
+   "de": "sofort",
+   "ar": "على طول",
+   "ex_de": "Komm sofort her!",
+   "ex_ar": "تعالى هنا على طول!",
+   "audio": "de/a1/l19_w09.mp3",
+   "ex_audio": "de/a1/l19_e09.mp3"
+  },
+  {
+   "de": "die Hausaufgaben",
+   "ar": "الواجب",
+   "ex_de": "Macht die Hausaufgaben!",
+   "ex_ar": "اعملوا الواجب!",
+   "audio": "de/a1/l19_w10.mp3",
+   "ex_audio": "de/a1/l19_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Komm bitte her!",
+   "ar": "تعالى هنا لو سمحت!",
+   "audio": "de/a1/l19_s01.mp3"
+  },
+  {
+   "de": "Sprechen Sie bitte langsam!",
+   "ar": "اتكلم بالراحة لو سمحت!",
+   "audio": "de/a1/l19_s02.mp3"
+  },
+  {
+   "de": "Warte einen Moment!",
+   "ar": "استنى لحظة!",
+   "audio": "de/a1/l19_s03.mp3"
+  },
+  {
+   "de": "Steh um sechs Uhr auf!",
+   "ar": "قوم الساعة ستة!",
+   "audio": "de/a1/l19_s04.mp3"
+  },
+  {
+   "de": "Räum dein Zimmer auf!",
+   "ar": "رتب أوضتك!",
+   "audio": "de/a1/l19_s05.mp3"
+  },
+  {
+   "de": "Mach das nicht!",
+   "ar": "ما تعملش كده!",
+   "audio": "de/a1/l19_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Im Unterricht",
+  "de": "Der Lehrer sagt: Hört bitte zu! Sprecht langsam und deutlich. Öffnet eure Bücher auf Seite zehn. Schreibt die Wörter und antwortet auf die Fragen. Macht die Hausaufgaben für morgen. Und kommt pünktlich!",
+  "ar": "المدرس بيقول: اسمعوا بانتباه! اتكلموا بالراحة وبوضوح. افتحوا كتبكم صفحة عشرة. اكتبوا الكلمات وردوا على الأسئلة. اعملوا الواجب لبكرة. وتعالوا في الميعاد!",
+  "notes": [
+   "zuhören = يسمع بانتباه.",
+   "deutlich = بوضوح.",
+   "antworten = يرد."
+  ],
+  "audio": "de/a1/l19_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "أمر مع du من kommen =",
+   "answer": "Komm",
+   "hint": "من غير en"
+  },
+  {
+   "prompt": "أمر مع Sie من sprechen =",
+   "answer": "Sprechen Sie",
+   "hint": "الفعل + Sie"
+  },
+  {
+   "prompt": "اكتب بالألماني: تعالى هنا",
+   "answer": "Komm her",
+   "hint": "her = هنا ناحية المتكلم"
+  },
+  {
+   "prompt": "اكتب بالألماني: رتب أوضتك",
+   "answer": "Räum dein Zimmer auf",
+   "hint": "auf في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "أمر مع du من warten =",
+   "options": [
+    "Warte",
+    "Wart",
+    "Warten",
+    "Wartest"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«اتكلم بالراحة» =",
+   "options": [
+    "Sprich langsam",
+    "Sprichst langsam",
+    "Sprechen langsam",
+    "Sprich langsam du"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l19_w04.mp3",
+   "options": [
+    "يتكلم / اتكلم",
+    "يستنى / استنى",
+    "يجي / تعالى",
+    "يروح / روح"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "أمر مع ihr من kommen =",
+   "options": [
+    "Komm",
+    "Kommt",
+    "Kommen",
+    "Kommen Sie"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ما تعملش كده",
+   "answer": "Mach das nicht"
+  },
+  {
+   "type": "mcq",
+   "q": "«Steh auf!» معناها:",
+   "options": [
+    "اقعد",
+    "قوم",
+    "روح",
+    "استنى"
+   ],
+   "a": 1
+  }
+ ]
+}

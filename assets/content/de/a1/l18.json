@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l18",
+ "level": "A1",
+ "num": 18,
+ "title": "التسوق والملابس",
+ "goal": "تشتري هدوم وتسأل عن المقاس واللون والسعر.",
+ "explain": [
+  {
+   "title": "في المحل",
+   "body": "Ich hätte gern ... = عايز ... (بأدب أكتر من möchte).\nIch möchte ... = عايز ...\nKann ich das anprobieren? = ممكن أجربه؟\nWelche Größe haben Sie? = مقاسك إيه؟\nIch habe Größe 42 = مقاسي ٤٢."
+  },
+  {
+   "title": "السعر والدفع",
+   "body": "Wie viel kostet das? = ده بكام؟\nDas ist zu teuer = ده غالي أوي.\nHaben Sie etwas Billigeres? = عندك حاجة أرخص؟\nIch nehme das = هاخد ده.\nWo ist die Kasse? = الكاشير فين؟"
+  },
+  {
+   "title": "الألوان والمقاسات",
+   "body": "blau = أزرق، rot = أحمر، schwarz = أسود، weiß = أبيض، grün = أخضر، gelb = أصفر، grau = رمادي، braun = بني.\nاللون بييجي بعد الاسم من غير تغيير: Das Hemd ist blau.\ngroß = كبير، klein = صغير، die Größe = المقاس."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "das Hemd",
+   "ar": "القميص",
+   "ex_de": "Das Hemd ist blau.",
+   "ex_ar": "القميص أزرق.",
+   "audio": "de/a1/l18_w01.mp3",
+   "ex_audio": "de/a1/l18_e01.mp3"
+  },
+  {
+   "de": "die Hose",
+   "ar": "البنطلون",
+   "ex_de": "Die Hose ist zu klein.",
+   "ex_ar": "البنطلون صغير أوي.",
+   "audio": "de/a1/l18_w02.mp3",
+   "ex_audio": "de/a1/l18_e02.mp3"
+  },
+  {
+   "de": "die Schuhe",
+   "ar": "الجزم",
+   "ex_de": "Die Schuhe sind schwarz.",
+   "ex_ar": "الجزم سودا.",
+   "audio": "de/a1/l18_w03.mp3",
+   "ex_audio": "de/a1/l18_e03.mp3"
+  },
+  {
+   "de": "die Jacke",
+   "ar": "الجاكيت",
+   "ex_de": "Ich brauche eine Jacke.",
+   "ex_ar": "محتاج جاكيت.",
+   "audio": "de/a1/l18_w04.mp3",
+   "ex_audio": "de/a1/l18_e04.mp3"
+  },
+  {
+   "de": "die Größe",
+   "ar": "المقاس",
+   "ex_de": "Welche Größe haben Sie?",
+   "ex_ar": "مقاسك إيه؟",
+   "audio": "de/a1/l18_w05.mp3",
+   "ex_audio": "de/a1/l18_e05.mp3"
+  },
+  {
+   "de": "anprobieren",
+   "ar": "يجرّب",
+   "ex_de": "Kann ich das anprobieren?",
+   "ex_ar": "ممكن أجرب ده؟",
+   "audio": "de/a1/l18_w06.mp3",
+   "ex_audio": "de/a1/l18_e06.mp3"
+  },
+  {
+   "de": "die Kasse",
+   "ar": "الكاشير",
+   "ex_de": "Wo ist die Kasse, bitte?",
+   "ex_ar": "الكاشير فين لو سمحت؟",
+   "audio": "de/a1/l18_w07.mp3",
+   "ex_audio": "de/a1/l18_e07.mp3"
+  },
+  {
+   "de": "teuer",
+   "ar": "غالي",
+   "ex_de": "Das ist zu teuer.",
+   "ex_ar": "ده غالي أوي.",
+   "audio": "de/a1/l18_w08.mp3",
+   "ex_audio": "de/a1/l18_e08.mp3"
+  },
+  {
+   "de": "billig",
+   "ar": "رخيص",
+   "ex_de": "Diese Jacke ist billig.",
+   "ex_ar": "الجاكيت دي رخيصة.",
+   "audio": "de/a1/l18_w09.mp3",
+   "ex_audio": "de/a1/l18_e09.mp3"
+  },
+  {
+   "de": "die Farbe",
+   "ar": "اللون",
+   "ex_de": "Welche Farbe möchten Sie?",
+   "ex_ar": "عايز أنهي لون؟",
+   "audio": "de/a1/l18_w10.mp3",
+   "ex_audio": "de/a1/l18_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich hätte gern dieses Hemd.",
+   "ar": "عايز القميص ده.",
+   "audio": "de/a1/l18_s01.mp3"
+  },
+  {
+   "de": "Kann ich die Hose anprobieren?",
+   "ar": "ممكن أجرب البنطلون؟",
+   "audio": "de/a1/l18_s02.mp3"
+  },
+  {
+   "de": "Wie viel kostet die Jacke?",
+   "ar": "الجاكيت بكام؟",
+   "audio": "de/a1/l18_s03.mp3"
+  },
+  {
+   "de": "Das ist zu teuer für mich.",
+   "ar": "ده غالي عليّا.",
+   "audio": "de/a1/l18_s04.mp3"
+  },
+  {
+   "de": "Haben Sie eine andere Größe?",
+   "ar": "عندك مقاس تاني؟",
+   "audio": "de/a1/l18_s05.mp3"
+  },
+  {
+   "de": "Ich nehme die Schuhe.",
+   "ar": "هاخد الجزم.",
+   "audio": "de/a1/l18_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Im Geschäft",
+  "de": "Ich gehe in ein Geschäft. Ich möchte ein Hemd kaufen. Der Verkäufer fragt: Welche Größe haben Sie? Ich möchte das Hemd anprobieren. Es kostet dreißig Euro. Das ist ein bisschen teuer, aber ich nehme es. Ich bezahle an der Kasse.",
+  "ar": "بروح محل. عايز أشتري قميص. البياع بيسأل: مقاسك إيه؟ عايز أجرب القميص. بـ ٣٠ يورو. ده غالي شوية، بس هاخده. بدفع عند الكاشير.",
+  "notes": [
+   "das Geschäft = المحل.",
+   "der Verkäufer = البياع.",
+   "es = الضمير اللي بيرجع للقميص."
+  ],
+  "audio": "de/a1/l18_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: عايز أشتري قميص",
+   "answer": "Ich möchte ein Hemd kaufen",
+   "hint": "möchte + kaufen"
+  },
+  {
+   "prompt": "اكتب بالألماني: ممكن أجرب البنطلون؟",
+   "answer": "Kann ich die Hose anprobieren",
+   "hint": "anprobieren في الآخر"
+  },
+  {
+   "prompt": "اكتب بالألماني: ده غالي أوي",
+   "answer": "Das ist zu teuer",
+   "hint": "zu teuer"
+  },
+  {
+   "prompt": "اكتب بالألماني: الكاشير فين؟",
+   "answer": "Wo ist die Kasse",
+   "hint": "Wo ist ...?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى die Größe؟",
+   "options": [
+    "اللون",
+    "المقاس",
+    "السعر",
+    "المحل"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«ممكن أجرب ده؟» =",
+   "options": [
+    "Kann ich das anprobieren?",
+    "Kann ich das kaufen?",
+    "Kann ich das bezahlen?",
+    "Kann ich das nehmen?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l18_w03.mp3",
+   "options": [
+    "البنطلون",
+    "الجاكيت",
+    "الجزم",
+    "القميص"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«عندك مقاس تاني؟» =",
+   "options": [
+    "Haben Sie eine andere Größe?",
+    "Haben Sie eine andere Farbe?",
+    "Haben Sie einen anderen Preis?",
+    "Haben Sie eine Kasse?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: هاخد الجزم",
+   "answer": "Ich nehme die Schuhe"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى billig؟",
+   "options": [
+    "غالي",
+    "رخيص",
+    "جديد",
+    "كبير"
+   ],
+   "a": 1
+  }
+ ]
+}

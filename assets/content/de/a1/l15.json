@@ -1,0 +1,232 @@
+{
+ "id": "de-a1-l15",
+ "level": "A1",
+ "num": 15,
+ "title": "الأفعال المساعدة: können و müssen و wollen",
+ "goal": "تقول أقدر أعمل إيه، لازم أعمل إيه، وعايز أعمل إيه.",
+ "explain": [
+  {
+   "title": "الأفعال المساعدة",
+   "body": "können = يقدر.\nmüssen = لازم.\nwollen = عايز.\ndürfen = مسموح له.\nmöchten = عايز (بأدب).\nتصريفهم: ich kann، du kannst، er kann، wir können، ihr könnt، sie können.\nخد بالك: ich و er بيفضلوا من غير نهاية."
+  },
+  {
+   "title": "ترتيب الجملة",
+   "body": "الفعل المساعد بيقعد تاني، والفعل التاني بيروح آخر الجملة في صيغة المصدر.\nIch kann heute nicht kommen.\nDu musst mehr lernen.\nKannst du mir helfen?"
+  },
+  {
+   "title": "الفرق بين müssen و dürfen",
+   "body": "müssen = لازم.\nnicht müssen = مش لازم.\ndürfen = مسموح له.\nnicht dürfen = ممنوع.\nHier darf man nicht rauchen = ممنوع التدخين هنا.\nDu musst nicht kommen = مش لازم تيجي."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "können",
+   "ar": "يقدر",
+   "ex_de": "Ich kann gut Deutsch sprechen.",
+   "ex_ar": "أنا بقدر أتكلم ألماني كويس.",
+   "audio": "de/a1/l15_w01.mp3",
+   "ex_audio": "de/a1/l15_e01.mp3"
+  },
+  {
+   "de": "müssen",
+   "ar": "لازم",
+   "ex_de": "Du musst mehr üben.",
+   "ex_ar": "لازم تتمرن أكتر.",
+   "audio": "de/a1/l15_w02.mp3",
+   "ex_audio": "de/a1/l15_e02.mp3"
+  },
+  {
+   "de": "wollen",
+   "ar": "عايز",
+   "ex_de": "Wir wollen nach Berlin fahren.",
+   "ex_ar": "إحنا عايزين نسافر برلين.",
+   "audio": "de/a1/l15_w03.mp3",
+   "ex_audio": "de/a1/l15_e03.mp3"
+  },
+  {
+   "de": "dürfen",
+   "ar": "مسموح له",
+   "ex_de": "Hier darf man nicht rauchen.",
+   "ex_ar": "ممنوع التدخين هنا.",
+   "audio": "de/a1/l15_w04.mp3",
+   "ex_audio": "de/a1/l15_e04.mp3"
+  },
+  {
+   "de": "möchten",
+   "ar": "عايز (بأدب)",
+   "ex_de": "Ich möchte einen Kaffee.",
+   "ex_ar": "عايز قهوة.",
+   "audio": "de/a1/l15_w05.mp3",
+   "ex_audio": "de/a1/l15_e05.mp3"
+  },
+  {
+   "de": "helfen",
+   "ar": "يساعد",
+   "ex_de": "Kannst du mir helfen?",
+   "ex_ar": "ممكن تساعدني؟",
+   "audio": "de/a1/l15_w06.mp3",
+   "ex_audio": "de/a1/l15_e06.mp3"
+  },
+  {
+   "de": "sprechen",
+   "ar": "يتكلم",
+   "ex_de": "Er spricht sehr gut Deutsch.",
+   "ex_ar": "هو بيتكلم ألماني كويس جداً.",
+   "audio": "de/a1/l15_w07.mp3",
+   "ex_audio": "de/a1/l15_e07.mp3"
+  },
+  {
+   "de": "verstehen",
+   "ar": "يفهم",
+   "ex_de": "Ich verstehe dich nicht.",
+   "ex_ar": "أنا مش فاهمك.",
+   "audio": "de/a1/l15_w08.mp3",
+   "ex_audio": "de/a1/l15_e08.mp3"
+  },
+  {
+   "de": "üben",
+   "ar": "يتمرن",
+   "ex_de": "Ich übe jeden Tag.",
+   "ex_ar": "بتدرب كل يوم.",
+   "audio": "de/a1/l15_w09.mp3",
+   "ex_audio": "de/a1/l15_e09.mp3"
+  },
+  {
+   "de": "leider",
+   "ar": "للأسف",
+   "ex_de": "Leider kann ich nicht kommen.",
+   "ex_ar": "للأسف مش هقدر أجي.",
+   "audio": "de/a1/l15_w10.mp3",
+   "ex_audio": "de/a1/l15_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich kann gut Deutsch sprechen.",
+   "ar": "أنا بقدر أتكلم ألماني كويس.",
+   "audio": "de/a1/l15_s01.mp3"
+  },
+  {
+   "de": "Du musst mehr üben.",
+   "ar": "لازم تتمرن أكتر.",
+   "audio": "de/a1/l15_s02.mp3"
+  },
+  {
+   "de": "Wir wollen am Wochenende reisen.",
+   "ar": "إحنا عايزين نسافر الويك إند.",
+   "audio": "de/a1/l15_s03.mp3"
+  },
+  {
+   "de": "Hier darf man nicht rauchen.",
+   "ar": "ممنوع التدخين هنا.",
+   "audio": "de/a1/l15_s04.mp3"
+  },
+  {
+   "de": "Kannst du mir helfen?",
+   "ar": "ممكن تساعدني؟",
+   "audio": "de/a1/l15_s05.mp3"
+  },
+  {
+   "de": "Leider kann ich heute nicht kommen.",
+   "ar": "للأسف مش هقدر أجي النهاردة.",
+   "audio": "de/a1/l15_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Im Deutschkurs",
+  "de": "Ich kann schon ein bisschen Deutsch sprechen, aber ich muss noch viel lernen. Ich will die Prüfung im Juni machen. Mein Freund kann mir helfen. Wir müssen jeden Tag üben. Hier darf man im Kurs nicht telefonieren.",
+  "ar": "بقدر أتكلم ألماني شوية خلاص، بس لسه لازم أتعلم كتير. عايز أعمل الامتحان في يونيو. صاحبي يقدر يساعدني. لازم نتمرن كل يوم. هنا ممنوع التليفون في الكورس.",
+  "notes": [
+   "schon = خلاص / بالفعل.",
+   "noch = لسه.",
+   "die Prüfung = الامتحان.",
+   "telefonieren = يكلم في التليفون."
+  ],
+  "audio": "de/a1/l15_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: ich ___ (können)",
+   "answer": "kann",
+   "hint": "ich kann"
+  },
+  {
+   "prompt": "صرّف: du ___ (müssen)",
+   "answer": "musst",
+   "hint": "du musst"
+  },
+  {
+   "prompt": "اكتب بالألماني: مش هقدر أجي النهاردة",
+   "answer": "Ich kann heute nicht kommen",
+   "hint": "kann + المصدر في الآخر"
+  },
+  {
+   "prompt": "اكتب بالألماني: ممكن تساعدني؟",
+   "answer": "Kannst du mir helfen",
+   "hint": "helfen في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "er مع الفعل können =",
+   "options": [
+    "kann",
+    "kannst",
+    "können",
+    "könnt"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«ممنوع التدخين هنا» =",
+   "options": [
+    "Hier darf man nicht rauchen",
+    "Hier muss man nicht rauchen",
+    "Hier will man nicht rauchen",
+    "Hier kann man nicht rauchen"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l15_w06.mp3",
+   "options": [
+    "عايز",
+    "يساعد",
+    "يقدر",
+    "لازم"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«nicht müssen» معناها:",
+   "options": [
+    "ممنوع",
+    "مش لازم",
+    "مش قادر",
+    "مش عايز"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: لازم تتمرن أكتر",
+   "answer": "Du musst mehr üben"
+  },
+  {
+   "type": "mcq",
+   "q": "فين بيروح الفعل التاني مع الفعل المساعد؟",
+   "options": [
+    "آخر الجملة",
+    "بعد الفاعل",
+    "أول الجملة",
+    "بعد الفعل المساعد على طول"
+   ],
+   "a": 0
+  }
+ ]
+}

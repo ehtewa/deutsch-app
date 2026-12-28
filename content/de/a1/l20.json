@@ -1,0 +1,232 @@
+{
+ "id": "de-a1-l20",
+ "level": "A1",
+ "num": 20,
+ "title": "الطريق والمواصلات",
+ "goal": "تسأل عن مكان، تفهم الرد، وتركب الأتوبيس والمترو.",
+ "explain": [
+  {
+   "title": "تسأل عن الطريق",
+   "body": "Entschuldigung, wo ist der Bahnhof? = لو سمحت، المحطة فين؟\nWie komme ich zum Bahnhof? = أروح المحطة إزاي؟\nIst es weit von hier? = بعيد من هنا؟\nIch suche die Haltestelle = بدور على المحطة."
+  },
+  {
+   "title": "تفهم الرد",
+   "body": "links = شمال.\nrechts = يمين.\ngeradeaus = على طول.\ndie erste Straße links = أول شارع شمال.\ngegenüber = قصاد.\nneben = جنب.\nEs ist zehn Minuten zu Fuß = دي عشر دقايق مشي."
+  },
+  {
+   "title": "المواصلات",
+   "body": "mit dem Bus = بالأتوبيس.\nmit der U-Bahn = بالمترو.\nmit dem Zug = بالقطر.\nzu Fuß = على الرجلين.\neinsteigen = يركب.\naussteigen = ينزل.\ndie Haltestelle = محطة الأتوبيس."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "der Bahnhof",
+   "ar": "محطة القطر",
+   "ex_de": "Wo ist der Bahnhof?",
+   "ex_ar": "محطة القطر فين؟",
+   "audio": "de/a1/l20_w01.mp3",
+   "ex_audio": "de/a1/l20_e01.mp3"
+  },
+  {
+   "de": "links",
+   "ar": "على الشمال",
+   "ex_de": "Gehen Sie links!",
+   "ex_ar": "خد شمال!",
+   "audio": "de/a1/l20_w02.mp3",
+   "ex_audio": "de/a1/l20_e02.mp3"
+  },
+  {
+   "de": "rechts",
+   "ar": "على اليمين",
+   "ex_de": "Die Bank ist rechts.",
+   "ex_ar": "البنك على اليمين.",
+   "audio": "de/a1/l20_w03.mp3",
+   "ex_audio": "de/a1/l20_e03.mp3"
+  },
+  {
+   "de": "geradeaus",
+   "ar": "على طول",
+   "ex_de": "Gehen Sie geradeaus!",
+   "ex_ar": "كمّل على طول!",
+   "audio": "de/a1/l20_w04.mp3",
+   "ex_audio": "de/a1/l20_e04.mp3"
+  },
+  {
+   "de": "die Straße",
+   "ar": "الشارع",
+   "ex_de": "Die Straße ist lang.",
+   "ex_ar": "الشارع طويل.",
+   "audio": "de/a1/l20_w05.mp3",
+   "ex_audio": "de/a1/l20_e05.mp3"
+  },
+  {
+   "de": "die Haltestelle",
+   "ar": "محطة الأتوبيس",
+   "ex_de": "Die Haltestelle ist dort.",
+   "ex_ar": "المحطة هناك.",
+   "audio": "de/a1/l20_w06.mp3",
+   "ex_audio": "de/a1/l20_e06.mp3"
+  },
+  {
+   "de": "einsteigen",
+   "ar": "يركب",
+   "ex_de": "Wir steigen am Bahnhof ein.",
+   "ex_ar": "بنركب عند المحطة.",
+   "audio": "de/a1/l20_w07.mp3",
+   "ex_audio": "de/a1/l20_e07.mp3"
+  },
+  {
+   "de": "aussteigen",
+   "ar": "ينزل",
+   "ex_de": "Sie müssen hier aussteigen.",
+   "ex_ar": "لازم تنزل هنا.",
+   "audio": "de/a1/l20_w08.mp3",
+   "ex_audio": "de/a1/l20_e08.mp3"
+  },
+  {
+   "de": "zu Fuß",
+   "ar": "على الرجلين",
+   "ex_de": "Ich gehe zu Fuß.",
+   "ex_ar": "بروح على رجليّا.",
+   "audio": "de/a1/l20_w09.mp3",
+   "ex_audio": "de/a1/l20_e09.mp3"
+  },
+  {
+   "de": "weit",
+   "ar": "بعيد",
+   "ex_de": "Es ist nicht weit.",
+   "ex_ar": "ده مش بعيد.",
+   "audio": "de/a1/l20_w10.mp3",
+   "ex_audio": "de/a1/l20_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Entschuldigung, wo ist der Bahnhof?",
+   "ar": "لو سمحت، محطة القطر فين؟",
+   "audio": "de/a1/l20_s01.mp3"
+  },
+  {
+   "de": "Gehen Sie geradeaus, dann die erste Straße links.",
+   "ar": "كمّل على طول، وبعدين أول شارع شمال.",
+   "audio": "de/a1/l20_s02.mp3"
+  },
+  {
+   "de": "Ich fahre mit dem Bus.",
+   "ar": "بركب الأتوبيس.",
+   "audio": "de/a1/l20_s03.mp3"
+  },
+  {
+   "de": "Wo muss ich aussteigen?",
+   "ar": "لازم أنزل فين؟",
+   "audio": "de/a1/l20_s04.mp3"
+  },
+  {
+   "de": "Es ist nicht weit von hier.",
+   "ar": "ده مش بعيد من هنا.",
+   "audio": "de/a1/l20_s05.mp3"
+  },
+  {
+   "de": "Ich gehe zu Fuß.",
+   "ar": "بروح على رجليّا.",
+   "audio": "de/a1/l20_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Der Weg zum Bahnhof",
+  "de": "Entschuldigung, wo ist der Bahnhof? Gehen Sie geradeaus bis zur Ampel, dann rechts. Der Bahnhof ist gegenüber von der Post. Es ist zehn Minuten zu Fuß. Sie können auch mit dem Bus fahren. Steigen Sie an der Haltestelle Markt aus.",
+  "ar": "لو سمحت، محطة القطر فين؟ كمّل على طول لحد إشارة المرور، وبعدين يمين. المحطة قصاد البوسطة. دي عشر دقايق مشي. ممكن كمان تركب الأتوبيس. انزل عند محطة السوق.",
+  "notes": [
+   "die Ampel = إشارة المرور.",
+   "die Post = البوسطة.",
+   "gegenüber = قصاد.",
+   "bis = لحد."
+  ],
+  "audio": "de/a1/l20_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: على طول",
+   "answer": "geradeaus",
+   "hint": "كلمة واحدة"
+  },
+  {
+   "prompt": "اكتب بالألماني: على الشمال",
+   "answer": "links",
+   "hint": "كلمة واحدة"
+  },
+  {
+   "prompt": "اكتب بالألماني: محطة القطر فين؟",
+   "answer": "Wo ist der Bahnhof",
+   "hint": "der Bahnhof"
+  },
+  {
+   "prompt": "اكتب بالألماني: بركب الأتوبيس",
+   "answer": "Ich fahre mit dem Bus",
+   "hint": "mit dem Bus"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى links؟",
+   "options": [
+    "على اليمين",
+    "على الشمال",
+    "على طول",
+    "بعيد"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«انزل عند المحطة» =",
+   "options": [
+    "Steigen Sie an der Haltestelle aus",
+    "Steigen Sie an der Haltestelle ein",
+    "Gehen Sie an der Haltestelle",
+    "Fahren Sie an der Haltestelle"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l20_w04.mp3",
+   "options": [
+    "على طول",
+    "محطة القطر",
+    "على الشمال",
+    "على اليمين"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«بروح على رجليّا» =",
+   "options": [
+    "Ich gehe zu Fuß",
+    "Ich fahre mit dem Bus",
+    "Ich gehe nach Hause",
+    "Ich komme zu Fuß nicht"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ده مش بعيد",
+   "answer": "Es ist nicht weit"
+  },
+  {
+   "type": "mcq",
+   "q": "«mit der U-Bahn» معناها:",
+   "options": [
+    "بالأتوبيس",
+    "بالمترو",
+    "بالقطر",
+    "بالعربية"
+   ],
+   "a": 1
+  }
+ ]
+}

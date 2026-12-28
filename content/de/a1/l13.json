@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l13",
+ "level": "A1",
+ "num": 13,
+ "title": "الساعة والوقت",
+ "goal": "تسأل عن الوقت، تقول الساعة كام، وتحدد ميعاد.",
+ "explain": [
+  {
+   "title": "تسأل عن الوقت",
+   "body": "Wie viel Uhr ist es? = الساعة كام؟\nWie spät ist es? = الساعة كام؟ (نفس المعنى)\nEntschuldigung, wie viel Uhr ist es? = لو سمحت، الساعة كام؟"
+  },
+  {
+   "title": "الرد",
+   "body": "Es ist drei Uhr. = الساعة تلاتة.\nEs ist Viertel nach drei. = تلاتة وربع.\nEs ist halb vier. = تلاتة ونص — خد بالك: halb vier معناها نص الطريق لأربعة، يعني ٣:٣٠ مش ٤:٣٠.\nEs ist Viertel vor vier. = أربعة إلا ربع.\nEs ist fünf nach drei / fünf vor drei = تلاتة وخمسة / خمسة إلا تلاتة."
+  },
+  {
+   "title": "المواعيد",
+   "body": "um acht Uhr = الساعة تمانية.\num halb neun = الساعة تمانية ونص.\nam Morgen = الصبح.\nmittags = الضهر.\nam Abend = بالليل.\nvon acht bis fünf = من تمانية لخمسة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "die Uhr",
+   "ar": "الساعة",
+   "ex_de": "Die Uhr ist kaputt.",
+   "ex_ar": "الساعة بايظة.",
+   "audio": "de/a1/l13_w01.mp3",
+   "ex_audio": "de/a1/l13_e01.mp3"
+  },
+  {
+   "de": "die Stunde",
+   "ar": "ساعة (مدة)",
+   "ex_de": "Ich lerne eine Stunde.",
+   "ex_ar": "بتعلم لمدة ساعة.",
+   "audio": "de/a1/l13_w02.mp3",
+   "ex_audio": "de/a1/l13_e02.mp3"
+  },
+  {
+   "de": "die Minute",
+   "ar": "الدقيقة",
+   "ex_de": "Warte fünf Minuten, bitte.",
+   "ex_ar": "استنى خمس دقايق لو سمحت.",
+   "audio": "de/a1/l13_w03.mp3",
+   "ex_audio": "de/a1/l13_e03.mp3"
+  },
+  {
+   "de": "halb",
+   "ar": "ونص (قبل الساعة الجاية)",
+   "ex_de": "Es ist halb acht.",
+   "ex_ar": "الساعة سبعة ونص.",
+   "audio": "de/a1/l13_w04.mp3",
+   "ex_audio": "de/a1/l13_e04.mp3"
+  },
+  {
+   "de": "Viertel nach",
+   "ar": "وربع",
+   "ex_de": "Es ist Viertel nach sechs.",
+   "ex_ar": "الساعة ستة وربع.",
+   "audio": "de/a1/l13_w05.mp3",
+   "ex_audio": "de/a1/l13_e05.mp3"
+  },
+  {
+   "de": "Viertel vor",
+   "ar": "إلا ربع",
+   "ex_de": "Es ist Viertel vor acht.",
+   "ex_ar": "الساعة تمانية إلا ربع.",
+   "audio": "de/a1/l13_w06.mp3",
+   "ex_audio": "de/a1/l13_e06.mp3"
+  },
+  {
+   "de": "um",
+   "ar": "الساعة (ميعاد)",
+   "ex_de": "Der Kurs beginnt um neun Uhr.",
+   "ex_ar": "الكورس بيبدأ الساعة تسعة.",
+   "audio": "de/a1/l13_w07.mp3",
+   "ex_audio": "de/a1/l13_e07.mp3"
+  },
+  {
+   "de": "der Morgen",
+   "ar": "الصبح",
+   "ex_de": "Am Morgen trinke ich Kaffee.",
+   "ex_ar": "الصبح بشرب قهوة.",
+   "audio": "de/a1/l13_w08.mp3",
+   "ex_audio": "de/a1/l13_e08.mp3"
+  },
+  {
+   "de": "der Abend",
+   "ar": "بالليل",
+   "ex_de": "Am Abend sehe ich fern.",
+   "ex_ar": "بالليل بتفرج تلفزيون.",
+   "audio": "de/a1/l13_w09.mp3",
+   "ex_audio": "de/a1/l13_e09.mp3"
+  },
+  {
+   "de": "pünktlich",
+   "ar": "في الميعاد",
+   "ex_de": "Der Zug ist pünktlich.",
+   "ex_ar": "القطر في الميعاد.",
+   "audio": "de/a1/l13_w10.mp3",
+   "ex_audio": "de/a1/l13_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Wie viel Uhr ist es, bitte?",
+   "ar": "الساعة كام لو سمحت؟",
+   "audio": "de/a1/l13_s01.mp3"
+  },
+  {
+   "de": "Es ist halb acht.",
+   "ar": "الساعة سبعة ونص.",
+   "audio": "de/a1/l13_s02.mp3"
+  },
+  {
+   "de": "Der Kurs beginnt um neun Uhr.",
+   "ar": "الكورس بيبدأ الساعة تسعة.",
+   "audio": "de/a1/l13_s03.mp3"
+  },
+  {
+   "de": "Ich arbeite von acht bis fünf Uhr.",
+   "ar": "بشتغل من تمانية لخمسة.",
+   "audio": "de/a1/l13_s04.mp3"
+  },
+  {
+   "de": "Es ist Viertel vor sieben.",
+   "ar": "الساعة سبعة إلا ربع.",
+   "audio": "de/a1/l13_s05.mp3"
+  },
+  {
+   "de": "Der Zug kommt um Viertel nach drei.",
+   "ar": "القطر بييجي الساعة تلاتة وربع.",
+   "audio": "de/a1/l13_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mein Arbeitstag",
+  "de": "Ich stehe um halb sieben auf. Um Viertel nach sieben frühstücke ich. Die Arbeit beginnt um acht Uhr. Mittags esse ich um halb eins. Am Abend bin ich um sechs Uhr zu Hause und ich lerne eine Stunde Deutsch.",
+  "ar": "بصحى الساعة ستة ونص. الساعة سبعة وربع بفطر. الشغل بيبدأ الساعة تمانية. الضهر باكل الساعة اتناشر ونص. بالليل بكون في البيت الساعة ستة وبتعلم ألماني لمدة ساعة.",
+  "notes": [
+   "halb eins = ١٢:٣٠ (نص الطريق لواحد).",
+   "mittags = الضهر.",
+   "zu Hause = في البيت."
+  ],
+  "audio": "de/a1/l13_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: الساعة تلاتة",
+   "answer": "Es ist drei Uhr",
+   "hint": "Es ist ... Uhr"
+  },
+  {
+   "prompt": "اكتب بالألماني: الساعة سبعة ونص",
+   "answer": "Es ist halb acht",
+   "hint": "halb + الساعة اللي جاية"
+  },
+  {
+   "prompt": "اكتب بالألماني: الدرس بيبدأ الساعة تسعة",
+   "answer": "Der Kurs beginnt um neun Uhr",
+   "hint": "um ... Uhr"
+  },
+  {
+   "prompt": "اكتب بالألماني: الساعة عشرة إلا ربع",
+   "answer": "Es ist Viertel vor zehn",
+   "hint": "Viertel vor"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«Es ist halb acht» معناها الساعة كام؟",
+   "options": [
+    "٨:٣٠",
+    "٧:٣٠",
+    "٨:٠٠",
+    "٧:٠٠"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«الساعة ستة وربع» =",
+   "options": [
+    "Es ist Viertel vor sechs",
+    "Es ist Viertel nach sechs",
+    "Es ist halb sechs",
+    "Es ist sechs Uhr"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l13_w04.mp3",
+   "options": [
+    "الساعة",
+    "ساعة (مدة)",
+    "الدقيقة",
+    "ونص (قبل الساعة الجاية)"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تسأل عن الوقت؟",
+   "options": [
+    "Wie viel Uhr ist es?",
+    "Wie spät kommst du?",
+    "Welcher Tag ist es?",
+    "Wie viel kostet es?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: الساعة تسعة إلا ربع",
+   "answer": "Es ist Viertel vor neun"
+  },
+  {
+   "type": "mcq",
+   "q": "«um acht Uhr» معناها:",
+   "options": [
+    "حوالي تمانية",
+    "الساعة تمانية",
+    "بعد تمانية",
+    "قبل تمانية"
+   ],
+   "a": 1
+  }
+ ]
+}

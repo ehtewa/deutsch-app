@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l14",
+ "level": "A1",
+ "num": 14,
+ "title": "أيام الأسبوع والشهور",
+ "goal": "تحدد ميعاد: يوم التلات، في يوليو، الأسبوع الجاي.",
+ "explain": [
+  {
+   "title": "أيام الأسبوع",
+   "body": "Montag، Dienstag، Mittwoch، Donnerstag، Freitag، Samstag، Sonntag.\nكلهم مذكر ومكتوبين بحرف كبير.\nمع اليوم بنقول am: am Montag = يوم الاتنين.\nam Wochenende = في الويك إند."
+  },
+  {
+   "title": "الشهور",
+   "body": "Januar، Februar، März، April، Mai، Juni، Juli، August، September، Oktober، November، Dezember.\nمع الشهر بنقول im: im Juli = في يوليو.\nim Januar، im Dezember."
+  },
+  {
+   "title": "تحديد المواعيد",
+   "body": "heute = النهاردة.\nmorgen = بكرة.\ngestern = امبارح.\nnächste Woche = الأسبوع الجاي.\nletzte Woche = الأسبوع اللي فات.\nder Termin = الميعاد.\nIch habe am Montag einen Termin = عندي ميعاد يوم الاتنين."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "der Montag",
+   "ar": "الاتنين",
+   "ex_de": "Am Montag arbeite ich.",
+   "ex_ar": "يوم الاتنين بشتغل.",
+   "audio": "de/a1/l14_w01.mp3",
+   "ex_audio": "de/a1/l14_e01.mp3"
+  },
+  {
+   "de": "der Dienstag",
+   "ar": "التلات",
+   "ex_de": "Am Dienstag habe ich einen Termin.",
+   "ex_ar": "يوم التلات عندي ميعاد.",
+   "audio": "de/a1/l14_w02.mp3",
+   "ex_audio": "de/a1/l14_e02.mp3"
+  },
+  {
+   "de": "der Mittwoch",
+   "ar": "الأربع",
+   "ex_de": "Am Mittwoch ist der Kurs.",
+   "ex_ar": "يوم الأربع الكورس.",
+   "audio": "de/a1/l14_w03.mp3",
+   "ex_audio": "de/a1/l14_e03.mp3"
+  },
+  {
+   "de": "der Donnerstag",
+   "ar": "الخميس",
+   "ex_de": "Am Donnerstag komme ich nicht.",
+   "ex_ar": "يوم الخميس مش هاجي.",
+   "audio": "de/a1/l14_w04.mp3",
+   "ex_audio": "de/a1/l14_e04.mp3"
+  },
+  {
+   "de": "der Freitag",
+   "ar": "الجمعة",
+   "ex_de": "Am Freitag ist das Wochenende.",
+   "ex_ar": "يوم الجمعة الويك إند.",
+   "audio": "de/a1/l14_w05.mp3",
+   "ex_audio": "de/a1/l14_e05.mp3"
+  },
+  {
+   "de": "der Samstag",
+   "ar": "السبت",
+   "ex_de": "Am Samstag kaufe ich ein.",
+   "ex_ar": "يوم السبت بشتري.",
+   "audio": "de/a1/l14_w06.mp3",
+   "ex_audio": "de/a1/l14_e06.mp3"
+  },
+  {
+   "de": "der Sonntag",
+   "ar": "الحد",
+   "ex_de": "Am Sonntag besuche ich meine Eltern.",
+   "ex_ar": "يوم الحد بزور أهلي.",
+   "audio": "de/a1/l14_w07.mp3",
+   "ex_audio": "de/a1/l14_e07.mp3"
+  },
+  {
+   "de": "das Wochenende",
+   "ar": "الويك إند",
+   "ex_de": "Das Wochenende ist kurz.",
+   "ex_ar": "الويك إند قصير.",
+   "audio": "de/a1/l14_w08.mp3",
+   "ex_audio": "de/a1/l14_e08.mp3"
+  },
+  {
+   "de": "der Monat",
+   "ar": "الشهر",
+   "ex_de": "Der Monat hat 30 Tage.",
+   "ex_ar": "الشهر فيه ٣٠ يوم.",
+   "audio": "de/a1/l14_w09.mp3",
+   "ex_audio": "de/a1/l14_e09.mp3"
+  },
+  {
+   "de": "der Termin",
+   "ar": "الميعاد",
+   "ex_de": "Ich habe morgen einen Termin.",
+   "ex_ar": "عندي ميعاد بكرة.",
+   "audio": "de/a1/l14_w10.mp3",
+   "ex_audio": "de/a1/l14_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Am Montag habe ich einen Termin.",
+   "ar": "يوم الاتنين عندي ميعاد.",
+   "audio": "de/a1/l14_s01.mp3"
+  },
+  {
+   "de": "Im Juli fahre ich nach Ägypten.",
+   "ar": "في يوليو بسافر مصر.",
+   "audio": "de/a1/l14_s02.mp3"
+  },
+  {
+   "de": "Das Wochenende beginnt am Freitagabend.",
+   "ar": "الويك إند بيبدأ ليلة الجمعة.",
+   "audio": "de/a1/l14_s03.mp3"
+  },
+  {
+   "de": "Heute ist Mittwoch.",
+   "ar": "النهاردة الأربع.",
+   "audio": "de/a1/l14_s04.mp3"
+  },
+  {
+   "de": "Nächste Woche beginnt der Kurs.",
+   "ar": "الأسبوع الجاي الكورس بيبدأ.",
+   "audio": "de/a1/l14_s05.mp3"
+  },
+  {
+   "de": "Mein Geburtstag ist im Januar.",
+   "ar": "عيد ميلادي في يناير.",
+   "audio": "de/a1/l14_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Meine Woche",
+  "de": "Von Montag bis Freitag arbeite ich. Am Mittwoch habe ich einen Deutschkurs. Am Samstag kaufe ich ein und am Sonntag besuche ich meine Eltern. Im Juli fahre ich nach Ägypten. Nächste Woche habe ich einen Termin beim Arzt.",
+  "ar": "من الاتنين للجمعة بشتغل. يوم الأربع عندي كورس ألماني. يوم السبت بشتري، ويوم الحد بزور أهلي. في يوليو بسافر مصر. الأسبوع الجاي عندي ميعاد عند الدكتور.",
+  "notes": [
+   "von ... bis = من ... لـ.",
+   "besuchen = يزور.",
+   "beim Arzt = عند الدكتور."
+  ],
+  "audio": "de/a1/l14_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: يوم التلات",
+   "answer": "am Dienstag",
+   "hint": "اليوم بياخد am"
+  },
+  {
+   "prompt": "اكتب بالألماني: في يوليو",
+   "answer": "im Juli",
+   "hint": "الشهر بياخد im"
+  },
+  {
+   "prompt": "اكتب بالألماني: الأسبوع الجاي",
+   "answer": "nächste Woche",
+   "hint": "nächste Woche"
+  },
+  {
+   "prompt": "اكتب بالألماني: النهاردة الأربع",
+   "answer": "Heute ist Mittwoch",
+   "hint": "Heute ist ..."
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه يوم Mittwoch؟",
+   "options": [
+    "التلات",
+    "الأربع",
+    "الخميس",
+    "الجمعة"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«في يوليو» =",
+   "options": [
+    "am Juli",
+    "im Juli",
+    "um Juli",
+    "der Juli"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l14_w07.mp3",
+   "options": [
+    "التلات",
+    "الأربع",
+    "الحد",
+    "الاتنين"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«am Montag» معناها:",
+   "options": [
+    "يوم الاتنين",
+    "في الاتنين",
+    "قبل الاتنين",
+    "بعد الاتنين"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: عندي ميعاد يوم التلات",
+   "answer": "Am Dienstag habe ich einen Termin"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى der Termin؟",
+   "options": [
+    "الشهر",
+    "الميعاد",
+    "الأسبوع",
+    "السنة"
+   ],
+   "a": 1
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "languages": [
   {
    "code": "de",
@@ -89,6 +89,86 @@
        "title": "في القهوة والمطعم",
        "goal": "تطلب أكل وشرب، تسأل عن الحساب، وتتعامل مع الجرسون بثقة.",
        "file": "de/a1/l10.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l11",
+       "num": 11,
+       "title": "الأفعال اللي بتتقسم: aufstehen و einkaufen",
+       "goal": "تحكي يومك: بصحى، بفطر، ببدأ شغل، بشتري، وبتفرج تلفزيون.",
+       "file": "de/a1/l11.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l12",
+       "num": 12,
+       "title": "الملكية: mein و dein",
+       "goal": "تقول بتاعي وبتاعك وبتاعه، وتتكلم عن أهلك.",
+       "file": "de/a1/l12.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l13",
+       "num": 13,
+       "title": "الساعة والوقت",
+       "goal": "تسأل عن الوقت، تقول الساعة كام، وتحدد ميعاد.",
+       "file": "de/a1/l13.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l14",
+       "num": 14,
+       "title": "أيام الأسبوع والشهور",
+       "goal": "تحدد ميعاد: يوم التلات، في يوليو، الأسبوع الجاي.",
+       "file": "de/a1/l14.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l15",
+       "num": 15,
+       "title": "الأفعال المساعدة: können و müssen و wollen",
+       "goal": "تقول أقدر أعمل إيه، لازم أعمل إيه، وعايز أعمل إيه.",
+       "file": "de/a1/l15.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l16",
+       "num": 16,
+       "title": "الماضي مع haben: أنا عملت",
+       "goal": "تحكي عن حاجة عملتها امبارح: أكلت، شربت، قريت، كتبت.",
+       "file": "de/a1/l16.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l17",
+       "num": 17,
+       "title": "الماضي مع sein: رحت وجيت",
+       "goal": "تحكي عن حركة: رحت، جيت، سافرت، صحيت، فضلت.",
+       "file": "de/a1/l17.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l18",
+       "num": 18,
+       "title": "التسوق والملابس",
+       "goal": "تشتري هدوم وتسأل عن المقاس واللون والسعر.",
+       "file": "de/a1/l18.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l19",
+       "num": 19,
+       "title": "صيغة الأمر: اعمل كذا",
+       "goal": "تقول اعمل كذا: تعالى، اسمع، استنى، رتب أوضتك.",
+       "file": "de/a1/l19.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l20",
+       "num": 20,
+       "title": "الطريق والمواصلات",
+       "goal": "تسأل عن مكان، تفهم الرد، وتركب الأتوبيس والمترو.",
+       "file": "de/a1/l20.json",
        "available": true
       }
      ]

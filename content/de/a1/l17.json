@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l17",
+ "level": "A1",
+ "num": 17,
+ "title": "الماضي مع sein: رحت وجيت",
+ "goal": "تحكي عن حركة: رحت، جيت، سافرت، صحيت، فضلت.",
+ "explain": [
+  {
+   "title": "أفعال بتاخد sein",
+   "body": "مجموعة أفعال الحركة وتغيير الحالة بتاخد sein مش haben:\ngehen (راح) → gegangen.\nfahren (سافر/ركب) → gefahren.\nkommen (جه) → gekommen.\nfliegen (طار) → geflogen.\naufstehen (صحى) → aufgestanden.\nbleiben (فضل) → geblieben."
+  },
+  {
+   "title": "الصيغة",
+   "body": "sein + اسم المفعول في آخر الجملة.\nIch bin nach Berlin gefahren = سافرت برلين.\nEr ist um sechs Uhr aufgestanden = هو صحى الساعة ستة.\nWann bist du gekommen? = جيت إمتى؟"
+  },
+  {
+   "title": "إزاي تختار haben ولا sein",
+   "body": "لو الفعل بيعبّر عن حركة من مكان لمكان أو تغيير حالة → sein.\nلو الفعل ليه مفعول به أو مش حركة → haben.\nأغلب الأفعال بتاخد haben، ومجموعة الحركة صغيرة وبتحفظ."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "gehen",
+   "ar": "يروح (ماشي)",
+   "ex_de": "Ich bin nach Hause gegangen.",
+   "ex_ar": "رحت البيت.",
+   "audio": "de/a1/l17_w01.mp3",
+   "ex_audio": "de/a1/l17_e01.mp3"
+  },
+  {
+   "de": "fahren",
+   "ar": "يسافر / يركب",
+   "ex_de": "Wir sind nach Berlin gefahren.",
+   "ex_ar": "سافرنا برلين.",
+   "audio": "de/a1/l17_w02.mp3",
+   "ex_audio": "de/a1/l17_e02.mp3"
+  },
+  {
+   "de": "kommen",
+   "ar": "يجي",
+   "ex_de": "Sie ist spät gekommen.",
+   "ex_ar": "هي جت متأخر.",
+   "audio": "de/a1/l17_w03.mp3",
+   "ex_audio": "de/a1/l17_e03.mp3"
+  },
+  {
+   "de": "fliegen",
+   "ar": "يطير",
+   "ex_de": "Ich bin nach Ägypten geflogen.",
+   "ex_ar": "طيرت مصر.",
+   "audio": "de/a1/l17_w04.mp3",
+   "ex_audio": "de/a1/l17_e04.mp3"
+  },
+  {
+   "de": "aufstehen",
+   "ar": "يصحى",
+   "ex_de": "Er ist früh aufgestanden.",
+   "ex_ar": "هو صحى بدري.",
+   "audio": "de/a1/l17_w05.mp3",
+   "ex_audio": "de/a1/l17_e05.mp3"
+  },
+  {
+   "de": "bleiben",
+   "ar": "يفضل",
+   "ex_de": "Ich bin zu Hause geblieben.",
+   "ex_ar": "فضلت في البيت.",
+   "audio": "de/a1/l17_w06.mp3",
+   "ex_audio": "de/a1/l17_e06.mp3"
+  },
+  {
+   "de": "die Reise",
+   "ar": "الرحلة",
+   "ex_de": "Die Reise war lang.",
+   "ex_ar": "الرحلة كانت طويلة.",
+   "audio": "de/a1/l17_w07.mp3",
+   "ex_audio": "de/a1/l17_e07.mp3"
+  },
+  {
+   "de": "der Zug",
+   "ar": "القطر",
+   "ex_de": "Der Zug ist pünktlich gekommen.",
+   "ex_ar": "القطر جه في الميعاد.",
+   "audio": "de/a1/l17_w08.mp3",
+   "ex_audio": "de/a1/l17_e08.mp3"
+  },
+  {
+   "de": "letzte Woche",
+   "ar": "الأسبوع اللي فات",
+   "ex_de": "Letzte Woche bin ich gefahren.",
+   "ex_ar": "الأسبوع اللي فات سافرت.",
+   "audio": "de/a1/l17_w09.mp3",
+   "ex_audio": "de/a1/l17_e09.mp3"
+  },
+  {
+   "de": "zu Hause",
+   "ar": "في البيت",
+   "ex_de": "Ich bin heute zu Hause.",
+   "ex_ar": "أنا النهاردة في البيت.",
+   "audio": "de/a1/l17_w10.mp3",
+   "ex_audio": "de/a1/l17_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich bin gestern nach Hause gegangen.",
+   "ar": "امبارح رحت البيت.",
+   "audio": "de/a1/l17_s01.mp3"
+  },
+  {
+   "de": "Wir sind nach Berlin gefahren.",
+   "ar": "إحنا سافرنا برلين.",
+   "audio": "de/a1/l17_s02.mp3"
+  },
+  {
+   "de": "Er ist um sechs Uhr aufgestanden.",
+   "ar": "هو صحى الساعة ستة.",
+   "audio": "de/a1/l17_s03.mp3"
+  },
+  {
+   "de": "Sie ist zu Hause geblieben.",
+   "ar": "هي فضلت في البيت.",
+   "audio": "de/a1/l17_s04.mp3"
+  },
+  {
+   "de": "Wann bist du gekommen?",
+   "ar": "جيت إمتى؟",
+   "audio": "de/a1/l17_s05.mp3"
+  },
+  {
+   "de": "Ich bin nach Ägypten geflogen.",
+   "ar": "أنا طيرت مصر.",
+   "audio": "de/a1/l17_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Die Reise",
+  "de": "Letzte Woche bin ich nach Berlin gefahren. Die Reise war lang, aber schön. Ich bin im Hotel geblieben und ich bin viel spazieren gegangen. Am Sonntag bin ich nach Hause gekommen. Ich bin sehr müde gewesen.",
+  "ar": "الأسبوع اللي فات سافرت برلين. الرحلة كانت طويلة بس حلوة. فضلت في الفندق ومشيت كتير. يوم الحد رجعت البيت. كنت تعبان جداً.",
+  "notes": [
+   "spazieren gehen = يتمشى.",
+   "das Hotel = الفندق.",
+   "müde gewesen = كنت تعبان (من sein)."
+  ],
+  "audio": "de/a1/l17_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اسم المفعول من fahren =",
+   "answer": "gefahren",
+   "hint": "فعل شاذ"
+  },
+  {
+   "prompt": "اسم المفعول من aufstehen =",
+   "answer": "aufgestanden",
+   "hint": "ge في النص"
+  },
+  {
+   "prompt": "اكتب بالألماني: أنا سافرت برلين",
+   "answer": "Ich bin nach Berlin gefahren",
+   "hint": "sein + gefahren"
+  },
+  {
+   "prompt": "اكتب بالألماني: هو صحى بدري",
+   "answer": "Er ist früh aufgestanden",
+   "hint": "ist + aufgestanden"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«أنا رحت البيت» =",
+   "options": [
+    "Ich habe nach Hause gegangen",
+    "Ich bin nach Hause gegangen",
+    "Ich bin nach Hause gegeht",
+    "Ich habe nach Hause gegeht"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "أنهي فعل بياخد sein؟",
+   "options": [
+    "essen",
+    "kaufen",
+    "fahren",
+    "lesen"
+   ],
+   "a": 2
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l17_w05.mp3",
+   "options": [
+    "يروح (ماشي)",
+    "يسافر / يركب",
+    "يجي",
+    "يصحى"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "اسم المفعول من bleiben =",
+   "options": [
+    "gebleibt",
+    "geblieben",
+    "bleibte",
+    "gebliebt"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: إحنا سافرنا برلين",
+   "answer": "Wir sind nach Berlin gefahren"
+  },
+  {
+   "type": "mcq",
+   "q": "«Sie ist gekommen» معناها:",
+   "options": [
+    "هي جت",
+    "هي هتيجي",
+    "هي بتيجي",
+    "هي كانت جاية"
+   ],
+   "a": 0
+  }
+ ]
+}
