@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l08",
+ "level": "A2",
+ "num": 8,
+ "title": "أفعال مع حروف جر",
+ "goal": "تقول بتستنى إيه، بتفرح لإيه، وبتفكر في إيه.",
+ "explain": [
+  {
+   "title": "الفكرة",
+   "body": "فيه أفعال ألماني لازم معاها حرف جر معين، والحرف ده بيحدد الحالة.\nwarten auf + Akkusativ = يستنى.\nIch warte auf den Bus = مستني الأتوبيس.\nsich freuen auf + Akkusativ = مبسوط لحاجة جاية.\nIch freue mich auf den Urlaub = مبسوط للإجازة."
+  },
+  {
+   "title": "أفعال مهمة",
+   "body": "denken an + Akkusativ = يفكر في.\nIch denke an dich = بفكر فيك.\nsprechen über + Akkusativ = يتكلم عن.\nWir sprechen über den Film = بنتكلم عن الفيلم.\nsich interessieren für + Akkusativ = مهتم بـ.\nIch interessiere mich für Musik = مهتم بالمزيكا."
+  },
+  {
+   "title": "حروف جر بتيجي مع Dativ",
+   "body": "helfen bei + Dativ = يساعد في.\nIch helfe dir bei der Arbeit = بساعدك في الشغل.\nAngst haben vor + Dativ = خايف من.\nIch habe Angst vor Hunden = خايف من الكلاب.\nmit + Dativ = مع.\nIch fahre mit dem Bus = بركب الأتوبيس."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "warten auf",
+   "ar": "يستنى",
+   "ex_de": "Ich warte auf den Bus.",
+   "ex_ar": "مستني الأتوبيس.",
+   "audio": "de/a2/l08_w01.mp3",
+   "ex_audio": "de/a2/l08_e01.mp3"
+  },
+  {
+   "de": "sich freuen auf",
+   "ar": "مبسوط لحاجة جاية",
+   "ex_de": "Ich freue mich auf den Urlaub.",
+   "ex_ar": "مبسوط للإجازة.",
+   "audio": "de/a2/l08_w02.mp3",
+   "ex_audio": "de/a2/l08_e02.mp3"
+  },
+  {
+   "de": "denken an",
+   "ar": "يفكر في",
+   "ex_de": "Ich denke an dich.",
+   "ex_ar": "بفكر فيك.",
+   "audio": "de/a2/l08_w03.mp3",
+   "ex_audio": "de/a2/l08_e03.mp3"
+  },
+  {
+   "de": "sprechen über",
+   "ar": "يتكلم عن",
+   "ex_de": "Wir sprechen über den Film.",
+   "ex_ar": "بنتكلم عن الفيلم.",
+   "audio": "de/a2/l08_w04.mp3",
+   "ex_audio": "de/a2/l08_e04.mp3"
+  },
+  {
+   "de": "sich interessieren für",
+   "ar": "مهتم بـ",
+   "ex_de": "Ich interessiere mich für Sport.",
+   "ex_ar": "مهتم بالرياضة.",
+   "audio": "de/a2/l08_w05.mp3",
+   "ex_audio": "de/a2/l08_e05.mp3"
+  },
+  {
+   "de": "helfen bei",
+   "ar": "يساعد في",
+   "ex_de": "Ich helfe dir bei der Arbeit.",
+   "ex_ar": "بساعدك في الشغل.",
+   "audio": "de/a2/l08_w06.mp3",
+   "ex_audio": "de/a2/l08_e06.mp3"
+  },
+  {
+   "de": "Angst haben vor",
+   "ar": "خايف من",
+   "ex_de": "Ich habe Angst vor Hunden.",
+   "ex_ar": "خايف من الكلاب.",
+   "audio": "de/a2/l08_w07.mp3",
+   "ex_audio": "de/a2/l08_e07.mp3"
+  },
+  {
+   "de": "mit",
+   "ar": "مع",
+   "ex_de": "Ich fahre mit dem Bus.",
+   "ex_ar": "بركب الأتوبيس.",
+   "audio": "de/a2/l08_w08.mp3",
+   "ex_audio": "de/a2/l08_e08.mp3"
+  },
+  {
+   "de": "der Hund",
+   "ar": "الكلب",
+   "ex_de": "Der Hund ist groß.",
+   "ex_ar": "الكلب كبير.",
+   "audio": "de/a2/l08_w09.mp3",
+   "ex_audio": "de/a2/l08_e09.mp3"
+  },
+  {
+   "de": "die Arbeit",
+   "ar": "الشغل",
+   "ex_de": "Die Arbeit ist schwer.",
+   "ex_ar": "الشغل صعب.",
+   "audio": "de/a2/l08_w10.mp3",
+   "ex_audio": "de/a2/l08_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich warte auf den Bus.",
+   "ar": "مستني الأتوبيس.",
+   "audio": "de/a2/l08_s01.mp3"
+  },
+  {
+   "de": "Ich freue mich auf den Urlaub.",
+   "ar": "مبسوط للإجازة.",
+   "audio": "de/a2/l08_s02.mp3"
+  },
+  {
+   "de": "Ich denke oft an meine Familie.",
+   "ar": "بفكر في أهلي كتير.",
+   "audio": "de/a2/l08_s03.mp3"
+  },
+  {
+   "de": "Wir sprechen über den Film.",
+   "ar": "بنتكلم عن الفيلم.",
+   "audio": "de/a2/l08_s04.mp3"
+  },
+  {
+   "de": "Ich interessiere mich für Sport.",
+   "ar": "أنا مهتم بالرياضة.",
+   "audio": "de/a2/l08_s05.mp3"
+  },
+  {
+   "de": "Ich habe Angst vor Hunden.",
+   "ar": "خايف من الكلاب.",
+   "audio": "de/a2/l08_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ein Anruf",
+  "de": "Hallo Sara, ich warte gerade auf den Bus. Ich freue mich auf das Wochenende, weil wir zusammen essen. Ich denke oft an unsere Reise. Wir sprechen später über die Pläne. Kannst du mir bei der Arbeit helfen? Ich habe Angst vor der Prüfung.",
+  "ar": "أهلاً سارة، أنا مستني الأتوبيس دلوقتي. مبسوط للويك إند عشان هناكل مع بعض. بفكر كتير في رحلتنا. هنتكلم بعدين عن الخطط. ممكن تساعديني في الشغل؟ أنا خايف من الامتحان.",
+  "notes": [
+   "gerade = دلوقتي / حاليًا.",
+   "unsere Reise = رحلتنا.",
+   "die Pläne = الخطط."
+  ],
+  "audio": "de/a2/l08_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Ich warte ___ den Bus.",
+   "answer": "auf",
+   "hint": "warten auf"
+  },
+  {
+   "prompt": "كمّل: Ich denke ___ dich.",
+   "answer": "an",
+   "hint": "denken an"
+  },
+  {
+   "prompt": "اكتب بالألماني: مبسوط للإجازة",
+   "answer": "Ich freue mich auf den Urlaub",
+   "hint": "sich freuen auf"
+  },
+  {
+   "prompt": "اكتب بالألماني: مهتم بالرياضة",
+   "answer": "Ich interessiere mich für Sport",
+   "hint": "für"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«مستني الأتوبيس» =",
+   "options": [
+    "Ich warte auf den Bus",
+    "Ich warte für den Bus",
+    "Ich warte an den Bus",
+    "Ich warte über den Bus"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "warten بياخد حرف جر إيه؟",
+   "options": [
+    "für",
+    "auf",
+    "an",
+    "über"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l08_w03.mp3",
+   "options": [
+    "يفكر في",
+    "يستنى",
+    "مبسوط لحاجة جاية",
+    "يتكلم عن"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«خايف من الكلاب» =",
+   "options": [
+    "Ich habe Angst vor Hunden",
+    "Ich habe Angst für Hunden",
+    "Ich habe Angst auf Hunden",
+    "Ich habe Angst über Hunden"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: بنتكلم عن الفيلم",
+   "answer": "Wir sprechen über den Film"
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich helfe dir bei der Arbeit» معناها:",
+   "options": [
+    "بساعدك في الشغل",
+    "بشتغل معاك",
+    "بستناك في الشغل",
+    "بفكر في الشغل"
+   ],
+   "a": 0
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l07",
+ "level": "A2",
+ "num": 7,
+ "title": "حروف الجر: Akkusativ ولا Dativ؟",
+ "goal": "تقول «بحط الشنطة في الأوضة» و«الشنطة في الأوضة» بالشكل الصح.",
+ "explain": [
+  {
+   "title": "الحروف اللي بتتغير",
+   "body": "in، an، auf، unter، über، vor، hinter، neben، zwischen.\nالحروف دي بتاخد Akkusativ لو فيه حركة (wohin؟ رايح فين).\nوبتاخد Dativ لو فيه مكان ثابت (wo؟ فين).\nIch gehe in die Küche = بروح المطبخ (حركة → Akkusativ).\nIch bin in der Küche = أنا في المطبخ (مكان → Dativ)."
+  },
+  {
+   "title": "Akkusativ",
+   "body": "der → den، die → die، das → das، الجمع → die.\nIch stelle den Stuhl ins Zimmer = بحط الكرسي في الأوضة.\nWir gehen in die Stadt = بنروح المدينة.\nEr legt das Buch auf den Tisch = بيحط الكتاب على الترابيزة."
+  },
+  {
+   "title": "Dativ",
+   "body": "der → dem، die → der، das → dem، الجمع → den + n.\nDer Stuhl steht im Zimmer = الكرسي في الأوضة.\nDas Buch liegt auf dem Tisch = الكتاب على الترابيزة.\nأفعال المكان الثابت: stehen، liegen، sitzen، hängen."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "stellen",
+   "ar": "يحط واقف",
+   "ex_de": "Ich stelle den Stuhl ins Zimmer.",
+   "ex_ar": "بحط الكرسي في الأوضة.",
+   "audio": "de/a2/l07_w01.mp3",
+   "ex_audio": "de/a2/l07_e01.mp3"
+  },
+  {
+   "de": "legen",
+   "ar": "يحط نايم",
+   "ex_de": "Ich lege das Buch auf den Tisch.",
+   "ex_ar": "بحط الكتاب على الترابيزة.",
+   "audio": "de/a2/l07_w02.mp3",
+   "ex_audio": "de/a2/l07_e02.mp3"
+  },
+  {
+   "de": "stehen",
+   "ar": "واقف",
+   "ex_de": "Der Stuhl steht im Zimmer.",
+   "ex_ar": "الكرسي واقف في الأوضة.",
+   "audio": "de/a2/l07_w03.mp3",
+   "ex_audio": "de/a2/l07_e03.mp3"
+  },
+  {
+   "de": "liegen",
+   "ar": "نايم / ممدد",
+   "ex_de": "Das Buch liegt auf dem Tisch.",
+   "ex_ar": "الكتاب على الترابيزة.",
+   "audio": "de/a2/l07_w04.mp3",
+   "ex_audio": "de/a2/l07_e04.mp3"
+  },
+  {
+   "de": "hängen",
+   "ar": "معلق",
+   "ex_de": "Das Bild hängt an der Wand.",
+   "ex_ar": "الصورة معلقة على الحيطة.",
+   "audio": "de/a2/l07_w05.mp3",
+   "ex_audio": "de/a2/l07_e05.mp3"
+  },
+  {
+   "de": "die Küche",
+   "ar": "المطبخ",
+   "ex_de": "Ich gehe in die Küche.",
+   "ex_ar": "بروح المطبخ.",
+   "audio": "de/a2/l07_w06.mp3",
+   "ex_audio": "de/a2/l07_e06.mp3"
+  },
+  {
+   "de": "der Tisch",
+   "ar": "الترابيزة",
+   "ex_de": "Das Buch liegt auf dem Tisch.",
+   "ex_ar": "الكتاب على الترابيزة.",
+   "audio": "de/a2/l07_w07.mp3",
+   "ex_audio": "de/a2/l07_e07.mp3"
+  },
+  {
+   "de": "die Wand",
+   "ar": "الحيطة",
+   "ex_de": "Das Bild hängt an der Wand.",
+   "ex_ar": "الصورة معلقة على الحيطة.",
+   "audio": "de/a2/l07_w08.mp3",
+   "ex_audio": "de/a2/l07_e08.mp3"
+  },
+  {
+   "de": "das Zimmer",
+   "ar": "الأوضة",
+   "ex_de": "Der Stuhl steht im Zimmer.",
+   "ex_ar": "الكرسي في الأوضة.",
+   "audio": "de/a2/l07_w09.mp3",
+   "ex_audio": "de/a2/l07_e09.mp3"
+  },
+  {
+   "de": "der Garten",
+   "ar": "الجنينة",
+   "ex_de": "Die Kinder spielen im Garten.",
+   "ex_ar": "العيال بيلعبوا في الجنينة.",
+   "audio": "de/a2/l07_w10.mp3",
+   "ex_audio": "de/a2/l07_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich gehe in die Küche.",
+   "ar": "بروح المطبخ.",
+   "audio": "de/a2/l07_s01.mp3"
+  },
+  {
+   "de": "Ich bin in der Küche.",
+   "ar": "أنا في المطبخ.",
+   "audio": "de/a2/l07_s02.mp3"
+  },
+  {
+   "de": "Ich lege das Buch auf den Tisch.",
+   "ar": "بحط الكتاب على الترابيزة.",
+   "audio": "de/a2/l07_s03.mp3"
+  },
+  {
+   "de": "Das Buch liegt auf dem Tisch.",
+   "ar": "الكتاب على الترابيزة.",
+   "audio": "de/a2/l07_s04.mp3"
+  },
+  {
+   "de": "Das Bild hängt an der Wand.",
+   "ar": "الصورة معلقة على الحيطة.",
+   "audio": "de/a2/l07_s05.mp3"
+  },
+  {
+   "de": "Die Kinder spielen im Garten.",
+   "ar": "العيال بيلعبوا في الجنينة.",
+   "audio": "de/a2/l07_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Umzug",
+  "de": "Wir ziehen um. Ich stelle die Stühle ins Wohnzimmer und ich lege die Bücher auf den Tisch. Meine Frau hängt die Bilder an die Wand. Danach stehen die Stühle im Wohnzimmer und die Bilder hängen an der Wand. Am Abend sitzen wir im Garten.",
+  "ar": "إحنا بننقل. بحط الكراسي في الصالة وبحط الكتب على الترابيزة. مراتي بتعلق الصور على الحيطة. بعدها الكراسي تبقى في الصالة والصور تبقى معلقة على الحيطة. بالليل بنقعد في الجنينة.",
+  "notes": [
+   "umziehen = ينقل سكن.",
+   "das Wohnzimmer = الصالة.",
+   "sitzen = يقعد."
+  ],
+  "audio": "de/a2/l07_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Ich gehe in ___ Küche. (حركة)",
+   "answer": "die",
+   "hint": "Akkusativ مؤنث"
+  },
+  {
+   "prompt": "كمّل: Ich bin in ___ Küche. (مكان)",
+   "answer": "der",
+   "hint": "Dativ مؤنث"
+  },
+  {
+   "prompt": "اكتب بالألماني: الكتاب على الترابيزة",
+   "answer": "Das Buch liegt auf dem Tisch",
+   "hint": "مكان → Dativ"
+  },
+  {
+   "prompt": "اكتب بالألماني: بحط الكتاب على الترابيزة",
+   "answer": "Ich lege das Buch auf den Tisch",
+   "hint": "حركة → Akkusativ"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«بروح المطبخ» =",
+   "options": [
+    "Ich gehe in die Küche",
+    "Ich gehe in der Küche",
+    "Ich bin in die Küche",
+    "Ich gehe zu der Küche"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«الكتاب على الترابيزة» =",
+   "options": [
+    "Das Buch liegt auf den Tisch",
+    "Das Buch liegt auf dem Tisch",
+    "Das Buch legt auf dem Tisch",
+    "Das Buch steht auf dem Tisch"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l07_w04.mp3",
+   "options": [
+    "واقف",
+    "نايم / ممدد",
+    "يحط واقف",
+    "يحط نايم"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "الحروف دي بتاخد Akkusativ إمتى؟",
+   "options": [
+    "مع المكان الثابت",
+    "مع الحركة",
+    "دايمًا",
+    "أبداً"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: أنا في المطبخ",
+   "answer": "Ich bin in der Küche"
+  },
+  {
+   "type": "mcq",
+   "q": "أنهي فعل معناه «واقف»؟",
+   "options": [
+    "liegen",
+    "stehen",
+    "legen",
+    "stellen"
+   ],
+   "a": 1
+  }
+ ]
+}

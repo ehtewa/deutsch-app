@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l04",
+ "level": "A2",
+ "num": 4,
+ "title": "الجمل الموصولة: der, die, das",
+ "goal": "توصف حد أو حاجة: الراجل اللي واقف هناك، الكتاب اللي قريته.",
+ "explain": [
+  {
+   "title": "إيه الجملة الموصولة؟",
+   "body": "جملة بتوصف اسم قبلها، وبتفتح بـ der / die / das.\nDer Mann, der dort steht, ist mein Lehrer = الراجل اللي واقف هناك ده مدرسي.\nDas Buch, das ich lese, ist gut = الكتاب اللي بقراه حلو.\nDie Frau, die hier arbeitet, ist meine Schwester."
+  },
+  {
+   "title": "اختيار الضمير",
+   "body": "الضمير بيتبع جنس الاسم اللي بيوصفه:\nمذكر → der.\nمؤنث → die.\nمحايد → das.\nجمع → die.\nوالفعل بيروح آخر الجملة الموصولة.\nDer Film, den ich gesehen habe, war gut = الفيلم اللي شفته كان حلو (في Akkusativ بيبقى den)."
+  },
+  {
+   "title": "الفاصلة",
+   "body": "الجملة الموصولة بين فاصلتين لو جت في نص الجملة.\nDer Mann, der dort steht, ist mein Lehrer.\nولو جت في الآخر، فاصلة واحدة قبلها.\nIch kenne den Mann, der dort steht."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "der",
+   "ar": "اللي (مذكر)",
+   "ex_de": "Der Mann, der dort steht, ist mein Lehrer.",
+   "ex_ar": "الراجل اللي واقف هناك ده مدرسي.",
+   "audio": "de/a2/l04_w01.mp3",
+   "ex_audio": "de/a2/l04_e01.mp3"
+  },
+  {
+   "de": "die",
+   "ar": "اللي (مؤنث / جمع)",
+   "ex_de": "Die Frau, die hier arbeitet, ist meine Schwester.",
+   "ex_ar": "المرأة اللي بتشتغل هنا دي أختي.",
+   "audio": "de/a2/l04_w02.mp3",
+   "ex_audio": "de/a2/l04_e02.mp3"
+  },
+  {
+   "de": "das",
+   "ar": "اللي (محايد)",
+   "ex_de": "Das Buch, das ich lese, ist gut.",
+   "ex_ar": "الكتاب اللي بقراه حلو.",
+   "audio": "de/a2/l04_w03.mp3",
+   "ex_audio": "de/a2/l04_e03.mp3"
+  },
+  {
+   "de": "den",
+   "ar": "اللي (مذكر في Akkusativ)",
+   "ex_de": "Der Film, den ich sah, war gut.",
+   "ex_ar": "الفيلم اللي شفته كان حلو.",
+   "audio": "de/a2/l04_w04.mp3",
+   "ex_audio": "de/a2/l04_e04.mp3"
+  },
+  {
+   "de": "stehen",
+   "ar": "يقف",
+   "ex_de": "Er steht dort.",
+   "ex_ar": "هو واقف هناك.",
+   "audio": "de/a2/l04_w05.mp3",
+   "ex_audio": "de/a2/l04_e05.mp3"
+  },
+  {
+   "de": "kennen",
+   "ar": "يعرف شخص",
+   "ex_de": "Ich kenne den Mann.",
+   "ex_ar": "أنا عارف الراجل ده.",
+   "audio": "de/a2/l04_w06.mp3",
+   "ex_audio": "de/a2/l04_e06.mp3"
+  },
+  {
+   "de": "der Lehrer",
+   "ar": "المدرس",
+   "ex_de": "Der Lehrer ist neu.",
+   "ex_ar": "المدرس جديد.",
+   "audio": "de/a2/l04_w07.mp3",
+   "ex_audio": "de/a2/l04_e07.mp3"
+  },
+  {
+   "de": "die Wohnung",
+   "ar": "الشقة",
+   "ex_de": "Die Wohnung, die ich miete, ist klein.",
+   "ex_ar": "الشقة اللي بأجرها صغيرة.",
+   "audio": "de/a2/l04_w08.mp3",
+   "ex_audio": "de/a2/l04_e08.mp3"
+  },
+  {
+   "de": "das Auto",
+   "ar": "العربية",
+   "ex_de": "Das Auto, das dort steht, ist neu.",
+   "ex_ar": "العربية اللي واقفة هناك جديدة.",
+   "audio": "de/a2/l04_w09.mp3",
+   "ex_audio": "de/a2/l04_e09.mp3"
+  },
+  {
+   "de": "der Freund",
+   "ar": "الصاحب",
+   "ex_de": "Der Freund, der mir hilft, ist Ingenieur.",
+   "ex_ar": "الصاحب اللي بيساعدني مهندس.",
+   "audio": "de/a2/l04_w10.mp3",
+   "ex_audio": "de/a2/l04_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Der Mann, der dort steht, ist mein Lehrer.",
+   "ar": "الراجل اللي واقف هناك ده مدرسي.",
+   "audio": "de/a2/l04_s01.mp3"
+  },
+  {
+   "de": "Die Frau, die hier arbeitet, ist meine Schwester.",
+   "ar": "المرأة اللي بتشتغل هنا دي أختي.",
+   "audio": "de/a2/l04_s02.mp3"
+  },
+  {
+   "de": "Das Buch, das ich lese, ist sehr gut.",
+   "ar": "الكتاب اللي بقراه كويس جداً.",
+   "audio": "de/a2/l04_s03.mp3"
+  },
+  {
+   "de": "Der Film, den ich gesehen habe, war lang.",
+   "ar": "الفيلم اللي شفته كان طويل.",
+   "audio": "de/a2/l04_s04.mp3"
+  },
+  {
+   "de": "Ich kenne den Mann, der dort steht.",
+   "ar": "أنا عارف الراجل اللي واقف هناك.",
+   "audio": "de/a2/l04_s05.mp3"
+  },
+  {
+   "de": "Die Wohnung, die ich miete, ist klein.",
+   "ar": "الشقة اللي بأجرها صغيرة.",
+   "audio": "de/a2/l04_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mein Nachbar",
+  "de": "Der Mann, der neben mir wohnt, ist Lehrer. Die Frau, die oft bei ihm ist, ist seine Schwester. Das Auto, das vor dem Haus steht, gehört ihm. Ich kenne den Lehrer, der im Gymnasium arbeitet, sehr gut. Er ist ein Mensch, der immer hilft.",
+  "ar": "الراجل اللي ساكن جنبي مدرس. المرأة اللي بتبقى عنده كتير دي أخته. العربية اللي واقفة قصاد البيت بتاعته. أنا عارف المدرس اللي بيشتغل في الثانوية كويس جداً. هو إنسان دايمًا بيساعد.",
+  "notes": [
+   "neben mir = جنبي.",
+   "das Gymnasium = الثانوية.",
+   "gehören = بتاع."
+  ],
+  "audio": "de/a2/l04_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Das Buch, ___ ich lese, ist gut.",
+   "answer": "das",
+   "hint": "Buch محايد"
+  },
+  {
+   "prompt": "كمّل: Die Frau, ___ hier arbeitet, ist meine Schwester.",
+   "answer": "die",
+   "hint": "Frau مؤنث"
+  },
+  {
+   "prompt": "اكتب بالألماني: الراجل اللي واقف هناك مدرسي",
+   "answer": "Der Mann, der dort steht, ist mein Lehrer",
+   "hint": "der + الفعل في الآخر"
+  },
+  {
+   "prompt": "اكتب بالألماني: الكتاب اللي بقراه حلو",
+   "answer": "Das Buch, das ich lese, ist gut",
+   "hint": "das ich lese"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الضمير الموصول للاسم المؤنث =",
+   "options": [
+    "der",
+    "die",
+    "das",
+    "den"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "الجملة الصح:",
+   "options": [
+    "Der Mann, der dort steht, ist mein Lehrer",
+    "Der Mann, der steht dort, ist mein Lehrer",
+    "Der Mann, der dort steht ist mein Lehrer",
+    "Der Mann, den dort steht, ist mein Lehrer"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l04_w05.mp3",
+   "options": [
+    "يقف",
+    "اللي (مذكر)",
+    "اللي (مؤنث / جمع)",
+    "اللي (محايد)"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "في Akkusativ الضمير الموصول للمذكر =",
+   "options": [
+    "der",
+    "den",
+    "dem",
+    "des"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: الشقة اللي بأجرها صغيرة",
+   "answer": "Die Wohnung, die ich miete, ist klein"
+  },
+  {
+   "type": "mcq",
+   "q": "«Der Freund, der mir hilft» معناها:",
+   "options": [
+    "الصاحب اللي بيساعدني",
+    "الصاحب اللي بساعده",
+    "الصاحب اللي هيساعدني",
+    "الصاحب اللي ساعدني"
+   ],
+   "a": 0
+  }
+ ]
+}

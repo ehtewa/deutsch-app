@@ -1,0 +1,230 @@
+{
+ "id": "de-a2-l05",
+ "level": "A2",
+ "num": 5,
+ "title": "المستقبل بـ werden",
+ "goal": "تحكي عن اللي هيحصل بكرة أو بعدين، وتقول توقعاتك.",
+ "explain": [
+  {
+   "title": "التكوين",
+   "body": "werden + المصدر في آخر الجملة.\nich werde، du wirst، er wird، wir werden، ihr werdet، sie werden.\nIch werde morgen arbeiten = هشتغل بكرة.\nWir werden nach Berlin fahren = هنسافر برلين.\nالـ werden بيتصرّف، والمصدر آخر الجملة."
+  },
+  {
+   "title": "werden للتوقع",
+   "body": "werden كمان بتستخدم للتوقع من غير مصدر:\nEs wird kalt = الجو هيسقع.\nEr wird krank = هو هيبقى عيان (توقع).\nDas wird teuer = ده هيبقى غالي.\nفي الحالة دي بعد werden بييجي صفة."
+  },
+  {
+   "title": "المستقبل البسيط في الكلام",
+   "body": "في الكلام اليومي الألمان بيستخدموا المضارع + كلمة وقت بدل werden:\nMorgen fahre ich nach Berlin = بكرة بسافر برلين.\nwerden أكتر استخدامًا في الكتابة والتوقعات."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "werden",
+   "ar": "هيبقى / هيعمل",
+   "ex_de": "Ich werde morgen arbeiten.",
+   "ex_ar": "هشتغل بكرة.",
+   "audio": "de/a2/l05_w01.mp3",
+   "ex_audio": "de/a2/l05_e01.mp3"
+  },
+  {
+   "de": "morgen",
+   "ar": "بكرة",
+   "ex_de": "Morgen fahre ich nach Berlin.",
+   "ex_ar": "بكرة بسافر برلين.",
+   "audio": "de/a2/l05_w02.mp3",
+   "ex_audio": "de/a2/l05_e02.mp3"
+  },
+  {
+   "de": "nächste Woche",
+   "ar": "الأسبوع الجاي",
+   "ex_de": "Nächste Woche werde ich anfangen.",
+   "ex_ar": "الأسبوع الجاي هبدأ.",
+   "audio": "de/a2/l05_w03.mp3",
+   "ex_audio": "de/a2/l05_e03.mp3"
+  },
+  {
+   "de": "bald",
+   "ar": "قريب",
+   "ex_de": "Ich werde bald fertig.",
+   "ex_ar": "هخلص قريب.",
+   "audio": "de/a2/l05_w04.mp3",
+   "ex_audio": "de/a2/l05_e04.mp3"
+  },
+  {
+   "de": "später",
+   "ar": "بعدين",
+   "ex_de": "Später werde ich dich anrufen.",
+   "ex_ar": "بعدين هكلمك.",
+   "audio": "de/a2/l05_w05.mp3",
+   "ex_audio": "de/a2/l05_e05.mp3"
+  },
+  {
+   "de": "kalt",
+   "ar": "بارد",
+   "ex_de": "Es wird kalt.",
+   "ex_ar": "الجو هيسقع.",
+   "audio": "de/a2/l05_w06.mp3",
+   "ex_audio": "de/a2/l05_e06.mp3"
+  },
+  {
+   "de": "warm",
+   "ar": "دافي",
+   "ex_de": "Es wird warm.",
+   "ex_ar": "الجو هيدفى.",
+   "audio": "de/a2/l05_w07.mp3",
+   "ex_audio": "de/a2/l05_e07.mp3"
+  },
+  {
+   "de": "fertig",
+   "ar": "خلص / جاهز",
+   "ex_de": "Ich bin bald fertig.",
+   "ex_ar": "هخلص قريب.",
+   "audio": "de/a2/l05_w08.mp3",
+   "ex_audio": "de/a2/l05_e08.mp3"
+  },
+  {
+   "de": "die Prüfung",
+   "ar": "الامتحان",
+   "ex_de": "Ich werde die Prüfung machen.",
+   "ex_ar": "هعمل الامتحان.",
+   "audio": "de/a2/l05_w09.mp3",
+   "ex_audio": "de/a2/l05_e09.mp3"
+  },
+  {
+   "de": "die Zukunft",
+   "ar": "المستقبل",
+   "ex_de": "Die Zukunft ist offen.",
+   "ex_ar": "المستقبل مفتوح.",
+   "audio": "de/a2/l05_w10.mp3",
+   "ex_audio": "de/a2/l05_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich werde morgen arbeiten.",
+   "ar": "هشتغل بكرة.",
+   "audio": "de/a2/l05_s01.mp3"
+  },
+  {
+   "de": "Wir werden nach Berlin fahren.",
+   "ar": "هنسافر برلين.",
+   "audio": "de/a2/l05_s02.mp3"
+  },
+  {
+   "de": "Nächste Woche werde ich die Prüfung machen.",
+   "ar": "الأسبوع الجاي هعمل الامتحان.",
+   "audio": "de/a2/l05_s03.mp3"
+  },
+  {
+   "de": "Es wird kalt.",
+   "ar": "الجو هيسقع.",
+   "audio": "de/a2/l05_s04.mp3"
+  },
+  {
+   "de": "Ich werde dich später anrufen.",
+   "ar": "هكلمك بعدين.",
+   "audio": "de/a2/l05_s05.mp3"
+  },
+  {
+   "de": "Du wirst das schaffen.",
+   "ar": "هتقدر تعملها.",
+   "audio": "de/a2/l05_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Meine Pläne",
+  "de": "Nächsten Monat werde ich nach Deutschland fliegen. Ich werde dort einen Deutschkurs machen. Am Anfang werde ich in einem Hotel wohnen, später werde ich eine Wohnung suchen. Ich werde viel lernen müssen. Ich hoffe, dass alles gut wird.",
+  "ar": "الشهر الجاي هطير ألمانيا. هعمل هناك كورس ألماني. في الأول هسكن في فندق، وبعدين هدور على شقة. هضطر أتعلم كتير. أتمنى إن كل حاجة تبقى كويسة.",
+  "notes": [
+   "am Anfang = في الأول.",
+   "alles gut wird = كل حاجة تبقى كويسة."
+  ],
+  "audio": "de/a2/l05_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: ich ___ (werden) arbeiten",
+   "answer": "werde",
+   "hint": "ich werde"
+  },
+  {
+   "prompt": "صرّف: er ___ (werden) kommen",
+   "answer": "wird",
+   "hint": "er wird"
+  },
+  {
+   "prompt": "اكتب بالألماني: هسافر برلين",
+   "answer": "Ich werde nach Berlin fahren",
+   "hint": "werden + المصدر في الآخر"
+  },
+  {
+   "prompt": "اكتب بالألماني: الجو هيسقع",
+   "answer": "Es wird kalt",
+   "hint": "werden + صفة"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "er مع الفعل werden =",
+   "options": [
+    "wird",
+    "werde",
+    "wirst",
+    "werden"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«هشتغل بكرة» =",
+   "options": [
+    "Ich werde morgen arbeiten",
+    "Ich werde morgen gearbeitet",
+    "Ich werde arbeiten morgen",
+    "Ich wird morgen arbeiten"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l05_w07.mp3",
+   "options": [
+    "هيبقى / هيعمل",
+    "بكرة",
+    "الأسبوع الجاي",
+    "دافي"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«Es wird kalt» معناها:",
+   "options": [
+    "الجو هيسقع",
+    "الجو حر",
+    "الجو حلو",
+    "الدنيا بتمطر"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: هكلمك بعدين",
+   "answer": "Ich werde dich später anrufen"
+  },
+  {
+   "type": "mcq",
+   "q": "فين بيقعد المصدر مع werden؟",
+   "options": [
+    "آخر الجملة",
+    "بعد werden على طول",
+    "أول الجملة",
+    "قبل الفاعل"
+   ],
+   "a": 0
+  }
+ ]
+}

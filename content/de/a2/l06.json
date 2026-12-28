@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l06",
+ "level": "A2",
+ "num": 6,
+ "title": "روابط الكلام: deshalb و trotzdem",
+ "goal": "تربط سبب بنتيجة: عشان كده، ومع ذلك، وكمان.",
+ "explain": [
+  {
+   "title": "deshalb = عشان كده",
+   "body": "deshalb بتحط النتيجة، والفعل بييجي بعدها على طول وبعدين الفاعل.\nIch bin krank, deshalb bleibe ich zu Hause = أنا عيان، عشان كده هفضل في البيت.\nخد بالك: deshalb + فعل + فاعل، مش فاعل + فعل."
+  },
+  {
+   "title": "trotzdem = ومع ذلك",
+   "body": "trotzdem بتحط حاجة عكس اللي قبلها.\nEs regnet, trotzdem gehe ich spazieren = الدنيا بتمطر، ومع ذلك هتمشى.\nEs war teuer, trotzdem habe ich es gekauft = كان غالي، ومع ذلك اشتريته."
+  },
+  {
+   "title": "روابط تانية",
+   "body": "außerdem = وكمان / بالإضافة.\nzuerst = الأول.\ndann = بعد كده.\ndanach = بعدها.\nzum Schluss = في الآخر.\nأمثلة: Zuerst frühstücke ich, dann gehe ich zur Arbeit = الأول بفطر، وبعد كده بروح الشغل."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "deshalb",
+   "ar": "عشان كده",
+   "ex_de": "Ich bin krank, deshalb bleibe ich zu Hause.",
+   "ex_ar": "أنا عيان، عشان كده هفضل في البيت.",
+   "audio": "de/a2/l06_w01.mp3",
+   "ex_audio": "de/a2/l06_e01.mp3"
+  },
+  {
+   "de": "trotzdem",
+   "ar": "ومع ذلك",
+   "ex_de": "Es regnet, trotzdem gehe ich spazieren.",
+   "ex_ar": "الدنيا بتمطر، ومع ذلك هتمشى.",
+   "audio": "de/a2/l06_w02.mp3",
+   "ex_audio": "de/a2/l06_e02.mp3"
+  },
+  {
+   "de": "außerdem",
+   "ar": "وكمان",
+   "ex_de": "Ich lerne Deutsch, außerdem lerne ich Englisch.",
+   "ex_ar": "بتعلم ألماني، وكمان بتعلم إنجليزي.",
+   "audio": "de/a2/l06_w03.mp3",
+   "ex_audio": "de/a2/l06_e03.mp3"
+  },
+  {
+   "de": "zuerst",
+   "ar": "الأول",
+   "ex_de": "Zuerst frühstücke ich.",
+   "ex_ar": "الأول بفطر.",
+   "audio": "de/a2/l06_w04.mp3",
+   "ex_audio": "de/a2/l06_e04.mp3"
+  },
+  {
+   "de": "dann",
+   "ar": "بعد كده",
+   "ex_de": "Dann gehe ich zur Arbeit.",
+   "ex_ar": "بعد كده بروح الشغل.",
+   "audio": "de/a2/l06_w05.mp3",
+   "ex_audio": "de/a2/l06_e05.mp3"
+  },
+  {
+   "de": "danach",
+   "ar": "بعدها",
+   "ex_de": "Danach sehe ich fern.",
+   "ex_ar": "بعدها بتفرج تلفزيون.",
+   "audio": "de/a2/l06_w06.mp3",
+   "ex_audio": "de/a2/l06_e06.mp3"
+  },
+  {
+   "de": "zum Schluss",
+   "ar": "في الآخر",
+   "ex_de": "Zum Schluss gehe ich schlafen.",
+   "ex_ar": "في الآخر بروح أنام.",
+   "audio": "de/a2/l06_w07.mp3",
+   "ex_audio": "de/a2/l06_e07.mp3"
+  },
+  {
+   "de": "spazieren gehen",
+   "ar": "يتمشى",
+   "ex_de": "Ich gehe spazieren.",
+   "ex_ar": "بروح أتمشى.",
+   "audio": "de/a2/l06_w08.mp3",
+   "ex_audio": "de/a2/l06_e08.mp3"
+  },
+  {
+   "de": "müde",
+   "ar": "تعبان",
+   "ex_de": "Ich bin müde, deshalb gehe ich schlafen.",
+   "ex_ar": "أنا تعبان، عشان كده بروح أنام.",
+   "audio": "de/a2/l06_w09.mp3",
+   "ex_audio": "de/a2/l06_e09.mp3"
+  },
+  {
+   "de": "der Grund",
+   "ar": "السبب",
+   "ex_de": "Das ist der Grund.",
+   "ex_ar": "ده السبب.",
+   "audio": "de/a2/l06_w10.mp3",
+   "ex_audio": "de/a2/l06_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich bin krank, deshalb bleibe ich zu Hause.",
+   "ar": "أنا عيان، عشان كده هفضل في البيت.",
+   "audio": "de/a2/l06_s01.mp3"
+  },
+  {
+   "de": "Es regnet, trotzdem gehe ich spazieren.",
+   "ar": "الدنيا بتمطر، ومع ذلك هتمشى.",
+   "audio": "de/a2/l06_s02.mp3"
+  },
+  {
+   "de": "Ich lerne Deutsch, außerdem lerne ich Englisch.",
+   "ar": "بتعلم ألماني، وكمان بتعلم إنجليزي.",
+   "audio": "de/a2/l06_s03.mp3"
+  },
+  {
+   "de": "Zuerst frühstücke ich, dann gehe ich zur Arbeit.",
+   "ar": "الأول بفطر، وبعد كده بروح الشغل.",
+   "audio": "de/a2/l06_s04.mp3"
+  },
+  {
+   "de": "Das Auto war teuer, trotzdem habe ich es gekauft.",
+   "ar": "العربية كانت غالية، ومع ذلك اشتريتها.",
+   "audio": "de/a2/l06_s05.mp3"
+  },
+  {
+   "de": "Ich bin müde, deshalb gehe ich früh schlafen.",
+   "ar": "أنا تعبان، عشان كده هروح أنام بدري.",
+   "audio": "de/a2/l06_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ein stressiger Tag",
+  "de": "Heute war ein stressiger Tag. Ich habe bis sechs Uhr gearbeitet, deshalb war ich sehr müde. Danach bin ich nach Hause gegangen. Zu Hause gab es kein Essen, trotzdem habe ich nicht bestellt. Ich habe gekocht. Außerdem habe ich noch Deutsch gelernt. Zum Schluss habe ich einen Film gesehen.",
+  "ar": "النهاردة كان يوم مليان شغل. اشتغلت لحد الساعة ستة، عشان كده كنت تعبان جداً. بعدها رحت البيت. في البيت مكنش فيه أكل، ومع ذلك مطلبتش. طبخت. وكمان اتعلمت ألماني. في الآخر شفت فيلم.",
+  "notes": [
+   "stressig = مليان ضغط.",
+   "bestellen = يطلب.",
+   "gab es = كان فيه (في الماضي)."
+  ],
+  "audio": "de/a2/l06_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Ich bin krank, ___ bleibe ich zu Hause.",
+   "answer": "deshalb",
+   "hint": "عشان كده"
+  },
+  {
+   "prompt": "كمّل: Es regnet, ___ gehe ich spazieren.",
+   "answer": "trotzdem",
+   "hint": "ومع ذلك"
+  },
+  {
+   "prompt": "اكتب بالألماني: أنا تعبان، عشان كده هروح أنام",
+   "answer": "Ich bin müde, deshalb gehe ich schlafen",
+   "hint": "deshalb + فعل + فاعل"
+  },
+  {
+   "prompt": "اكتب بالألماني: الأول بفطر وبعد كده بروح الشغل",
+   "answer": "Zuerst frühstücke ich, dann gehe ich zur Arbeit",
+   "hint": "zuerst ... dann"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "بعد deshalb الترتيب الصح:",
+   "options": [
+    "فعل + فاعل",
+    "فاعل + فعل",
+    "فاعل + مفعول",
+    "مفيش قاعدة"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«ومع ذلك» =",
+   "options": [
+    "deshalb",
+    "trotzdem",
+    "außerdem",
+    "zuerst"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l06_w03.mp3",
+   "options": [
+    "ومع ذلك",
+    "الأول",
+    "وكمان",
+    "عشان كده"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«وكمان» =",
+   "options": [
+    "außerdem",
+    "trotzdem",
+    "danach",
+    "zum Schluss"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: أنا عيان، عشان كده هفضل في البيت",
+   "answer": "Ich bin krank, deshalb bleibe ich zu Hause"
+  },
+  {
+   "type": "mcq",
+   "q": "«zum Schluss» معناها:",
+   "options": [
+    "في الأول",
+    "في الآخر",
+    "بعدها",
+    "بعد كده"
+   ],
+   "a": 1
+  }
+ ]
+}

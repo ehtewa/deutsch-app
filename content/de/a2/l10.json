@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l10",
+ "level": "A2",
+ "num": 10,
+ "title": "في المصالح والبنك والبوسطة",
+ "goal": "تفتح حساب، تبعت طرد، وتخلص ورقة في مكتب.",
+ "explain": [
+  {
+   "title": "في البنك",
+   "body": "Ich möchte ein Konto eröffnen = عايز أفتح حساب.\nIch brauche meine Bankkarte = محتاج كارت البنك.\nWie viel Geld möchte ich abheben? = عايز أسحب كام؟\nüberweisen = يحوّل فلوس.\nder Automat = الماكينة."
+  },
+  {
+   "title": "في البوسطة",
+   "body": "Ich möchte ein Paket schicken = عايز أبعت طرد.\nWas kostet das? = بكام؟\nIch möchte Briefmarken kaufen = عايز أشتري طوابع.\ndas Paket = الطرد.\nder Brief = الجواب.\ndie Post = البوسطة."
+  },
+  {
+   "title": "في المكتب",
+   "body": "Ich habe einen Termin = عندي ميعاد.\nIch möchte einen Antrag stellen = عايز أقدم طلب.\nWelche Dokumente brauche ich? = محتاج أنهي أوراق؟\nUnterschreiben Sie hier = امضي هنا.\nWarten Sie bitte = استنى لو سمحت."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "das Konto",
+   "ar": "الحساب البنكي",
+   "ex_de": "Ich möchte ein Konto eröffnen.",
+   "ex_ar": "عايز أفتح حساب.",
+   "audio": "de/a2/l10_w01.mp3",
+   "ex_audio": "de/a2/l10_e01.mp3"
+  },
+  {
+   "de": "die Bank",
+   "ar": "البنك",
+   "ex_de": "Die Bank ist um die Ecke.",
+   "ex_ar": "البنك على الناصية.",
+   "audio": "de/a2/l10_w02.mp3",
+   "ex_audio": "de/a2/l10_e02.mp3"
+  },
+  {
+   "de": "abheben",
+   "ar": "يسحب فلوس",
+   "ex_de": "Ich möchte Geld abheben.",
+   "ex_ar": "عايز أسحب فلوس.",
+   "audio": "de/a2/l10_w03.mp3",
+   "ex_audio": "de/a2/l10_e03.mp3"
+  },
+  {
+   "de": "überweisen",
+   "ar": "يحوّل فلوس",
+   "ex_de": "Ich möchte Geld überweisen.",
+   "ex_ar": "عايز أحوّل فلوس.",
+   "audio": "de/a2/l10_w04.mp3",
+   "ex_audio": "de/a2/l10_e04.mp3"
+  },
+  {
+   "de": "die Post",
+   "ar": "البوسطة",
+   "ex_de": "Die Post ist dort.",
+   "ex_ar": "البوسطة هناك.",
+   "audio": "de/a2/l10_w05.mp3",
+   "ex_audio": "de/a2/l10_e05.mp3"
+  },
+  {
+   "de": "das Paket",
+   "ar": "الطرد",
+   "ex_de": "Ich möchte ein Paket schicken.",
+   "ex_ar": "عايز أبعت طرد.",
+   "audio": "de/a2/l10_w06.mp3",
+   "ex_audio": "de/a2/l10_e06.mp3"
+  },
+  {
+   "de": "der Brief",
+   "ar": "الجواب",
+   "ex_de": "Ich schicke einen Brief.",
+   "ex_ar": "ببعت جواب.",
+   "audio": "de/a2/l10_w07.mp3",
+   "ex_audio": "de/a2/l10_e07.mp3"
+  },
+  {
+   "de": "der Antrag",
+   "ar": "الطلب",
+   "ex_de": "Ich stelle einen Antrag.",
+   "ex_ar": "بقدم طلب.",
+   "audio": "de/a2/l10_w08.mp3",
+   "ex_audio": "de/a2/l10_e08.mp3"
+  },
+  {
+   "de": "die Dokumente",
+   "ar": "الأوراق",
+   "ex_de": "Welche Dokumente brauche ich?",
+   "ex_ar": "محتاج أنهي أوراق؟",
+   "audio": "de/a2/l10_w09.mp3",
+   "ex_audio": "de/a2/l10_e09.mp3"
+  },
+  {
+   "de": "unterschreiben",
+   "ar": "يمضي",
+   "ex_de": "Unterschreiben Sie hier.",
+   "ex_ar": "امضي هنا.",
+   "audio": "de/a2/l10_w10.mp3",
+   "ex_audio": "de/a2/l10_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich möchte ein Konto eröffnen.",
+   "ar": "عايز أفتح حساب.",
+   "audio": "de/a2/l10_s01.mp3"
+  },
+  {
+   "de": "Ich möchte Geld abheben.",
+   "ar": "عايز أسحب فلوس.",
+   "audio": "de/a2/l10_s02.mp3"
+  },
+  {
+   "de": "Ich möchte ein Paket nach Ägypten schicken.",
+   "ar": "عايز أبعت طرد مصر.",
+   "audio": "de/a2/l10_s03.mp3"
+  },
+  {
+   "de": "Welche Dokumente brauche ich?",
+   "ar": "محتاج أنهي أوراق؟",
+   "audio": "de/a2/l10_s04.mp3"
+  },
+  {
+   "de": "Unterschreiben Sie bitte hier.",
+   "ar": "امضي هنا لو سمحت.",
+   "audio": "de/a2/l10_s05.mp3"
+  },
+  {
+   "de": "Ich habe einen Termin um zehn Uhr.",
+   "ar": "عندي ميعاد الساعة عشرة.",
+   "audio": "de/a2/l10_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Auf der Post",
+  "de": "Guten Tag, ich möchte ein Paket nach Ägypten schicken. Was kostet das? Achtzehn Euro. Gut, ich nehme es. Brauchen Sie eine Quittung? Ja, bitte. Haben Sie noch Briefmarken? Ja, ich möchte zehn Briefmarken kaufen. Zahlen Sie bar oder mit Karte? Mit Karte, bitte.",
+  "ar": "نهارك سعيد، عايز أبعت طرد مصر. بكام؟ ١٨ يورو. تمام، هاخده. محتاج إيصال؟ أيوه لو سمحت. عندك طوابع كمان؟ أيوه، عايز أشتري عشرة طوابع. هتدفع كاش ولا بالكارت؟ بالكارت لو سمحت.",
+  "notes": [
+   "die Quittung = الإيصال.",
+   "die Briefmarken = الطوابع.",
+   "bar = كاش."
+  ],
+  "audio": "de/a2/l10_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: عايز أفتح حساب",
+   "answer": "Ich möchte ein Konto eröffnen",
+   "hint": "das Konto"
+  },
+  {
+   "prompt": "اكتب بالألماني: عايز أبعت طرد",
+   "answer": "Ich möchte ein Paket schicken",
+   "hint": "schicken"
+  },
+  {
+   "prompt": "اكتب بالألماني: محتاج أنهي أوراق؟",
+   "answer": "Welche Dokumente brauche ich",
+   "hint": "Welche Dokumente"
+  },
+  {
+   "prompt": "اكتب بالألماني: امضي هنا",
+   "answer": "Unterschreiben Sie hier",
+   "hint": "unterschreiben"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«عايز أفتح حساب» =",
+   "options": [
+    "Ich möchte ein Konto eröffnen",
+    "Ich möchte ein Konto abheben",
+    "Ich möchte ein Konto überweisen",
+    "Ich möchte ein Konto schicken"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى das Paket؟",
+   "options": [
+    "الجواب",
+    "الطرد",
+    "الطابع",
+    "الإيصال"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l10_w03.mp3",
+   "options": [
+    "البنك",
+    "يحوّل فلوس",
+    "يسحب فلوس",
+    "الحساب البنكي"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«امضي هنا» =",
+   "options": [
+    "Unterschreiben Sie hier",
+    "Schreiben Sie hier",
+    "Warten Sie hier",
+    "Zahlen Sie hier"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: عايز أسحب فلوس",
+   "answer": "Ich möchte Geld abheben"
+  },
+  {
+   "type": "mcq",
+   "q": "«Welche Dokumente brauche ich?» معناها:",
+   "options": [
+    "محتاج أنهي أوراق؟",
+    "الأوراق فين؟",
+    "محتاج فلوس؟",
+    "الأوراق بكام؟"
+   ],
+   "a": 0
+  }
+ ]
+}

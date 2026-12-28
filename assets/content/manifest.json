@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "languages": [
   {
    "code": "de",
@@ -249,6 +249,92 @@
        "title": "مراجعة A1 وامتحان المستوى",
        "goal": "تراجع كل اللي خدته وتختبر نفسك في امتحان كامل.",
        "file": "de/a1/l30.json",
+       "available": true
+      }
+     ]
+    },
+    {
+     "code": "A2",
+     "title": "A2 — متوسط أول",
+     "lessons": [
+      {
+       "id": "de-a2-l01",
+       "num": 1,
+       "title": "الماضي البسيط: war و hatte",
+       "goal": "تحكي عن الماضي بـ war و hatte، وتقول كنت أقدر وكنت لازم.",
+       "file": "de/a2/l01.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l02",
+       "num": 2,
+       "title": "الماضي البسيط للأفعال العادية",
+       "goal": "تحكي حكاية في الماضي: عملت، سكنت، اشتغلت.",
+       "file": "de/a2/l02.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l03",
+       "num": 3,
+       "title": "الجمل الشرطية: wenn",
+       "goal": "تقول «لو» و«لما»: لو عندي وقت، هاجي.",
+       "file": "de/a2/l03.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l04",
+       "num": 4,
+       "title": "الجمل الموصولة: der, die, das",
+       "goal": "توصف حد أو حاجة: الراجل اللي واقف هناك، الكتاب اللي قريته.",
+       "file": "de/a2/l04.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l05",
+       "num": 5,
+       "title": "المستقبل بـ werden",
+       "goal": "تحكي عن اللي هيحصل بكرة أو بعدين، وتقول توقعاتك.",
+       "file": "de/a2/l05.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l06",
+       "num": 6,
+       "title": "روابط الكلام: deshalb و trotzdem",
+       "goal": "تربط سبب بنتيجة: عشان كده، ومع ذلك، وكمان.",
+       "file": "de/a2/l06.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l07",
+       "num": 7,
+       "title": "حروف الجر: Akkusativ ولا Dativ؟",
+       "goal": "تقول «بحط الشنطة في الأوضة» و«الشنطة في الأوضة» بالشكل الصح.",
+       "file": "de/a2/l07.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l08",
+       "num": 8,
+       "title": "أفعال مع حروف جر",
+       "goal": "تقول بتستنى إيه، بتفرح لإيه، وبتفكر في إيه.",
+       "file": "de/a2/l08.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l09",
+       "num": 9,
+       "title": "المقارنة المتقدمة والصفة قبل الاسم",
+       "goal": "تقول «زي» و«أكتر من»، وتوصف الاسم: البيت الكبير.",
+       "file": "de/a2/l09.json",
+       "available": true
+      },
+      {
+       "id": "de-a2-l10",
+       "num": 10,
+       "title": "في المصالح والبنك والبوسطة",
+       "goal": "تفتح حساب، تبعت طرد، وتخلص ورقة في مكتب.",
+       "file": "de/a2/l10.json",
        "available": true
       }
      ]
@@ -506,16 +592,6 @@
        "available": true
       }
      ]
-    },
-    {
-     "code": "A2",
-     "title": "A2 — متوسط أول",
-     "lessons": []
-    },
-    {
-     "code": "B1",
-     "title": "B1 — متوسط",
-     "lessons": []
     }
    ]
   }

@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l01",
+ "level": "A2",
+ "num": 1,
+ "title": "الماضي البسيط: war و hatte",
+ "goal": "تحكي عن الماضي بـ war و hatte، وتقول كنت أقدر وكنت لازم.",
+ "explain": [
+  {
+   "title": "sein و haben في الماضي",
+   "body": "sein → war: ich war، du warst، er war، wir waren، ihr wart، sie waren.\nhaben → hatte: ich hatte، du hattest، er hatte، wir hatten، ihr hattet، sie hatten.\nIch war gestern zu Hause = كنت في البيت امبارح.\nIch hatte keine Zeit = مكنش عندي وقت."
+  },
+  {
+   "title": "الأفعال المساعدة في الماضي",
+   "body": "können → konnte.\nmüssen → musste.\nwollen → wollte.\ndürfen → durfte.\nmögen → mochte.\nIch konnte nicht kommen = مقدرتش أجي.\nIch musste arbeiten = كان لازم أشتغل.\nich و er بيفضلوا من غير نهاية: ich konnte، er konnte."
+  },
+  {
+   "title": "إمتى نستخدم war و hatte",
+   "body": "في الكلام العادي المصري بنستخدم Perfekt (Ich bin gewesen / Ich habe gehabt)، لكن war و hatte أكتر استخدامًا وأخف.\nفي الحكاية والكتابة بنستخدم الماضي البسيط.\nمثال: Als ich klein war, hatte ich ein Fahrrad = لما كنت صغير، كان عندي عجلة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "war",
+   "ar": "كان",
+   "ex_de": "Ich war gestern krank.",
+   "ex_ar": "كنت عيان امبارح.",
+   "audio": "de/a2/l01_w01.mp3",
+   "ex_audio": "de/a2/l01_e01.mp3"
+  },
+  {
+   "de": "hatte",
+   "ar": "كان عنده",
+   "ex_de": "Ich hatte einen Termin.",
+   "ex_ar": "كان عندي ميعاد.",
+   "audio": "de/a2/l01_w02.mp3",
+   "ex_audio": "de/a2/l01_e02.mp3"
+  },
+  {
+   "de": "konnte",
+   "ar": "كان يقدر",
+   "ex_de": "Ich konnte nicht schlafen.",
+   "ex_ar": "مقدرتش أنام.",
+   "audio": "de/a2/l01_w03.mp3",
+   "ex_audio": "de/a2/l01_e03.mp3"
+  },
+  {
+   "de": "musste",
+   "ar": "كان لازم",
+   "ex_de": "Ich musste früh aufstehen.",
+   "ex_ar": "كان لازم أصحى بدري.",
+   "audio": "de/a2/l01_w04.mp3",
+   "ex_audio": "de/a2/l01_e04.mp3"
+  },
+  {
+   "de": "wollte",
+   "ar": "كان عايز",
+   "ex_de": "Er wollte nach Berlin fahren.",
+   "ex_ar": "كان عايز يسافر برلين.",
+   "audio": "de/a2/l01_w05.mp3",
+   "ex_audio": "de/a2/l01_e05.mp3"
+  },
+  {
+   "de": "durfte",
+   "ar": "كان مسموح له",
+   "ex_de": "Ich durfte nicht rauchen.",
+   "ex_ar": "مكانش مسموح لي أدخن.",
+   "audio": "de/a2/l01_w06.mp3",
+   "ex_audio": "de/a2/l01_e06.mp3"
+  },
+  {
+   "de": "gestern",
+   "ar": "امبارح",
+   "ex_de": "Gestern war ich zu Hause.",
+   "ex_ar": "امبارح كنت في البيت.",
+   "audio": "de/a2/l01_w07.mp3",
+   "ex_audio": "de/a2/l01_e07.mp3"
+  },
+  {
+   "de": "damals",
+   "ar": "ساعتها / أيامها",
+   "ex_de": "Damals war ich Student.",
+   "ex_ar": "ساعتها كنت طالب.",
+   "audio": "de/a2/l01_w08.mp3",
+   "ex_audio": "de/a2/l01_e08.mp3"
+  },
+  {
+   "de": "das Fahrrad",
+   "ar": "العجلة",
+   "ex_de": "Ich hatte ein Fahrrad.",
+   "ex_ar": "كان عندي عجلة.",
+   "audio": "de/a2/l01_w09.mp3",
+   "ex_audio": "de/a2/l01_e09.mp3"
+  },
+  {
+   "de": "der Student",
+   "ar": "الطالب",
+   "ex_de": "Er war Student in Kairo.",
+   "ex_ar": "كان طالب في القاهرة.",
+   "audio": "de/a2/l01_w10.mp3",
+   "ex_audio": "de/a2/l01_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich war gestern zu Hause.",
+   "ar": "امبارح كنت في البيت.",
+   "audio": "de/a2/l01_s01.mp3"
+  },
+  {
+   "de": "Ich hatte keine Zeit.",
+   "ar": "مكنش عندي وقت.",
+   "audio": "de/a2/l01_s02.mp3"
+  },
+  {
+   "de": "Ich konnte nicht kommen.",
+   "ar": "مقدرتش أجي.",
+   "audio": "de/a2/l01_s03.mp3"
+  },
+  {
+   "de": "Ich musste früh aufstehen.",
+   "ar": "كان لازم أصحى بدري.",
+   "audio": "de/a2/l01_s04.mp3"
+  },
+  {
+   "de": "Er wollte nach Berlin fahren.",
+   "ar": "كان عايز يسافر برلين.",
+   "audio": "de/a2/l01_s05.mp3"
+  },
+  {
+   "de": "Als ich klein war, hatte ich ein Fahrrad.",
+   "ar": "لما كنت صغير، كان عندي عجلة.",
+   "audio": "de/a2/l01_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Als ich Student war",
+  "de": "Als ich Student war, hatte ich wenig Geld. Ich wohnte in einem kleinen Zimmer. Ich musste jeden Tag mit dem Bus fahren. Ich wollte Deutsch lernen, aber ich hatte keine Zeit. Damals konnte ich nicht gut Deutsch sprechen. Heute ist das anders.",
+  "ar": "لما كنت طالب، كان عندي فلوس قليلة. كنت ساكن في أوضة صغيرة. كان لازم أروح كل يوم بالأتوبيس. كنت عايز أتعلم ألماني، بس مكنش عندي وقت. ساعتها مكنتش أقدر أتكلم ألماني كويس. النهاردة الحكاية اتغيرت.",
+  "notes": [
+   "als = لما (في الماضي).",
+   "wenig = قليل.",
+   "heute ist das anders = النهاردة ده اتغير."
+  ],
+  "audio": "de/a2/l01_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف في الماضي: ich ___ (sein) krank",
+   "answer": "war",
+   "hint": "sein → war"
+  },
+  {
+   "prompt": "صرّف في الماضي: ich ___ (haben) keine Zeit",
+   "answer": "hatte",
+   "hint": "haben → hatte"
+  },
+  {
+   "prompt": "اكتب بالألماني: مقدرتش أجي",
+   "answer": "Ich konnte nicht kommen",
+   "hint": "konnte + kommen"
+  },
+  {
+   "prompt": "اكتب بالألماني: كان لازم أشتغل",
+   "answer": "Ich musste arbeiten",
+   "hint": "musste + arbeiten"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الماضي من sein مع ich =",
+   "options": [
+    "war",
+    "warst",
+    "warum",
+    "warig"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«كان لازم أشتغل» =",
+   "options": [
+    "Ich musste arbeiten",
+    "Ich musste arbeitete",
+    "Ich musste arbeiten gearbeitet",
+    "Ich musste zu arbeiten"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l01_w03.mp3",
+   "options": [
+    "كان",
+    "كان عنده",
+    "كان لازم",
+    "كان يقدر"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "الماضي من haben مع er =",
+   "options": [
+    "hatte",
+    "hattest",
+    "hatten",
+    "habte"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: كنت في البيت امبارح",
+   "answer": "Ich war gestern zu Hause"
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich konnte nicht schlafen» معناها:",
+   "options": [
+    "مقدرتش أنام",
+    "منمتش",
+    "كنت عايز أنام",
+    "كان لازم أنام"
+   ],
+   "a": 0
+  }
+ ]
+}

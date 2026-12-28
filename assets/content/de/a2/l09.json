@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l09",
+ "level": "A2",
+ "num": 9,
+ "title": "المقارنة المتقدمة والصفة قبل الاسم",
+ "goal": "تقول «زي» و«أكتر من»، وتوصف الاسم: البيت الكبير.",
+ "explain": [
+  {
+   "title": "so ... wie = زي",
+   "body": "لو الحاجة زي بعضها:\nso + صفة + wie.\nEr ist so groß wie ich = هو زي طولي.\nDas Auto ist so teuer wie das andere = العربية زي التانية في السعر.\nالنفي: nicht so ... wie = مش زي.\nIch bin nicht so schnell wie du = أنا مش سريع زيك."
+  },
+  {
+   "title": "المقارنة",
+   "body": "الصفة + er + als = أكتر من.\ngrößer als، teurer als، schneller als.\nأحسن: gut → besser → am besten.\nكتير: viel → mehr → am meisten.\nIch habe mehr Zeit als du = عندي وقت أكتر منك."
+  },
+  {
+   "title": "الصفة قبل الاسم",
+   "body": "لو الصفة جت قبل الاسم بتاخد نهاية:\nمع der/die/das: der große Mann، die kleine Wohnung، das neue Auto.\nمع ein/eine: ein großer Mann، eine kleine Wohnung، ein neues Auto.\nخد بالك: النهاية بتتحدد حسب الجنس والحالة، وده بيتعلم بالتمرين أكتر من الحفظ."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "so ... wie",
+   "ar": "زي",
+   "ex_de": "Er ist so groß wie ich.",
+   "ex_ar": "هو زي طولي.",
+   "audio": "de/a2/l09_w01.mp3",
+   "ex_audio": "de/a2/l09_e01.mp3"
+  },
+  {
+   "de": "als",
+   "ar": "من (مقارنة)",
+   "ex_de": "Er ist größer als ich.",
+   "ex_ar": "هو أطول مني.",
+   "audio": "de/a2/l09_w02.mp3",
+   "ex_audio": "de/a2/l09_e02.mp3"
+  },
+  {
+   "de": "mehr",
+   "ar": "أكتر",
+   "ex_de": "Ich habe mehr Zeit.",
+   "ex_ar": "عندي وقت أكتر.",
+   "audio": "de/a2/l09_w03.mp3",
+   "ex_audio": "de/a2/l09_e03.mp3"
+  },
+  {
+   "de": "weniger",
+   "ar": "أقل",
+   "ex_de": "Ich habe weniger Geld.",
+   "ex_ar": "عندي فلوس أقل.",
+   "audio": "de/a2/l09_w04.mp3",
+   "ex_audio": "de/a2/l09_e04.mp3"
+  },
+  {
+   "de": "der große Mann",
+   "ar": "الراجل الطويل",
+   "ex_de": "Der große Mann ist mein Lehrer.",
+   "ex_ar": "الراجل الطويل ده مدرسي.",
+   "audio": "de/a2/l09_w05.mp3",
+   "ex_audio": "de/a2/l09_e05.mp3"
+  },
+  {
+   "de": "die kleine Wohnung",
+   "ar": "الشقة الصغيرة",
+   "ex_de": "Die kleine Wohnung ist billig.",
+   "ex_ar": "الشقة الصغيرة رخيصة.",
+   "audio": "de/a2/l09_w06.mp3",
+   "ex_audio": "de/a2/l09_e06.mp3"
+  },
+  {
+   "de": "das neue Auto",
+   "ar": "العربية الجديدة",
+   "ex_de": "Das neue Auto ist schnell.",
+   "ex_ar": "العربية الجديدة سريعة.",
+   "audio": "de/a2/l09_w07.mp3",
+   "ex_audio": "de/a2/l09_e07.mp3"
+  },
+  {
+   "de": "ein großer Mann",
+   "ar": "راجل طويل",
+   "ex_de": "Das ist ein großer Mann.",
+   "ex_ar": "ده راجل طويل.",
+   "audio": "de/a2/l09_w08.mp3",
+   "ex_audio": "de/a2/l09_e08.mp3"
+  },
+  {
+   "de": "eine kleine Wohnung",
+   "ar": "شقة صغيرة",
+   "ex_de": "Ich suche eine kleine Wohnung.",
+   "ex_ar": "بدور على شقة صغيرة.",
+   "audio": "de/a2/l09_w09.mp3",
+   "ex_audio": "de/a2/l09_e09.mp3"
+  },
+  {
+   "de": "am meisten",
+   "ar": "الأكتر",
+   "ex_de": "Er arbeitet am meisten.",
+   "ex_ar": "هو بيشتغل الأكتر.",
+   "audio": "de/a2/l09_w10.mp3",
+   "ex_audio": "de/a2/l09_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Er ist so groß wie ich.",
+   "ar": "هو زي طولي.",
+   "audio": "de/a2/l09_s01.mp3"
+  },
+  {
+   "de": "Er ist größer als ich.",
+   "ar": "هو أطول مني.",
+   "audio": "de/a2/l09_s02.mp3"
+  },
+  {
+   "de": "Ich habe mehr Zeit als du.",
+   "ar": "عندي وقت أكتر منك.",
+   "audio": "de/a2/l09_s03.mp3"
+  },
+  {
+   "de": "Der große Mann ist mein Lehrer.",
+   "ar": "الراجل الطويل ده مدرسي.",
+   "audio": "de/a2/l09_s04.mp3"
+  },
+  {
+   "de": "Ich suche eine kleine Wohnung.",
+   "ar": "بدور على شقة صغيرة.",
+   "audio": "de/a2/l09_s05.mp3"
+  },
+  {
+   "de": "Das neue Auto ist schnell.",
+   "ar": "العربية الجديدة سريعة.",
+   "audio": "de/a2/l09_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Zwei Brüder",
+  "de": "Ich habe zwei Brüder. Der ältere Bruder ist so groß wie ich, aber er ist stärker. Der jüngere Bruder ist kleiner als ich. Er hat mehr Zeit als wir, weil er noch Student ist. Wir wohnen in einer kleinen Wohnung und wir fahren ein altes Auto.",
+  "ar": "عندي أخوين. الأخ الكبير زي طولي، بس أقوى مني. الأخ الصغير أقصر مني. عنده وقت أكتر مننا عشان لسه طالب. إحنا ساكنين في شقة صغيرة وبنركب عربية قديمة.",
+  "notes": [
+   "stark = قوي.",
+   "jünger = أصغر (في السن).",
+   "noch = لسه."
+  ],
+  "audio": "de/a2/l09_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Er ist so groß ___ ich.",
+   "answer": "wie",
+   "hint": "so ... wie"
+  },
+  {
+   "prompt": "كمّل: Er ist größer ___ ich.",
+   "answer": "als",
+   "hint": "المقارنة بـ als"
+  },
+  {
+   "prompt": "اكتب بالألماني: عندي وقت أكتر منك",
+   "answer": "Ich habe mehr Zeit als du",
+   "hint": "mehr ... als"
+  },
+  {
+   "prompt": "اكتب بالألماني: الشقة الصغيرة رخيصة",
+   "answer": "Die kleine Wohnung ist billig",
+   "hint": "الصفة + e قبل المؤنث"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«زي طولي» =",
+   "options": [
+    "so groß wie ich",
+    "größer als ich",
+    "so groß als ich",
+    "groß wie ich"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الصفة قبل الاسم المؤنث مع die =",
+   "options": [
+    "die klein Wohnung",
+    "die kleine Wohnung",
+    "die kleinen Wohnung",
+    "die kleiner Wohnung"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l09_w04.mp3",
+   "options": [
+    "زي",
+    "من (مقارنة)",
+    "أكتر",
+    "أقل"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«أكتر» =",
+   "options": [
+    "mehr",
+    "weniger",
+    "viel",
+    "am meisten"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: هو أطول مني",
+   "answer": "Er ist größer als ich"
+  },
+  {
+   "type": "mcq",
+   "q": "«ein großer Mann» معناها:",
+   "options": [
+    "الراجل الطويل",
+    "راجل طويل",
+    "راجل قصير",
+    "الراجل القصير"
+   ],
+   "a": 1
+  }
+ ]
+}

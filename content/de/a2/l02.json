@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l02",
+ "level": "A2",
+ "num": 2,
+ "title": "الماضي البسيط للأفعال العادية",
+ "goal": "تحكي حكاية في الماضي: عملت، سكنت، اشتغلت.",
+ "explain": [
+  {
+   "title": "القاعدة",
+   "body": "بنحط te بين الفعل والنهاية:\nmachen → machte (عملت).\nwohnen → wohnte (سكنت).\nspielen → spielte (لعبت).\nich machte، du machtest، er machte، wir machten، ihr machtet، sie machten."
+  },
+  {
+   "title": "أفعال جذرها بينتهي بـ t أو d",
+   "body": "بنزود e قبل te عشان النطق:\narbeiten → arbeitete (اشتغلت).\nwarten → wartete (استنيت).\nreden → redete (اتكلمت).\nich arbeitete، du arbeitetest، er arbeitete."
+  },
+  {
+   "title": "الشواذ",
+   "body": "الأفعال الشاذة بتغير جذرها:\ngehen → ging.\nkommen → kam.\nsehen → sah.\nfahren → fuhr.\nsprechen → sprach.\nIch ging nach Hause = رحت البيت.\nEr kam spät = هو جه متأخر."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "machte",
+   "ar": "عمل",
+   "ex_de": "Ich machte die Hausaufgaben.",
+   "ex_ar": "عملت الواجب.",
+   "audio": "de/a2/l02_w01.mp3",
+   "ex_audio": "de/a2/l02_e01.mp3"
+  },
+  {
+   "de": "wohnte",
+   "ar": "سكن",
+   "ex_de": "Er wohnte in Berlin.",
+   "ex_ar": "هو سكن في برلين.",
+   "audio": "de/a2/l02_w02.mp3",
+   "ex_audio": "de/a2/l02_e02.mp3"
+  },
+  {
+   "de": "arbeitete",
+   "ar": "اشتغل",
+   "ex_de": "Sie arbeitete in einer Firma.",
+   "ex_ar": "هي اشتغلت في شركة.",
+   "audio": "de/a2/l02_w03.mp3",
+   "ex_audio": "de/a2/l02_e03.mp3"
+  },
+  {
+   "de": "wartete",
+   "ar": "استنى",
+   "ex_de": "Ich wartete eine Stunde.",
+   "ex_ar": "استنيت ساعة.",
+   "audio": "de/a2/l02_w04.mp3",
+   "ex_audio": "de/a2/l02_e04.mp3"
+  },
+  {
+   "de": "ging",
+   "ar": "راح",
+   "ex_de": "Ich ging nach Hause.",
+   "ex_ar": "رحت البيت.",
+   "audio": "de/a2/l02_w05.mp3",
+   "ex_audio": "de/a2/l02_e05.mp3"
+  },
+  {
+   "de": "kam",
+   "ar": "جه",
+   "ex_de": "Er kam um acht Uhr.",
+   "ex_ar": "هو جه الساعة تمانية.",
+   "audio": "de/a2/l02_w06.mp3",
+   "ex_audio": "de/a2/l02_e06.mp3"
+  },
+  {
+   "de": "sah",
+   "ar": "شاف",
+   "ex_de": "Ich sah einen Film.",
+   "ex_ar": "شفت فيلم.",
+   "audio": "de/a2/l02_w07.mp3",
+   "ex_audio": "de/a2/l02_e07.mp3"
+  },
+  {
+   "de": "fuhr",
+   "ar": "سافر / ركب",
+   "ex_de": "Wir fuhren nach Berlin.",
+   "ex_ar": "سافرنا برلين.",
+   "audio": "de/a2/l02_w08.mp3",
+   "ex_audio": "de/a2/l02_e08.mp3"
+  },
+  {
+   "de": "sprach",
+   "ar": "اتكلم",
+   "ex_de": "Er sprach mit dem Lehrer.",
+   "ex_ar": "هو اتكلم مع المدرس.",
+   "audio": "de/a2/l02_w09.mp3",
+   "ex_audio": "de/a2/l02_e09.mp3"
+  },
+  {
+   "de": "die Geschichte",
+   "ar": "الحكاية",
+   "ex_de": "Die Geschichte ist schön.",
+   "ex_ar": "الحكاية حلوة.",
+   "audio": "de/a2/l02_w10.mp3",
+   "ex_audio": "de/a2/l02_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich machte die Hausaufgaben und ging nach Hause.",
+   "ar": "عملت الواجب ورحت البيت.",
+   "audio": "de/a2/l02_s01.mp3"
+  },
+  {
+   "de": "Er wohnte drei Jahre in Berlin.",
+   "ar": "هو سكن تلات سنين في برلين.",
+   "audio": "de/a2/l02_s02.mp3"
+  },
+  {
+   "de": "Sie arbeitete in einer Firma.",
+   "ar": "هي اشتغلت في شركة.",
+   "audio": "de/a2/l02_s03.mp3"
+  },
+  {
+   "de": "Wir fuhren mit dem Zug nach Berlin.",
+   "ar": "سافرنا بالقطر برلين.",
+   "audio": "de/a2/l02_s04.mp3"
+  },
+  {
+   "de": "Ich wartete eine Stunde auf den Bus.",
+   "ar": "استنيت الأتوبيس ساعة.",
+   "audio": "de/a2/l02_s05.mp3"
+  },
+  {
+   "de": "Er sprach mit dem Lehrer.",
+   "ar": "هو اتكلم مع المدرس.",
+   "audio": "de/a2/l02_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Der letzte Urlaub",
+  "de": "Letztes Jahr fuhr ich mit meiner Familie nach Alexandrien. Wir wohnten in einem kleinen Hotel. Am ersten Tag gingen wir ans Meer. Ich machte viele Fotos und die Kinder spielten am Strand. Am Abend aßen wir im Restaurant. Wir hatten eine schöne Zeit.",
+  "ar": "السنة اللي فاتت سافرت مع أهلي الإسكندرية. سكنّا في فندق صغير. أول يوم روحنا البحر. عملت صور كتير والعيال لعبوا على البحر. بالليل أكلنا في مطعم. قعدنا وقت حلو.",
+  "notes": [
+   "letztes Jahr = السنة اللي فاتت.",
+   "der Strand = الشط.",
+   "eine schöne Zeit haben = يقعد وقت حلو."
+  ],
+  "audio": "de/a2/l02_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "الماضي من machen مع ich =",
+   "answer": "machte",
+   "hint": "mach + te"
+  },
+  {
+   "prompt": "الماضي من arbeiten مع ich =",
+   "answer": "arbeitete",
+   "hint": "بنزود e"
+  },
+  {
+   "prompt": "اكتب بالألماني: رحت البيت",
+   "answer": "Ich ging nach Hause",
+   "hint": "gehen → ging"
+  },
+  {
+   "prompt": "اكتب بالألماني: سافرنا برلين",
+   "answer": "Wir fuhren nach Berlin",
+   "hint": "fahren → fuhren"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الماضي من wohnen مع er =",
+   "options": [
+    "wohnte",
+    "wohnet",
+    "wohnte er",
+    "gewohnt"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الماضي من arbeiten مع ich =",
+   "options": [
+    "arbeitete",
+    "arbeitte",
+    "gearbeitet",
+    "arbeitet"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l02_w06.mp3",
+   "options": [
+    "سكن",
+    "اشتغل",
+    "جه",
+    "عمل"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«رحت البيت» في الماضي =",
+   "options": [
+    "Ich ging nach Hause",
+    "Ich gehte nach Hause",
+    "Ich habe gehen nach Hause",
+    "Ich ging zu Hause"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: شفت فيلم",
+   "answer": "Ich sah einen Film"
+  },
+  {
+   "type": "mcq",
+   "q": "أفعال جذرها بينتهي بـ t بنزود إيه قبل te؟",
+   "options": [
+    "e",
+    "a",
+    "s",
+    "مفيش حاجة"
+   ],
+   "a": 0
+  }
+ ]
+}

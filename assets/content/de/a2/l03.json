@@ -1,0 +1,231 @@
+{
+ "id": "de-a2-l03",
+ "level": "A2",
+ "num": 3,
+ "title": "الجمل الشرطية: wenn",
+ "goal": "تقول «لو» و«لما»: لو عندي وقت، هاجي.",
+ "explain": [
+  {
+   "title": "wenn = لو / لما",
+   "body": "wenn بتربط شرط أو وقت، والفعل بيروح آخر الجملة.\nWenn ich Zeit habe, komme ich = لو عندي وقت، هاجي.\nIch komme, wenn ich Zeit habe = هاجي لو عندي وقت.\nخد بالك: في الجملة التانية الفعل بييجي على طول بعد الفاصلة."
+  },
+  {
+   "title": "ترتيب الجملة",
+   "body": "لو wenn جت الأول: wenn + فاعل + فعل (آخر)، وبعدين فاصلة، وبعدها الفعل، وبعدها الفاعل.\nWenn es regnet, bleibe ich zu Hause = لو الدنيا بتمطر، هفضل في البيت.\nWenn du willst, können wir gehen = لو عايز، نقدر نمشي."
+  },
+  {
+   "title": "wenn ولا als؟",
+   "body": "wenn = لو (شرط) أو كل مرة (متكرر).\nWenn ich nach Berlin fahre, besuche ich dich = لما أسافر برلين، هزورك.\nals = مرة واحدة في الماضي.\nAls ich klein war, wohnte ich in Gizeh = لما كنت صغير، كنت ساكن في الجيزة."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "wenn",
+   "ar": "لو / لما",
+   "ex_de": "Wenn ich Zeit habe, komme ich.",
+   "ex_ar": "لو عندي وقت، هاجي.",
+   "audio": "de/a2/l03_w01.mp3",
+   "ex_audio": "de/a2/l03_e01.mp3"
+  },
+  {
+   "de": "als",
+   "ar": "لما (في الماضي مرة واحدة)",
+   "ex_de": "Als ich klein war, wohnte ich in Gizeh.",
+   "ex_ar": "لما كنت صغير، كنت ساكن في الجيزة.",
+   "audio": "de/a2/l03_w02.mp3",
+   "ex_audio": "de/a2/l03_e02.mp3"
+  },
+  {
+   "de": "regnen",
+   "ar": "تمطر",
+   "ex_de": "Es regnet heute.",
+   "ex_ar": "النهاردة بتمطر.",
+   "audio": "de/a2/l03_w03.mp3",
+   "ex_audio": "de/a2/l03_e03.mp3"
+  },
+  {
+   "de": "das Wetter",
+   "ar": "الجو",
+   "ex_de": "Das Wetter ist schön.",
+   "ex_ar": "الجو حلو.",
+   "audio": "de/a2/l03_w04.mp3",
+   "ex_audio": "de/a2/l03_e04.mp3"
+  },
+  {
+   "de": "bleiben",
+   "ar": "يفضل",
+   "ex_de": "Ich bleibe zu Hause.",
+   "ex_ar": "هفضل في البيت.",
+   "audio": "de/a2/l03_w05.mp3",
+   "ex_audio": "de/a2/l03_e05.mp3"
+  },
+  {
+   "de": "besuchen",
+   "ar": "يزور",
+   "ex_de": "Ich besuche dich morgen.",
+   "ex_ar": "هزورك بكرة.",
+   "audio": "de/a2/l03_w06.mp3",
+   "ex_audio": "de/a2/l03_e06.mp3"
+  },
+  {
+   "de": "vielleicht",
+   "ar": "يمكن",
+   "ex_de": "Vielleicht komme ich später.",
+   "ex_ar": "يمكن أجي بعدين.",
+   "audio": "de/a2/l03_w07.mp3",
+   "ex_audio": "de/a2/l03_e07.mp3"
+  },
+  {
+   "de": "leider",
+   "ar": "للأسف",
+   "ex_de": "Leider habe ich keine Zeit.",
+   "ex_ar": "للأسف مفيش عندي وقت.",
+   "audio": "de/a2/l03_w08.mp3",
+   "ex_audio": "de/a2/l03_e08.mp3"
+  },
+  {
+   "de": "frei",
+   "ar": "فاضي",
+   "ex_de": "Bist du heute frei?",
+   "ex_ar": "أنت فاضي النهاردة؟",
+   "audio": "de/a2/l03_w09.mp3",
+   "ex_audio": "de/a2/l03_e09.mp3"
+  },
+  {
+   "de": "die Zeit",
+   "ar": "الوقت",
+   "ex_de": "Ich habe keine Zeit.",
+   "ex_ar": "مفيش عندي وقت.",
+   "audio": "de/a2/l03_w10.mp3",
+   "ex_audio": "de/a2/l03_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Wenn ich Zeit habe, komme ich.",
+   "ar": "لو عندي وقت، هاجي.",
+   "audio": "de/a2/l03_s01.mp3"
+  },
+  {
+   "de": "Wenn es regnet, bleibe ich zu Hause.",
+   "ar": "لو الدنيا بتمطر، هفضل في البيت.",
+   "audio": "de/a2/l03_s02.mp3"
+  },
+  {
+   "de": "Ich besuche dich, wenn ich in Berlin bin.",
+   "ar": "هزورك لما أكون في برلين.",
+   "audio": "de/a2/l03_s03.mp3"
+  },
+  {
+   "de": "Wenn du willst, können wir zusammen lernen.",
+   "ar": "لو عايز، نقدر نذاكر مع بعض.",
+   "audio": "de/a2/l03_s04.mp3"
+  },
+  {
+   "de": "Als ich klein war, wohnte ich in Gizeh.",
+   "ar": "لما كنت صغير، كنت ساكن في الجيزة.",
+   "audio": "de/a2/l03_s05.mp3"
+  },
+  {
+   "de": "Leider kann ich nicht kommen, wenn ich arbeiten muss.",
+   "ar": "للأسف مش هقدر أجي لو لازم أشتغل.",
+   "audio": "de/a2/l03_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Pläne für das Wochenende",
+  "de": "Am Wochenende habe ich Zeit. Wenn das Wetter gut ist, fahren wir ans Meer. Wenn es regnet, bleiben wir zu Hause und sehen einen Film. Meine Frau will kochen. Wenn sie kocht, kaufe ich vorher ein. Als ich letztes Jahr am Meer war, war das Wetter perfekt.",
+  "ar": "الويك إند عندي وقت. لو الجو حلو، هنروح البحر. لو الدنيا بتمطر، هنفضل في البيت ونتفرج على فيلم. مراتي عايزة تطبخ. لو طبخت، هشتري أنا قبلها. لما كنت على البحر السنة اللي فاتت، الجو كان مثالي.",
+  "notes": [
+   "vorher = قبلها.",
+   "kochen = يطبخ.",
+   "perfekt = مثالي."
+  ],
+  "audio": "de/a2/l03_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: ___ ich Zeit habe, komme ich.",
+   "answer": "Wenn",
+   "hint": "لو"
+  },
+  {
+   "prompt": "كمّل: ___ ich klein war, wohnte ich in Gizeh.",
+   "answer": "Als",
+   "hint": "لما في الماضي"
+  },
+  {
+   "prompt": "اكتب بالألماني: لو الدنيا بتمطر، هفضل في البيت",
+   "answer": "Wenn es regnet, bleibe ich zu Hause",
+   "hint": "الفعل في الآخر بعد wenn"
+  },
+  {
+   "prompt": "اكتب بالألماني: لو عندي وقت، هاجي",
+   "answer": "Wenn ich Zeit habe, komme ich",
+   "hint": "habe في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "بعد wenn الفعل بيقعد فين؟",
+   "options": [
+    "آخر الجملة",
+    "أول الجملة",
+    "تاني كلمة",
+    "قبل الفاعل"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الجملة الصح:",
+   "options": [
+    "Wenn ich Zeit habe, komme ich",
+    "Wenn ich habe Zeit, komme ich",
+    "Wenn ich Zeit habe, ich komme",
+    "Wenn Zeit ich habe, komme ich"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a2/l03_w04.mp3",
+   "options": [
+    "تمطر",
+    "الجو",
+    "لو / لما",
+    "لما (في الماضي مرة واحدة)"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«لما كنت صغير» =",
+   "options": [
+    "Wenn ich klein war",
+    "Als ich klein war",
+    "Ob ich klein war",
+    "Dass ich klein war"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: لو عايز، نقدر نمشي",
+   "answer": "Wenn du willst, können wir gehen"
+  },
+  {
+   "type": "mcq",
+   "q": "«Es regnet» معناها:",
+   "options": [
+    "الدنيا بتمطر",
+    "الدنيا مشمسة",
+    "الدنيا بتتلج",
+    "الجو حر"
+   ],
+   "a": 0
+  }
+ ]
+}
