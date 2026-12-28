@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l07",
+ "level": "A1",
+ "num": 7,
+ "title": "المضارع البسيط",
+ "goal": "تحكي عن روتينك: بشتغل، بسكن، بذاكر كل يوم.",
+ "explain": [
+  {
+   "title": "القاعدة",
+   "body": "مع I / you / we / they: الفعل زي ما هو.\nI work in Cairo.\nThey live in Giza.\nمع he / she / it: بنزود s.\nHe works in Cairo.\nShe lives in Giza."
+  },
+  {
+   "title": "إضافة s",
+   "body": "الأغلبية: + s → works، lives.\nالأفعال اللي بتخلص بـ o, sh, ch, s, x: + es → goes، watches، finishes.\nالفعل اللي آخره y بعد حرف ساكن: y → ies → study → studies.\nشواذ: have → has."
+  },
+  {
+   "title": "إمتى نستخدمه",
+   "body": "للحاجات المتكررة: every day، usually، always، sometimes، never.\nI study English every day = بذاكر إنجليزي كل يوم.\nHe usually works late = هو عادة بيشتغل متأخر.\nمش بنستخدمه لحاجة بتحصل دلوقتي (لده فيه present continuous)."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "to work",
+   "ar": "يشتغل",
+   "ex_de": "I work in a company.",
+   "ex_ar": "بشتغل في شركة.",
+   "audio": "en/a1/l07_w01.mp3",
+   "ex_audio": "en/a1/l07_e01.mp3"
+  },
+  {
+   "de": "to study",
+   "ar": "يذاكر",
+   "ex_de": "She studies every day.",
+   "ex_ar": "هي بتذاكر كل يوم.",
+   "audio": "en/a1/l07_w02.mp3",
+   "ex_audio": "en/a1/l07_e02.mp3"
+  },
+  {
+   "de": "to go",
+   "ar": "يروح",
+   "ex_de": "He goes to work by bus.",
+   "ex_ar": "هو بيروح الشغل بالأتوبيس.",
+   "audio": "en/a1/l07_w03.mp3",
+   "ex_audio": "en/a1/l07_e03.mp3"
+  },
+  {
+   "de": "to watch",
+   "ar": "يتفرج",
+   "ex_de": "She watches TV at night.",
+   "ex_ar": "هي بتتفرج تلفزيون بالليل.",
+   "audio": "en/a1/l07_w04.mp3",
+   "ex_audio": "en/a1/l07_e04.mp3"
+  },
+  {
+   "de": "to finish",
+   "ar": "يخلص",
+   "ex_de": "He finishes at five.",
+   "ex_ar": "هو بيخلص الساعة خمسة.",
+   "audio": "en/a1/l07_w05.mp3",
+   "ex_audio": "en/a1/l07_e05.mp3"
+  },
+  {
+   "de": "to have",
+   "ar": "عنده",
+   "ex_de": "She has two children.",
+   "ex_ar": "عندها طفلين.",
+   "audio": "en/a1/l07_w06.mp3",
+   "ex_audio": "en/a1/l07_e06.mp3"
+  },
+  {
+   "de": "always",
+   "ar": "دايماً",
+   "ex_de": "I always drink coffee.",
+   "ex_ar": "بدايماً أشرب قهوة.",
+   "audio": "en/a1/l07_w07.mp3",
+   "ex_audio": "en/a1/l07_e07.mp3"
+  },
+  {
+   "de": "usually",
+   "ar": "عادة",
+   "ex_de": "I usually work late.",
+   "ex_ar": "عادة بشتغل متأخر.",
+   "audio": "en/a1/l07_w08.mp3",
+   "ex_audio": "en/a1/l07_e08.mp3"
+  },
+  {
+   "de": "sometimes",
+   "ar": "أحياناً",
+   "ex_de": "Sometimes I study at night.",
+   "ex_ar": "أحياناً بذاكر بالليل.",
+   "audio": "en/a1/l07_w09.mp3",
+   "ex_audio": "en/a1/l07_e09.mp3"
+  },
+  {
+   "de": "never",
+   "ar": "أبداً",
+   "ex_de": "I never smoke.",
+   "ex_ar": "أنا مش بدخن أبداً.",
+   "audio": "en/a1/l07_w10.mp3",
+   "ex_audio": "en/a1/l07_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "I work in a company in Cairo.",
+   "ar": "بشتغل في شركة في القاهرة.",
+   "audio": "en/a1/l07_s01.mp3"
+  },
+  {
+   "de": "She studies English every day.",
+   "ar": "هي بتذاكر إنجليزي كل يوم.",
+   "audio": "en/a1/l07_s02.mp3"
+  },
+  {
+   "de": "He goes to work by bus.",
+   "ar": "هو بيروح الشغل بالأتوبيس.",
+   "audio": "en/a1/l07_s03.mp3"
+  },
+  {
+   "de": "We usually eat at home.",
+   "ar": "إحنا عادة بناكل في البيت.",
+   "audio": "en/a1/l07_s04.mp3"
+  },
+  {
+   "de": "They never work on Friday.",
+   "ar": "هم مش بيشتغلوا يوم الجمعة أبداً.",
+   "audio": "en/a1/l07_s05.mp3"
+  },
+  {
+   "de": "My brother has two children.",
+   "ar": "أخويا عنده طفلين.",
+   "audio": "en/a1/l07_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "My routine",
+  "de": "I get up at six o'clock. I have breakfast and I go to work by bus. I work from eight to five. In the evening I study English for one hour. My wife works at a hospital. She usually comes home at seven.",
+  "ar": "بصحى الساعة ستة. بفطر وبروح الشغل بالأتوبيس. بشتغل من تمانية لخمسة. بالليل بذاكر إنجليزي لمدة ساعة. مراتي بتشتغل في مستشفى. عادة بتيجي البيت الساعة سبعة.",
+  "notes": [
+   "to get up = يصحى.",
+   "breakfast = الفطار.",
+   "to come home = ييجي البيت."
+  ],
+  "audio": "en/a1/l07_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: he ___ (work) in Cairo",
+   "answer": "works",
+   "hint": "he + s"
+  },
+  {
+   "prompt": "صرّف: she ___ (study) every day",
+   "answer": "studies",
+   "hint": "y → ies"
+  },
+  {
+   "prompt": "صرّف: he ___ (go) to work",
+   "answer": "goes",
+   "hint": "go + es"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: بذاكر كل يوم",
+   "answer": "I study every day",
+   "hint": "I study"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "she مع to study =",
+   "options": [
+    "study",
+    "studies",
+    "studys",
+    "studyes"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى never؟",
+   "options": [
+    "دايماً",
+    "أحياناً",
+    "أبداً",
+    "عادة"
+   ],
+   "a": 2
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "en/a1/l07_w03.mp3",
+   "options": [
+    "يتفرج",
+    "يروح",
+    "يشتغل",
+    "يذاكر"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "he مع to watch =",
+   "options": [
+    "watchs",
+    "watches",
+    "watch",
+    "watching"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالإنجليزي: هي بتشتغل في شركة",
+   "answer": "She works in a company"
+  },
+  {
+   "type": "mcq",
+   "q": "«عندها طفلين» =",
+   "options": [
+    "She has two children",
+    "She have two children",
+    "She is two children",
+    "She haves two children"
+   ],
+   "a": 0
+  }
+ ]
+}

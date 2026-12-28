@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l01",
+ "level": "A1",
+ "num": 1,
+ "title": "الحروف والنطق",
+ "goal": "تنطق أي كلمة إنجليزي من غير ما تكون شفتها قبل كده.",
+ "explain": [
+  {
+   "title": "الأبجدية",
+   "body": "الإنجليزي فيه ٢٦ حرف.\nالحروف المتحركة (vowels) خمسة: a، e، i، o، u — وهي اللي بتحدد نطق الكلمة.\nالباقي حروف ساكنة (consonants).\nخد بالك: نفس الحرف بيتنطق بشكل مختلف حسب الكلمة، فمش كل حاجة بقاعدة."
+  },
+  {
+   "title": "أهم قواعد النطق",
+   "body": "th = ث أو ذ (think، this).\nsh = ش (ship).\nch = تش (chair).\nph = ف (phone).\ngh في الآخر ساكنة غالبًا (night).\ne في آخر الكلمة كتير بتبقى ساكنة وتطوّل الحرف اللي قبلها (make).\nحرف الـ r في الإنجليزي الأمريكي بيتنطق، وفي البريطاني بيخف."
+  },
+  {
+   "title": "النبرة (stress)",
+   "body": "في كل كلمة إنجليزي مقطع واحد بيكون أقوى من الباقي: TEA-cher، com-PU-ter.\nلو نطقت النبرة غلط، الناس ممكن متفهمكش حتى لو الحروف صح.\nقاعدة سريعة: الأسماء اللي من مقطعين النبرة غالبًا على الأول، والأفعال غالبًا على التاني."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "the alphabet",
+   "ar": "الأبجدية",
+   "ex_de": "The English alphabet has 26 letters.",
+   "ex_ar": "الأبجدية الإنجليزية فيها ٢٦ حرف.",
+   "audio": "en/a1/l01_w01.mp3",
+   "ex_audio": "en/a1/l01_e01.mp3"
+  },
+  {
+   "de": "a letter",
+   "ar": "الحرف",
+   "ex_de": "The letter A is a vowel.",
+   "ex_ar": "حرف A حرف متحرك.",
+   "audio": "en/a1/l01_w02.mp3",
+   "ex_audio": "en/a1/l01_e02.mp3"
+  },
+  {
+   "de": "a word",
+   "ar": "الكلمة",
+   "ex_de": "I don't know this word.",
+   "ex_ar": "مش عارف الكلمة دي.",
+   "audio": "en/a1/l01_w03.mp3",
+   "ex_audio": "en/a1/l01_e03.mp3"
+  },
+  {
+   "de": "to speak",
+   "ar": "يتكلم",
+   "ex_de": "I speak a little English.",
+   "ex_ar": "بتكلم إنجليزي شوية.",
+   "audio": "en/a1/l01_w04.mp3",
+   "ex_audio": "en/a1/l01_e04.mp3"
+  },
+  {
+   "de": "to listen",
+   "ar": "يسمع",
+   "ex_de": "Listen and repeat.",
+   "ex_ar": "اسمع وكرر.",
+   "audio": "en/a1/l01_w05.mp3",
+   "ex_audio": "en/a1/l01_e05.mp3"
+  },
+  {
+   "de": "to write",
+   "ar": "يكتب",
+   "ex_de": "Write your name here.",
+   "ex_ar": "اكتب اسمك هنا.",
+   "audio": "en/a1/l01_w06.mp3",
+   "ex_audio": "en/a1/l01_e06.mp3"
+  },
+  {
+   "de": "to read",
+   "ar": "يقرا",
+   "ex_de": "I read every day.",
+   "ex_ar": "بقرا كل يوم.",
+   "audio": "en/a1/l01_w07.mp3",
+   "ex_audio": "en/a1/l01_e07.mp3"
+  },
+  {
+   "de": "correct",
+   "ar": "صح",
+   "ex_de": "That is correct.",
+   "ex_ar": "ده صح.",
+   "audio": "en/a1/l01_w08.mp3",
+   "ex_audio": "en/a1/l01_e08.mp3"
+  },
+  {
+   "de": "wrong",
+   "ar": "غلط",
+   "ex_de": "This answer is wrong.",
+   "ex_ar": "الإجابة دي غلط.",
+   "audio": "en/a1/l01_w09.mp3",
+   "ex_audio": "en/a1/l01_e09.mp3"
+  },
+  {
+   "de": "again",
+   "ar": "تاني",
+   "ex_de": "Say it again, please.",
+   "ex_ar": "قولها تاني لو سمحت.",
+   "audio": "en/a1/l01_w10.mp3",
+   "ex_audio": "en/a1/l01_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "How do you spell that?",
+   "ar": "بتتهجى دي إزاي؟",
+   "audio": "en/a1/l01_s01.mp3"
+  },
+  {
+   "de": "Can you say it again, please?",
+   "ar": "ممكن تقولها تاني لو سمحت؟",
+   "audio": "en/a1/l01_s02.mp3"
+  },
+  {
+   "de": "I don't understand this word.",
+   "ar": "أنا مش فاهم الكلمة دي.",
+   "audio": "en/a1/l01_s03.mp3"
+  },
+  {
+   "de": "How do you pronounce this?",
+   "ar": "بتتنطق دي إزاي؟",
+   "audio": "en/a1/l01_s04.mp3"
+  },
+  {
+   "de": "Please speak slowly.",
+   "ar": "اتكلم بالراحة لو سمحت.",
+   "audio": "en/a1/l01_s05.mp3"
+  },
+  {
+   "de": "The alphabet is important.",
+   "ar": "الأبجدية مهمة.",
+   "audio": "en/a1/l01_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "My first day",
+  "de": "Hello! My name is Ahmed. I am learning English. The alphabet is important. I listen, I speak, and I write. English is not easy, but it is fun.",
+  "ar": "أهلاً! اسمي أحمد. أنا بتعلم إنجليزي. الأبجدية مهمة. أنا بسمع، بتكلم، وبكتب. الإنجليزي مش سهل، بس ممتع.",
+  "notes": [
+   "fun = ممتع.",
+   "not easy = مش سهل.",
+   "but = بس / لكن."
+  ],
+  "audio": "en/a1/l01_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالإنجليزي: كتاب",
+   "answer": "book",
+   "hint": "b-o-o-k"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: مدرسة",
+   "answer": "school",
+   "hint": "s-c-h-o-o-l"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: اسم",
+   "answer": "name",
+   "hint": "n-a-m-e"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: أنا",
+   "answer": "I",
+   "hint": "حرف واحد كبير"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إزاي بننطق sh؟",
+   "options": [
+    "س",
+    "ش",
+    "خ",
+    "تش"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى the word؟",
+   "options": [
+    "الحرف",
+    "الكلمة",
+    "اللغة",
+    "الجملة"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "en/a1/l01_w05.mp3",
+   "options": [
+    "الأبجدية",
+    "الحرف",
+    "الكلمة",
+    "يسمع"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«بتتهجى دي إزاي؟» =",
+   "options": [
+    "How do you spell that?",
+    "How do you say that?",
+    "What is that?",
+    "Where is that?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالإنجليزي: أنا أسمع",
+   "answer": "I listen"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى wrong؟",
+   "options": [
+    "صح",
+    "غلط",
+    "كبير",
+    "جديد"
+   ],
+   "a": 1
+  }
+ ]
+}

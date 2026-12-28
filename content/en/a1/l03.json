@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l03",
+ "level": "A1",
+ "num": 3,
+ "title": "الأرقام من ٠ لـ٢٠",
+ "goal": "تعد لحد ٢٠ وتقول سنك ورقم تليفونك.",
+ "explain": [
+  {
+   "title": "من ٠ لـ١٢",
+   "body": "0 zero، 1 one، 2 two، 3 three، 4 four، 5 five، 6 six، 7 seven، 8 eight، 9 nine، 10 ten، 11 eleven، 12 twelve.\nالأرقام دي لازم تكون أوتوماتيك."
+  },
+  {
+   "title": "من ١٣ لـ١٩",
+   "body": "القاعدة: الرقم + teen.\n13 thirteen، 14 fourteen، 15 fifteen، 16 sixteen، 17 seventeen، 18 eighteen، 19 nineteen.\nخد بالك: thirteen مش threeteen، و fifteen مش fiveteen."
+  },
+  {
+   "title": "٢٠ وطريقة العد",
+   "body": "20 twenty.\n21 = twenty-one، 22 = twenty-two.\nفي الإنجليزي الوحدة بتيجي بعد العشرة (عكس الألماني)، وبينهم شرطة.\n100 = one hundred."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "zero",
+   "ar": "صفر",
+   "ex_de": "My number starts with zero.",
+   "ex_ar": "رقمي بيبدأ بصفر.",
+   "audio": "en/a1/l03_w01.mp3",
+   "ex_audio": "en/a1/l03_e01.mp3"
+  },
+  {
+   "de": "one",
+   "ar": "واحد",
+   "ex_de": "I have one brother.",
+   "ex_ar": "عندي أخ واحد.",
+   "audio": "en/a1/l03_w02.mp3",
+   "ex_audio": "en/a1/l03_e02.mp3"
+  },
+  {
+   "de": "two",
+   "ar": "اتنين",
+   "ex_de": "I have two sisters.",
+   "ex_ar": "عندي أختين.",
+   "audio": "en/a1/l03_w03.mp3",
+   "ex_audio": "en/a1/l03_e03.mp3"
+  },
+  {
+   "de": "three",
+   "ar": "تلاتة",
+   "ex_de": "I work three days a week.",
+   "ex_ar": "بشتغل تلات أيام في الأسبوع.",
+   "audio": "en/a1/l03_w04.mp3",
+   "ex_audio": "en/a1/l03_e04.mp3"
+  },
+  {
+   "de": "five",
+   "ar": "خمسة",
+   "ex_de": "The course is five weeks.",
+   "ex_ar": "الكورس خمس أسابيع.",
+   "audio": "en/a1/l03_w05.mp3",
+   "ex_audio": "en/a1/l03_e05.mp3"
+  },
+  {
+   "de": "ten",
+   "ar": "عشرة",
+   "ex_de": "It costs ten dollars.",
+   "ex_ar": "بيكلف عشرة دولار.",
+   "audio": "en/a1/l03_w06.mp3",
+   "ex_audio": "en/a1/l03_e06.mp3"
+  },
+  {
+   "de": "twelve",
+   "ar": "اتناشر",
+   "ex_de": "There are twelve months.",
+   "ex_ar": "فيه اتناشر شهر.",
+   "audio": "en/a1/l03_w07.mp3",
+   "ex_audio": "en/a1/l03_e07.mp3"
+  },
+  {
+   "de": "fifteen",
+   "ar": "خمستاشر",
+   "ex_de": "I am fifteen minutes away.",
+   "ex_ar": "أنا بعيد بخمستاشر دقيقة.",
+   "audio": "en/a1/l03_w08.mp3",
+   "ex_audio": "en/a1/l03_e08.mp3"
+  },
+  {
+   "de": "twenty",
+   "ar": "عشرين",
+   "ex_de": "I am twenty years old.",
+   "ex_ar": "عندي عشرين سنة.",
+   "audio": "en/a1/l03_w09.mp3",
+   "ex_audio": "en/a1/l03_e09.mp3"
+  },
+  {
+   "de": "a number",
+   "ar": "الرقم",
+   "ex_de": "What is your number?",
+   "ex_ar": "رقمك كام؟",
+   "audio": "en/a1/l03_w10.mp3",
+   "ex_audio": "en/a1/l03_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "I am thirty-five years old.",
+   "ar": "عندي خمسة وتلاتين سنة.",
+   "audio": "en/a1/l03_s01.mp3"
+  },
+  {
+   "de": "My number is zero one one two.",
+   "ar": "رقمي صفر واحد واحد اتنين.",
+   "audio": "en/a1/l03_s02.mp3"
+  },
+  {
+   "de": "How many books do you have?",
+   "ar": "عندك كام كتاب؟",
+   "audio": "en/a1/l03_s03.mp3"
+  },
+  {
+   "de": "It costs twelve dollars.",
+   "ar": "بيكلف اتناشر دولار.",
+   "audio": "en/a1/l03_s04.mp3"
+  },
+  {
+   "de": "I have two children.",
+   "ar": "عندي طفلين.",
+   "audio": "en/a1/l03_s05.mp3"
+  },
+  {
+   "de": "We are four people.",
+   "ar": "إحنا أربع أشخاص.",
+   "audio": "en/a1/l03_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "My family",
+  "de": "My name is Ahmed. I am thirty-five years old. I have two children: one son and one daughter. My son is seven and my daughter is four. We are four people in my family. My phone number is zero one one two three.",
+  "ar": "اسمي أحمد. عندي خمسة وتلاتين سنة. عندي طفلين: ابن وبنت. ابني عنده سبع سنين وبنتي أربعة. إحنا أربعة في عيلتي. رقم تليفوني صفر واحد واحد اتنين تلاتة.",
+  "notes": [
+   "children = عيال.",
+   "son = ابن.",
+   "daughter = بنت."
+  ],
+  "audio": "en/a1/l03_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب الرقم ٧ بالإنجليزي",
+   "answer": "seven",
+   "hint": "s-e-v-e-n"
+  },
+  {
+   "prompt": "اكتب الرقم ١٥ بالإنجليزي",
+   "answer": "fifteen",
+   "hint": "fif + teen"
+  },
+  {
+   "prompt": "اكتب الرقم ٢١ بالإنجليزي",
+   "answer": "twenty-one",
+   "hint": "twenty + one"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: عندي ٣٠ سنة (٣٠ = thirty)",
+   "answer": "I am thirty years old",
+   "hint": "I am ... years old"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه ١٤ بالإنجليزي؟",
+   "options": [
+    "forty",
+    "fourteen",
+    "fourty",
+    "four"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه ٢١ بالإنجليزي؟",
+   "options": [
+    "twenty-one",
+    "one-twenty",
+    "twelve-one",
+    "twenty-first"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الرقم اللي سمعته إيه؟",
+   "audio": "en/a1/l03_w07.mp3",
+   "options": [
+    "اتنين",
+    "اتناشر",
+    "صفر",
+    "واحد"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى a number؟",
+   "options": [
+    "الوقت",
+    "الرقم",
+    "السنة",
+    "السعر"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب الرقم ١٩ بالإنجليزي",
+   "answer": "nineteen"
+  },
+  {
+   "type": "mcq",
+   "q": "عندي ٣٥ سنة بالإنجليزي =",
+   "options": [
+    "I am thirty-five years old",
+    "I have thirty-five years",
+    "I am thirty-five years",
+    "I have thirty-five old"
+   ],
+   "a": 0
+  }
+ ]
+}

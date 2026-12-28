@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l04",
+ "level": "A1",
+ "num": 4,
+ "title": "الأسعار والأرقام الكبيرة",
+ "goal": "تسأل عن السعر وتفهم الأرقام لحد ١٠٠٠ في السوق.",
+ "explain": [
+  {
+   "title": "العشرات",
+   "body": "30 thirty، 40 forty، 50 fifty، 60 sixty، 70 seventy، 80 eighty، 90 ninety، 100 a hundred.\nخد بالك: forty مش fourty، و fifty مش fivety."
+  },
+  {
+   "title": "الأرقام الكبيرة",
+   "body": "100 = one hundred.\n250 = two hundred and fifty.\n1000 = a thousand.\nفي الإنجليزي الأمريكي ممكن تسيب and: two hundred fifty."
+  },
+  {
+   "title": "السعر",
+   "body": "How much is this? = ده بكام؟\nHow much does it cost? = بيكلف كام؟\nIt costs five dollars = بخمسة دولار.\nThat is too expensive = ده غالي أوي.\nDo you have something cheaper? = عندك حاجة أرخص؟\nCan I pay by card? = ممكن أدفع بالكارت؟"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "to cost",
+   "ar": "يكلف",
+   "ex_de": "How much does it cost?",
+   "ex_ar": "بيكلف كام؟",
+   "audio": "en/a1/l04_w01.mp3",
+   "ex_audio": "en/a1/l04_e01.mp3"
+  },
+  {
+   "de": "money",
+   "ar": "الفلوس",
+   "ex_de": "I don't have much money.",
+   "ex_ar": "معنديش فلوس كتير.",
+   "audio": "en/a1/l04_w02.mp3",
+   "ex_audio": "en/a1/l04_e02.mp3"
+  },
+  {
+   "de": "expensive",
+   "ar": "غالي",
+   "ex_de": "That is too expensive.",
+   "ex_ar": "ده غالي أوي.",
+   "audio": "en/a1/l04_w03.mp3",
+   "ex_audio": "en/a1/l04_e03.mp3"
+  },
+  {
+   "de": "cheap",
+   "ar": "رخيص",
+   "ex_de": "This one is cheap.",
+   "ex_ar": "ده رخيص.",
+   "audio": "en/a1/l04_w04.mp3",
+   "ex_audio": "en/a1/l04_e04.mp3"
+  },
+  {
+   "de": "a price",
+   "ar": "السعر",
+   "ex_de": "What is the price?",
+   "ex_ar": "السعر كام؟",
+   "audio": "en/a1/l04_w05.mp3",
+   "ex_audio": "en/a1/l04_e05.mp3"
+  },
+  {
+   "de": "to pay",
+   "ar": "يدفع",
+   "ex_de": "I want to pay by card.",
+   "ex_ar": "عايز أدفع بالكارت.",
+   "audio": "en/a1/l04_w06.mp3",
+   "ex_audio": "en/a1/l04_e06.mp3"
+  },
+  {
+   "de": "cash",
+   "ar": "كاش",
+   "ex_de": "I pay in cash.",
+   "ex_ar": "بدفع كاش.",
+   "audio": "en/a1/l04_w07.mp3",
+   "ex_audio": "en/a1/l04_e07.mp3"
+  },
+  {
+   "de": "a receipt",
+   "ar": "الإيصال",
+   "ex_de": "Can I have a receipt?",
+   "ex_ar": "ممكن الإيصال؟",
+   "audio": "en/a1/l04_w08.mp3",
+   "ex_audio": "en/a1/l04_e08.mp3"
+  },
+  {
+   "de": "the total",
+   "ar": "الإجمالي",
+   "ex_de": "The total is twenty dollars.",
+   "ex_ar": "الإجمالي عشرين دولار.",
+   "audio": "en/a1/l04_w09.mp3",
+   "ex_audio": "en/a1/l04_e09.mp3"
+  },
+  {
+   "de": "a discount",
+   "ar": "الخصم",
+   "ex_de": "Is there a discount?",
+   "ex_ar": "فيه خصم؟",
+   "audio": "en/a1/l04_w10.mp3",
+   "ex_audio": "en/a1/l04_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "How much is this, please?",
+   "ar": "ده بكام لو سمحت؟",
+   "audio": "en/a1/l04_s01.mp3"
+  },
+  {
+   "de": "It costs twenty-four dollars fifty.",
+   "ar": "بـ ٢٤ دولار وخمسين.",
+   "audio": "en/a1/l04_s02.mp3"
+  },
+  {
+   "de": "That is too expensive for me.",
+   "ar": "ده غالي عليّا.",
+   "audio": "en/a1/l04_s03.mp3"
+  },
+  {
+   "de": "Do you have something cheaper?",
+   "ar": "عندك حاجة أرخص؟",
+   "audio": "en/a1/l04_s04.mp3"
+  },
+  {
+   "de": "Can I pay by card?",
+   "ar": "ممكن أدفع بالكارت؟",
+   "audio": "en/a1/l04_s05.mp3"
+  },
+  {
+   "de": "Can I have a receipt, please?",
+   "ar": "ممكن الإيصال لو سمحت؟",
+   "audio": "en/a1/l04_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "At the market",
+  "de": "At the market, one kilo of tomatoes costs three dollars. One kilo of potatoes costs two dollars fifty. I buy tomatoes, potatoes and bread. The total is nine dollars. I pay in cash and I ask for a receipt.",
+  "ar": "في السوق كيلو الطماطم بتلات دولار. كيلو البطاطس بـ ٢ دولار وخمسين. بشتري طماطم وبطاطس وعيش. الإجمالي تسعة دولار. بدفع كاش وبطلب إيصال.",
+  "notes": [
+   "a kilo = كيلو.",
+   "potatoes = بطاطس.",
+   "to buy = يشتري."
+  ],
+  "audio": "en/a1/l04_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالإنجليزي: ٤٥",
+   "answer": "forty-five",
+   "hint": "forty + five"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: ٩٩",
+   "answer": "ninety-nine",
+   "hint": "ninety + nine"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: ده بكام؟",
+   "answer": "How much is this",
+   "hint": "How much is this?"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: ده غالي أوي",
+   "answer": "That is too expensive",
+   "hint": "too expensive"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه ٧٠ بالإنجليزي؟",
+   "options": [
+    "seventy",
+    "seveny",
+    "seventeen",
+    "seventy-ty"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى expensive؟",
+   "options": [
+    "رخيص",
+    "غالي",
+    "كبير",
+    "جديد"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "السعر اللي سمعته كام؟",
+   "audio": "en/a1/l04_w02.mp3",
+   "options": [
+    "الفلوس",
+    "يكلف",
+    "غالي",
+    "رخيص"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«عايز أدفع» =",
+   "options": [
+    "I want to pay",
+    "I want to buy",
+    "I want to eat",
+    "I want to go"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالإنجليزي: ٦٠",
+   "answer": "sixty"
+  },
+  {
+   "type": "mcq",
+   "q": "٤٧ =",
+   "options": [
+    "seventy-four",
+    "forty-seven",
+    "four-seven",
+    "seven-forty"
+   ],
+   "a": 1
+  }
+ ]
+}

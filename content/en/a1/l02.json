@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l02",
+ "level": "A1",
+ "num": 2,
+ "title": "التحيات والتعريف بالنفس",
+ "goal": "تسلّم على أي حد وتعرف نفسك وتسأله عن اسمه وحاله.",
+ "explain": [
+  {
+   "title": "التحيات حسب الوقت",
+   "body": "Good morning = صباح الخير (قبل الضهر).\nGood afternoon = بعد الضهر.\nGood evening = مساء الخير.\nHello / Hi = أهلاً (أي وقت).\nGoodbye / Bye = باي.\nGood night = تصبح على خير (قبل النوم)."
+  },
+  {
+   "title": "تعرف بنفسك",
+   "body": "My name is Ahmed = اسمي أحمد.\nI am Ahmed = أنا أحمد.\nI am from Egypt = أنا من مصر.\nI am 35 years old = عندي ٣٥ سنة.\nI live in Giza = ساكن في الجيزة.\nNice to meet you = تشرّفت بمعرفتك."
+  },
+  {
+   "title": "تسأل عن حد",
+   "body": "What is your name? = اسمك إيه؟\nWhere are you from? = أنت منين؟\nHow are you? = إزيك؟\nHow old are you? = عندك كام سنة؟\nWhere do you live? = ساكن فين؟"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "Good morning",
+   "ar": "صباح الخير",
+   "ex_de": "Good morning, sir.",
+   "ex_ar": "صباح الخير يا فندم.",
+   "audio": "en/a1/l02_w01.mp3",
+   "ex_audio": "en/a1/l02_e01.mp3"
+  },
+  {
+   "de": "Good evening",
+   "ar": "مساء الخير",
+   "ex_de": "Good evening, how are you?",
+   "ex_ar": "مساء الخير، إزيك؟",
+   "audio": "en/a1/l02_w02.mp3",
+   "ex_audio": "en/a1/l02_e02.mp3"
+  },
+  {
+   "de": "Hello",
+   "ar": "أهلاً",
+   "ex_de": "Hello, my name is Ahmed.",
+   "ex_ar": "أهلاً، اسمي أحمد.",
+   "audio": "en/a1/l02_w03.mp3",
+   "ex_audio": "en/a1/l02_e03.mp3"
+  },
+  {
+   "de": "Goodbye",
+   "ar": "باي",
+   "ex_de": "Goodbye, see you tomorrow.",
+   "ex_ar": "باي، أشوفك بكرة.",
+   "audio": "en/a1/l02_w04.mp3",
+   "ex_audio": "en/a1/l02_e04.mp3"
+  },
+  {
+   "de": "My name is",
+   "ar": "اسمي",
+   "ex_de": "My name is Ahmed.",
+   "ex_ar": "اسمي أحمد.",
+   "audio": "en/a1/l02_w05.mp3",
+   "ex_audio": "en/a1/l02_e05.mp3"
+  },
+  {
+   "de": "from",
+   "ar": "من",
+   "ex_de": "I am from Egypt.",
+   "ex_ar": "أنا من مصر.",
+   "audio": "en/a1/l02_w06.mp3",
+   "ex_audio": "en/a1/l02_e06.mp3"
+  },
+  {
+   "de": "years old",
+   "ar": "سنة (في السن)",
+   "ex_de": "I am 35 years old.",
+   "ex_ar": "عندي ٣٥ سنة.",
+   "audio": "en/a1/l02_w07.mp3",
+   "ex_audio": "en/a1/l02_e07.mp3"
+  },
+  {
+   "de": "to live",
+   "ar": "يسكن",
+   "ex_de": "I live in Giza.",
+   "ex_ar": "ساكن في الجيزة.",
+   "audio": "en/a1/l02_w08.mp3",
+   "ex_audio": "en/a1/l02_e08.mp3"
+  },
+  {
+   "de": "fine",
+   "ar": "كويس",
+   "ex_de": "I am fine, thank you.",
+   "ex_ar": "أنا كويس، شكراً.",
+   "audio": "en/a1/l02_w09.mp3",
+   "ex_audio": "en/a1/l02_e09.mp3"
+  },
+  {
+   "de": "Nice to meet you",
+   "ar": "تشرّفت بمعرفتك",
+   "ex_de": "Nice to meet you, Ahmed.",
+   "ex_ar": "تشرّفت بمعرفتك يا أحمد.",
+   "audio": "en/a1/l02_w10.mp3",
+   "ex_audio": "en/a1/l02_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Good morning! How are you?",
+   "ar": "صباح الخير! إزيك؟",
+   "audio": "en/a1/l02_s01.mp3"
+  },
+  {
+   "de": "I am fine, thank you.",
+   "ar": "أنا كويس، شكراً.",
+   "audio": "en/a1/l02_s02.mp3"
+  },
+  {
+   "de": "What is your name?",
+   "ar": "اسمك إيه؟",
+   "audio": "en/a1/l02_s03.mp3"
+  },
+  {
+   "de": "My name is Ahmed and I am from Egypt.",
+   "ar": "اسمي أحمد وأنا من مصر.",
+   "audio": "en/a1/l02_s04.mp3"
+  },
+  {
+   "de": "Where are you from?",
+   "ar": "أنت منين؟",
+   "audio": "en/a1/l02_s05.mp3"
+  },
+  {
+   "de": "Nice to meet you.",
+   "ar": "تشرّفت بمعرفتك.",
+   "audio": "en/a1/l02_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "At the course",
+  "de": "Hello, my name is Mona. I am from Egypt. I live in Giza. I am 28 years old. I am learning English. This is my friend Ali. He is from Cairo. Nice to meet you!",
+  "ar": "أهلاً، اسمي منى. أنا من مصر. ساكنة في الجيزة. عندي ٢٨ سنة. بتعلم إنجليزي. ده صاحبي علي. هو من القاهرة. تشرّفنا بمعرفتكم!",
+  "notes": [
+   "this is = ده / دي.",
+   "he is = هو.",
+   "friend = صاحب."
+  ],
+  "audio": "en/a1/l02_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالإنجليزي: اسمي أحمد",
+   "answer": "My name is Ahmed",
+   "hint": "My name is ..."
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: أنا من مصر",
+   "answer": "I am from Egypt",
+   "hint": "I am from ..."
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: مساء الخير",
+   "answer": "Good evening",
+   "hint": "Good + evening"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: إزيك؟",
+   "answer": "How are you",
+   "hint": "How are you?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى Good evening؟",
+   "options": [
+    "صباح الخير",
+    "مساء الخير",
+    "باي",
+    "شكراً"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "تقول إيه الساعة ٩ الصبح؟",
+   "options": [
+    "Good evening",
+    "Good morning",
+    "Good night",
+    "Goodbye"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "en/a1/l02_w05.mp3",
+   "options": [
+    "مساء الخير",
+    "أهلاً",
+    "اسمي",
+    "صباح الخير"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«أنت منين؟» =",
+   "options": [
+    "Where are you from?",
+    "What is your name?",
+    "How old are you?",
+    "Where do you live?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالإنجليزي: أنا كويس، شكراً",
+   "answer": "I am fine, thank you"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى Nice to meet you؟",
+   "options": [
+    "تشرّفت بمعرفتك",
+    "اسمك إيه؟",
+    "إزيك؟",
+    "عندك كام سنة؟"
+   ],
+   "a": 0
+  }
+ ]
+}

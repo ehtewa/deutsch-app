@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l08",
+ "level": "A1",
+ "num": 8,
+ "title": "a و an و the والجمع",
+ "goal": "تعرف تقول «كتاب» و«الكتاب» و«كتب» صح.",
+ "explain": [
+  {
+   "title": "a / an",
+   "body": "a قبل الحرف الساكن: a book، a car.\nan قبل الحرف المتحرك (a, e, i, o, u): an apple، an hour.\nبنتستخدمهم مع الاسم المفرد اللي بنتكلم عنه أول مرة."
+  },
+  {
+   "title": "the",
+   "body": "the = الـ (لما بنتكلم عن حاجة معروفة أو مذكورة قبل كده).\nI have a book. The book is new = عندي كتاب. الكتاب جديد.\nThe sun = الشمس (وحيدة).\nمن غير the مع الأسماء العامة: I like coffee."
+  },
+  {
+   "title": "الجمع",
+   "body": "الأغلبية: + s → books، cars.\nاللي بيخلص بـ s, sh, ch, x: + es → buses، boxes.\nاللي بيخلص بحرف ساكن + y: y → ies → city → cities.\nشواذ: man → men، woman → women، child → children، person → people."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "a book",
+   "ar": "كتاب",
+   "ex_de": "I have a book.",
+   "ex_ar": "عندي كتاب.",
+   "audio": "en/a1/l08_w01.mp3",
+   "ex_audio": "en/a1/l08_e01.mp3"
+  },
+  {
+   "de": "an apple",
+   "ar": "تفاحة",
+   "ex_de": "She eats an apple.",
+   "ex_ar": "هي بتاكل تفاحة.",
+   "audio": "en/a1/l08_w02.mp3",
+   "ex_audio": "en/a1/l08_e02.mp3"
+  },
+  {
+   "de": "the book",
+   "ar": "الكتاب",
+   "ex_de": "The book is new.",
+   "ex_ar": "الكتاب جديد.",
+   "audio": "en/a1/l08_w03.mp3",
+   "ex_audio": "en/a1/l08_e03.mp3"
+  },
+  {
+   "de": "books",
+   "ar": "كتب",
+   "ex_de": "I have two books.",
+   "ex_ar": "عندي كتابين.",
+   "audio": "en/a1/l08_w04.mp3",
+   "ex_audio": "en/a1/l08_e04.mp3"
+  },
+  {
+   "de": "cities",
+   "ar": "مدن",
+   "ex_de": "Egypt has many cities.",
+   "ex_ar": "مصر فيها مدن كتير.",
+   "audio": "en/a1/l08_w05.mp3",
+   "ex_audio": "en/a1/l08_e05.mp3"
+  },
+  {
+   "de": "children",
+   "ar": "عيال",
+   "ex_de": "The children are at school.",
+   "ex_ar": "العيال في المدرسة.",
+   "audio": "en/a1/l08_w06.mp3",
+   "ex_audio": "en/a1/l08_e06.mp3"
+  },
+  {
+   "de": "people",
+   "ar": "ناس",
+   "ex_de": "Many people live here.",
+   "ex_ar": "ناس كتير ساكنين هنا.",
+   "audio": "en/a1/l08_w07.mp3",
+   "ex_audio": "en/a1/l08_e07.mp3"
+  },
+  {
+   "de": "a car",
+   "ar": "عربية",
+   "ex_de": "He has a car.",
+   "ex_ar": "عنده عربية.",
+   "audio": "en/a1/l08_w08.mp3",
+   "ex_audio": "en/a1/l08_e08.mp3"
+  },
+  {
+   "de": "an hour",
+   "ar": "ساعة",
+   "ex_de": "I study for an hour.",
+   "ex_ar": "بذاكر لمدة ساعة.",
+   "audio": "en/a1/l08_w09.mp3",
+   "ex_audio": "en/a1/l08_e09.mp3"
+  },
+  {
+   "de": "a man",
+   "ar": "راجل",
+   "ex_de": "The man is a teacher.",
+   "ex_ar": "الراجل مدرس.",
+   "audio": "en/a1/l08_w10.mp3",
+   "ex_audio": "en/a1/l08_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "I have a book.",
+   "ar": "عندي كتاب.",
+   "audio": "en/a1/l08_s01.mp3"
+  },
+  {
+   "de": "The book is new.",
+   "ar": "الكتاب جديد.",
+   "audio": "en/a1/l08_s02.mp3"
+  },
+  {
+   "de": "She eats an apple every day.",
+   "ar": "هي بتاكل تفاحة كل يوم.",
+   "audio": "en/a1/l08_s03.mp3"
+  },
+  {
+   "de": "I have two books.",
+   "ar": "عندي كتابين.",
+   "audio": "en/a1/l08_s04.mp3"
+  },
+  {
+   "de": "Many people live in Cairo.",
+   "ar": "ناس كتير ساكنين في القاهرة.",
+   "audio": "en/a1/l08_s05.mp3"
+  },
+  {
+   "de": "The children are at school.",
+   "ar": "العيال في المدرسة.",
+   "audio": "en/a1/l08_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "In the shop",
+  "de": "I am in a shop. I see a book and an apple. The book is ten dollars and the apple is one dollar. I buy the book and two apples. The shop is small but the prices are good. Many people buy things here.",
+  "ar": "أنا في محل. بشوف كتاب وتفاحة. الكتاب بعشرة دولار والتفاحة بدولار. بشتري الكتاب وتفاحتين. المحل صغير بس الأسعار كويسة. ناس كتير بتشتري هنا.",
+  "notes": [
+   "things = حاجات.",
+   "small = صغير.",
+   "to buy = يشتري."
+  ],
+  "audio": "en/a1/l08_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: I have ___ apple. (a / an)",
+   "answer": "an",
+   "hint": "قبل حرف متحرك"
+  },
+  {
+   "prompt": "كمّل: I have ___ book. (a / an)",
+   "answer": "a",
+   "hint": "قبل حرف ساكن"
+  },
+  {
+   "prompt": "جمع city =",
+   "answer": "cities",
+   "hint": "y → ies"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: العيال في المدرسة",
+   "answer": "The children are at school",
+   "hint": "children + are"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الأداة الصح: ___ apple",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "مفيش"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "جمع child =",
+   "options": [
+    "childs",
+    "childes",
+    "children",
+    "child"
+   ],
+   "a": 2
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "en/a1/l08_w06.mp3",
+   "options": [
+    "عيال",
+    "كتاب",
+    "تفاحة",
+    "الكتاب"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "جمع city =",
+   "options": [
+    "citys",
+    "cities",
+    "cityes",
+    "city"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالإنجليزي: عندي كتابين",
+   "answer": "I have two books"
+  },
+  {
+   "type": "mcq",
+   "q": "«I like coffee» معناها:",
+   "options": [
+    "بحب القهوة",
+    "بحب القهوة دي",
+    "القهوة دي حلوة",
+    "عايز قهوة"
+   ],
+   "a": 0
+  }
+ ]
+}

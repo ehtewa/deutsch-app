@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l05",
+ "level": "A1",
+ "num": 5,
+ "title": "الضمائر و to be",
+ "goal": "تعمل جملة كاملة: أنا ساكن، أنت بتشتغل، هو مبسوط.",
+ "explain": [
+  {
+   "title": "الضمائر",
+   "body": "I = أنا.\nyou = أنت / أنتم.\nhe = هو.\nshe = هي.\nit = هو/هي لغير العاقل.\nwe = إحنا.\nthey = هم.\nخد بالك: I دايماً بحرف كبير في أي مكان في الجملة."
+  },
+  {
+   "title": "to be",
+   "body": "I am = أنا.\nyou are.\nhe/she/it is.\nwe are.\nthey are.\nI am a teacher = أنا مدرس.\nShe is from Cairo = هي من القاهرة.\nThey are at home = هم في البيت."
+  },
+  {
+   "title": "الاختصارات",
+   "body": "I am → I'm.\nyou are → you're.\nhe is → he's.\nshe is → she's.\nit is → it's.\nwe are → we're.\nthey are → they're.\nفي الكلام الاختصار أكتر طبيعية."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "I",
+   "ar": "أنا",
+   "ex_de": "I am from Egypt.",
+   "ex_ar": "أنا من مصر.",
+   "audio": "en/a1/l05_w01.mp3",
+   "ex_audio": "en/a1/l05_e01.mp3"
+  },
+  {
+   "de": "you",
+   "ar": "أنت",
+   "ex_de": "You are a good student.",
+   "ex_ar": "أنت طالب كويس.",
+   "audio": "en/a1/l05_w02.mp3",
+   "ex_audio": "en/a1/l05_e02.mp3"
+  },
+  {
+   "de": "he",
+   "ar": "هو",
+   "ex_de": "He is my brother.",
+   "ex_ar": "هو أخويا.",
+   "audio": "en/a1/l05_w03.mp3",
+   "ex_audio": "en/a1/l05_e03.mp3"
+  },
+  {
+   "de": "she",
+   "ar": "هي",
+   "ex_de": "She is a doctor.",
+   "ex_ar": "هي دكتورة.",
+   "audio": "en/a1/l05_w04.mp3",
+   "ex_audio": "en/a1/l05_e04.mp3"
+  },
+  {
+   "de": "it",
+   "ar": "هو/هي لغير العاقل",
+   "ex_de": "It is a good book.",
+   "ex_ar": "ده كتاب كويس.",
+   "audio": "en/a1/l05_w05.mp3",
+   "ex_audio": "en/a1/l05_e05.mp3"
+  },
+  {
+   "de": "we",
+   "ar": "إحنا",
+   "ex_de": "We are at home.",
+   "ex_ar": "إحنا في البيت.",
+   "audio": "en/a1/l05_w06.mp3",
+   "ex_audio": "en/a1/l05_e06.mp3"
+  },
+  {
+   "de": "they",
+   "ar": "هم",
+   "ex_de": "They are from Cairo.",
+   "ex_ar": "هم من القاهرة.",
+   "audio": "en/a1/l05_w07.mp3",
+   "ex_audio": "en/a1/l05_e07.mp3"
+  },
+  {
+   "de": "to be",
+   "ar": "يكون",
+   "ex_de": "I am happy.",
+   "ex_ar": "أنا مبسوط.",
+   "audio": "en/a1/l05_w08.mp3",
+   "ex_audio": "en/a1/l05_e08.mp3"
+  },
+  {
+   "de": "a teacher",
+   "ar": "المدرس",
+   "ex_de": "She is a teacher.",
+   "ex_ar": "هي مدرسة.",
+   "audio": "en/a1/l05_w09.mp3",
+   "ex_audio": "en/a1/l05_e09.mp3"
+  },
+  {
+   "de": "at home",
+   "ar": "في البيت",
+   "ex_de": "I am at home.",
+   "ex_ar": "أنا في البيت.",
+   "audio": "en/a1/l05_w10.mp3",
+   "ex_audio": "en/a1/l05_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "I am a teacher.",
+   "ar": "أنا مدرس.",
+   "audio": "en/a1/l05_s01.mp3"
+  },
+  {
+   "de": "You are a good student.",
+   "ar": "أنت طالب كويس.",
+   "audio": "en/a1/l05_s02.mp3"
+  },
+  {
+   "de": "He is my brother.",
+   "ar": "هو أخويا.",
+   "audio": "en/a1/l05_s03.mp3"
+  },
+  {
+   "de": "We are at home.",
+   "ar": "إحنا في البيت.",
+   "audio": "en/a1/l05_s04.mp3"
+  },
+  {
+   "de": "They are from Cairo.",
+   "ar": "هم من القاهرة.",
+   "audio": "en/a1/l05_s05.mp3"
+  },
+  {
+   "de": "It is a good book.",
+   "ar": "ده كتاب كويس.",
+   "audio": "en/a1/l05_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "My day",
+  "de": "I am Mona. I live in Giza and I work in Cairo. My brother is Ali. He is a teacher. We are at home in the evening. My sister is a doctor. She is at the hospital now.",
+  "ar": "أنا منى. ساكنة في الجيزة وبشتغل في القاهرة. أخويا علي. هو مدرس. إحنا في البيت بالليل. أختي دكتورة. هي في المستشفى دلوقتي.",
+  "notes": [
+   "the hospital = المستشفى.",
+   "in the evening = بالليل.",
+   "now = دلوقتي."
+  ],
+  "audio": "en/a1/l05_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: I ___ a teacher.",
+   "answer": "am",
+   "hint": "I am"
+  },
+  {
+   "prompt": "كمّل: She ___ my sister.",
+   "answer": "is",
+   "hint": "she is"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: إحنا في البيت",
+   "answer": "We are at home",
+   "hint": "we are"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: هو أخويا",
+   "answer": "He is my brother",
+   "hint": "he is"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "they مع to be =",
+   "options": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«هي دكتورة» =",
+   "options": [
+    "She is a doctor",
+    "She are a doctor",
+    "She am a doctor",
+    "He is a doctor"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "en/a1/l05_w07.mp3",
+   "options": [
+    "أنا",
+    "أنت",
+    "هو",
+    "هم"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "I مع to be =",
+   "options": [
+    "am",
+    "is",
+    "are",
+    "be"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالإنجليزي: أنا مبسوط",
+   "answer": "I am happy"
+  },
+  {
+   "type": "mcq",
+   "q": "«إحنا في البيت» =",
+   "options": [
+    "We are at home",
+    "We is at home",
+    "We am at home",
+    "They are at home"
+   ],
+   "a": 0
+  }
+ ]
+}

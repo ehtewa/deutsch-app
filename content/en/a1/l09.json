@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l09",
+ "level": "A1",
+ "num": 9,
+ "title": "النفي والاستفهام في المضارع",
+ "goal": "تنفي وتتسأل: أنا مش بشتغل، هو بيشتغل؟",
+ "explain": [
+  {
+   "title": "النفي",
+   "body": "I / you / we / they → don't + الفعل.\nI don't work on Friday = مش بشتغل يوم الجمعة.\nhe / she / it → doesn't + الفعل من غير s.\nShe doesn't work here = هي مش بتشتغل هنا.\nخد بالك: بعد doesn't الفعل بيرجع من غير s."
+  },
+  {
+   "title": "السؤال",
+   "body": "Do + I/you/we/they + الفعل.\nDo you speak English? = بتتكلم إنجليزي؟\nDoes + he/she/it + الفعل.\nDoes he work here? = هو بيشتغل هنا؟\nالرد: Yes, he does / No, he doesn't."
+  },
+  {
+   "title": "مع to be",
+   "body": "to be مبياخدش do.\nI am not tired = أنا مش تعبان.\nAre you from Egypt? = أنت من مصر؟\nIs she a doctor? = هي دكتورة؟\nالرد: Yes, she is / No, she isn't."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "don't",
+   "ar": "مش (نفي)",
+   "ex_de": "I don't work on Friday.",
+   "ex_ar": "مش بشتغل يوم الجمعة.",
+   "audio": "en/a1/l09_w01.mp3",
+   "ex_audio": "en/a1/l09_e01.mp3"
+  },
+  {
+   "de": "doesn't",
+   "ar": "مش (مع he/she)",
+   "ex_de": "She doesn't live here.",
+   "ex_ar": "هي مش ساكنة هنا.",
+   "audio": "en/a1/l09_w02.mp3",
+   "ex_audio": "en/a1/l09_e02.mp3"
+  },
+  {
+   "de": "do",
+   "ar": "فعل مساعد للسؤال",
+   "ex_de": "Do you speak English?",
+   "ex_ar": "بتتكلم إنجليزي؟",
+   "audio": "en/a1/l09_w03.mp3",
+   "ex_audio": "en/a1/l09_e03.mp3"
+  },
+  {
+   "de": "does",
+   "ar": "فعل مساعد (he/she)",
+   "ex_de": "Does he work here?",
+   "ex_ar": "هو بيشتغل هنا؟",
+   "audio": "en/a1/l09_w04.mp3",
+   "ex_audio": "en/a1/l09_e04.mp3"
+  },
+  {
+   "de": "not",
+   "ar": "مش",
+   "ex_de": "I am not ready.",
+   "ex_ar": "أنا مش جاهز.",
+   "audio": "en/a1/l09_w05.mp3",
+   "ex_audio": "en/a1/l09_e05.mp3"
+  },
+  {
+   "de": "tired",
+   "ar": "تعبان",
+   "ex_de": "I am tired.",
+   "ex_ar": "أنا تعبان.",
+   "audio": "en/a1/l09_w06.mp3",
+   "ex_audio": "en/a1/l09_e06.mp3"
+  },
+  {
+   "de": "ready",
+   "ar": "جاهز",
+   "ex_de": "Are you ready?",
+   "ex_ar": "أنت جاهز؟",
+   "audio": "en/a1/l09_w07.mp3",
+   "ex_audio": "en/a1/l09_e07.mp3"
+  },
+  {
+   "de": "busy",
+   "ar": "مشغول",
+   "ex_de": "She is busy now.",
+   "ex_ar": "هي مشغولة دلوقتي.",
+   "audio": "en/a1/l09_w08.mp3",
+   "ex_audio": "en/a1/l09_e08.mp3"
+  },
+  {
+   "de": "to like",
+   "ar": "يحب",
+   "ex_de": "I don't like coffee.",
+   "ex_ar": "مش بحب القهوة.",
+   "audio": "en/a1/l09_w09.mp3",
+   "ex_audio": "en/a1/l09_e09.mp3"
+  },
+  {
+   "de": "to want",
+   "ar": "عايز",
+   "ex_de": "Do you want tea?",
+   "ex_ar": "عايز شاي؟",
+   "audio": "en/a1/l09_w10.mp3",
+   "ex_audio": "en/a1/l09_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "I don't work on Friday.",
+   "ar": "مش بشتغل يوم الجمعة.",
+   "audio": "en/a1/l09_s01.mp3"
+  },
+  {
+   "de": "She doesn't live in Cairo.",
+   "ar": "هي مش ساكنة في القاهرة.",
+   "audio": "en/a1/l09_s02.mp3"
+  },
+  {
+   "de": "Do you speak English?",
+   "ar": "بتتكلم إنجليزي؟",
+   "audio": "en/a1/l09_s03.mp3"
+  },
+  {
+   "de": "Does he work here?",
+   "ar": "هو بيشتغل هنا؟",
+   "audio": "en/a1/l09_s04.mp3"
+  },
+  {
+   "de": "I am not tired.",
+   "ar": "أنا مش تعبان.",
+   "audio": "en/a1/l09_s05.mp3"
+  },
+  {
+   "de": "Are you ready?",
+   "ar": "أنت جاهز؟",
+   "audio": "en/a1/l09_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "A phone call",
+  "de": "Hello, is this Ahmed? Yes, it is. Do you work today? No, I don't. I don't work on Friday. Does your wife work today? Yes, she does. She works at a hospital. Are you free tonight? Yes, I am. Let's meet at eight.",
+  "ar": "أهلاً، ده أحمد؟ أيوه. بتشتغل النهاردة؟ لأ. مش بشتغل يوم الجمعة. مراتك بتشتغل النهاردة؟ أيوه. هي بتشتغل في مستشفى. أنت فاضي الليلة؟ أيوه. نتقابل الساعة تمانية.",
+  "notes": [
+   "tonight = الليلة.",
+   "free = فاضي.",
+   "let's meet = نتقابل."
+  ],
+  "audio": "en/a1/l09_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: I ___ work on Friday. (نفي)",
+   "answer": "don't",
+   "hint": "I don't"
+  },
+  {
+   "prompt": "كمّل: She ___ live here. (نفي)",
+   "answer": "doesn't",
+   "hint": "she doesn't"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: بتتكلم إنجليزي؟",
+   "answer": "Do you speak English",
+   "hint": "Do you ...?"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: هو بيشتغل هنا؟",
+   "answer": "Does he work here",
+   "hint": "Does he ...?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "النفي الصح: she ___ work here",
+   "options": [
+    "don't",
+    "doesn't",
+    "isn't work",
+    "not"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«بتتكلم إنجليزي؟» =",
+   "options": [
+    "Do you speak English?",
+    "You speak English?",
+    "Are you speak English?",
+    "Does you speak English?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "en/a1/l09_w06.mp3",
+   "options": [
+    "مش (نفي)",
+    "مش (مع he/she)",
+    "فعل مساعد للسؤال",
+    "تعبان"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "بعد doesn't الفعل بيبقى:",
+   "options": [
+    "من غير s",
+    "بـ s",
+    "بـ ing",
+    "في الماضي"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالإنجليزي: أنا مش تعبان",
+   "answer": "I am not tired"
+  },
+  {
+   "type": "mcq",
+   "q": "«Are you ready?» معناها:",
+   "options": [
+    "أنت جاهز؟",
+    "أنت جاي؟",
+    "أنت تعبان؟",
+    "أنت مشغول؟"
+   ],
+   "a": 0
+  }
+ ]
+}

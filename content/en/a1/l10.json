@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l10",
+ "level": "A1",
+ "num": 10,
+ "title": "في المقهى والمطعم",
+ "goal": "تطلب أكل وشرب، تسأل عن الحساب، وتتعامل مع الجرسون بثقة.",
+ "explain": [
+  {
+   "title": "تطلب",
+   "body": "Can I have ...? = ممكن آخد...؟\nI would like ... = عايز... (بأدب).\nA coffee, please = قهوة لو سمحت.\nI would like a coffee and a sandwich = عايز قهوة وساندويتش.\nCan I see the menu? = ممكن أشوف المنيو؟"
+  },
+  {
+   "title": "الأكل والدفع",
+   "body": "the menu = المنيو.\nthe bill / the check = الحساب.\nCan I have the bill, please? = الحساب لو سمحت.\nI would like to pay by card = عايز أدفع بالكارت.\nIs service included? = الخدمة داخلة؟\nKeep the change = خلي الباقي."
+  },
+  {
+   "title": "كلمات مهمة",
+   "body": "breakfast = الفطار.\nlunch = الغدا.\ndinner = العشا.\nwater = مية.\nbread = عيش.\nchicken = فراخ.\nrice = رز.\nvegetarian = نباتي.\nspicy = حار."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "the menu",
+   "ar": "المنيو",
+   "ex_de": "Can I see the menu?",
+   "ex_ar": "ممكن أشوف المنيو؟",
+   "audio": "en/a1/l10_w01.mp3",
+   "ex_audio": "en/a1/l10_e01.mp3"
+  },
+  {
+   "de": "to order",
+   "ar": "يطلب",
+   "ex_de": "I want to order now.",
+   "ex_ar": "عايز أطلب دلوقتي.",
+   "audio": "en/a1/l10_w02.mp3",
+   "ex_audio": "en/a1/l10_e02.mp3"
+  },
+  {
+   "de": "water",
+   "ar": "مية",
+   "ex_de": "A water, please.",
+   "ex_ar": "مية لو سمحت.",
+   "audio": "en/a1/l10_w03.mp3",
+   "ex_audio": "en/a1/l10_e03.mp3"
+  },
+  {
+   "de": "bread",
+   "ar": "عيش",
+   "ex_de": "The bread is fresh.",
+   "ex_ar": "العيش طازة.",
+   "audio": "en/a1/l10_w04.mp3",
+   "ex_audio": "en/a1/l10_e04.mp3"
+  },
+  {
+   "de": "chicken",
+   "ar": "فراخ",
+   "ex_de": "I would like chicken and rice.",
+   "ex_ar": "عايز فراخ ورز.",
+   "audio": "en/a1/l10_w05.mp3",
+   "ex_audio": "en/a1/l10_e05.mp3"
+  },
+  {
+   "de": "the bill",
+   "ar": "الحساب",
+   "ex_de": "Can I have the bill?",
+   "ex_ar": "ممكن الحساب؟",
+   "audio": "en/a1/l10_w06.mp3",
+   "ex_audio": "en/a1/l10_e06.mp3"
+  },
+  {
+   "de": "the waiter",
+   "ar": "الجرسون",
+   "ex_de": "The waiter is coming.",
+   "ex_ar": "الجرسون جاي.",
+   "audio": "en/a1/l10_w07.mp3",
+   "ex_audio": "en/a1/l10_e07.mp3"
+  },
+  {
+   "de": "delicious",
+   "ar": "لذيذ",
+   "ex_de": "This food is delicious.",
+   "ex_ar": "الأكل ده لذيذ.",
+   "audio": "en/a1/l10_w08.mp3",
+   "ex_audio": "en/a1/l10_e08.mp3"
+  },
+  {
+   "de": "vegetarian",
+   "ar": "نباتي",
+   "ex_de": "Do you have vegetarian food?",
+   "ex_ar": "عندك أكل نباتي؟",
+   "audio": "en/a1/l10_w09.mp3",
+   "ex_audio": "en/a1/l10_e09.mp3"
+  },
+  {
+   "de": "spicy",
+   "ar": "حار",
+   "ex_de": "Is this spicy?",
+   "ex_ar": "ده حار؟",
+   "audio": "en/a1/l10_w10.mp3",
+   "ex_audio": "en/a1/l10_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Can I have a coffee, please?",
+   "ar": "ممكن قهوة لو سمحت؟",
+   "audio": "en/a1/l10_s01.mp3"
+  },
+  {
+   "de": "I would like chicken and rice.",
+   "ar": "عايز فراخ ورز.",
+   "audio": "en/a1/l10_s02.mp3"
+  },
+  {
+   "de": "Can I see the menu?",
+   "ar": "ممكن أشوف المنيو؟",
+   "audio": "en/a1/l10_s03.mp3"
+  },
+  {
+   "de": "Is this spicy?",
+   "ar": "ده حار؟",
+   "audio": "en/a1/l10_s04.mp3"
+  },
+  {
+   "de": "Can I have the bill, please?",
+   "ar": "الحساب لو سمحت؟",
+   "audio": "en/a1/l10_s05.mp3"
+  },
+  {
+   "de": "I would like to pay by card.",
+   "ar": "عايز أدفع بالكارت.",
+   "audio": "en/a1/l10_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "At the restaurant",
+  "de": "We go to a restaurant. The waiter brings the menu. I order a chicken sandwich and a water. My wife orders a salad and a tea. The food is delicious. At the end I ask for the bill and I pay by card.",
+  "ar": "بنروح مطعم. الجرسون بيجيب المنيو. بطلب ساندويتش فراخ ومية. مراتي بتطلب سلطة وشاي. الأكل لذيذ. في الآخر بطلب الحساب وبدفع بالكارت.",
+  "notes": [
+   "salad = سلطة.",
+   "at the end = في الآخر.",
+   "to bring = يجيب."
+  ],
+  "audio": "en/a1/l10_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالإنجليزي: الحساب لو سمحت",
+   "answer": "Can I have the bill, please",
+   "hint": "the bill"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: عايز أطلب",
+   "answer": "I would like to order",
+   "hint": "would like to order"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: ممكن أشوف المنيو؟",
+   "answer": "Can I see the menu",
+   "hint": "the menu"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: مية لو سمحت",
+   "answer": "A water, please",
+   "hint": "A water, please"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى the bill؟",
+   "options": [
+    "المنيو",
+    "الحساب",
+    "المية",
+    "الجرسون"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تطلب القهوة بأدب؟",
+   "options": [
+    "Coffee!",
+    "Can I have a coffee, please?",
+    "Give coffee",
+    "You coffee"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الجملة اللي سمعتها معناها إيه؟",
+   "audio": "en/a1/l10_w05.mp3",
+   "options": [
+    "يطلب",
+    "مية",
+    "فراخ",
+    "المنيو"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى delicious؟",
+   "options": [
+    "لذيذ",
+    "غالي",
+    "بارد",
+    "حار"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالإنجليزي: عايز أدفع بالكارت",
+   "answer": "I would like to pay by card"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى vegetarian؟",
+   "options": [
+    "نباتي",
+    "حار",
+    "لذيذ",
+    "طازة"
+   ],
+   "a": 0
+  }
+ ]
+}

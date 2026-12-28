@@ -1,0 +1,231 @@
+{
+ "id": "en-a1-l06",
+ "level": "A1",
+ "num": 6,
+ "title": "أدوات الاستفهام",
+ "goal": "تسأل أي سؤال: مين، إيه، فين، إمتى، ليه، إزاي، وكام.",
+ "explain": [
+  {
+   "title": "الأدوات",
+   "body": "what = إيه.\nwhere = فين.\nwhen = إمتى.\nwho = مين.\nwhy = ليه.\nhow = إزاي.\nhow much = كام (لحاجة غير معدودة).\nhow many = كام (لحاجة معدودة)."
+  },
+  {
+   "title": "ترتيب السؤال",
+   "body": "أداة الاستفهام + فعل مساعد + فاعل + الفعل الأساسي.\nWhere do you live? = ساكن فين؟\nWhat do you do? = بتشتغل إيه؟\nWhen does the course start? = الكورس بيبدأ إمتى؟\nWhy are you late? = أنت متأخر ليه؟"
+  },
+  {
+   "title": "سؤال بـ نعم/لا",
+   "body": "لو مفيش أداة استفهام، الفعل المساعد بييجي الأول.\nDo you speak English? = بتتكلم إنجليزي؟\nAre you from Egypt? = أنت من مصر؟\nالرد: Yes, I do / No, I don't.\nYes, I am / No, I'm not."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "what",
+   "ar": "إيه",
+   "ex_de": "What is this?",
+   "ex_ar": "ده إيه؟",
+   "audio": "en/a1/l06_w01.mp3",
+   "ex_audio": "en/a1/l06_e01.mp3"
+  },
+  {
+   "de": "where",
+   "ar": "فين",
+   "ex_de": "Where do you live?",
+   "ex_ar": "ساكن فين؟",
+   "audio": "en/a1/l06_w02.mp3",
+   "ex_audio": "en/a1/l06_e02.mp3"
+  },
+  {
+   "de": "when",
+   "ar": "إمتى",
+   "ex_de": "When do you start?",
+   "ex_ar": "بتبدأ إمتى؟",
+   "audio": "en/a1/l06_w03.mp3",
+   "ex_audio": "en/a1/l06_e03.mp3"
+  },
+  {
+   "de": "who",
+   "ar": "مين",
+   "ex_de": "Who is this?",
+   "ex_ar": "ده مين؟",
+   "audio": "en/a1/l06_w04.mp3",
+   "ex_audio": "en/a1/l06_e04.mp3"
+  },
+  {
+   "de": "why",
+   "ar": "ليه",
+   "ex_de": "Why are you late?",
+   "ex_ar": "أنت متأخر ليه؟",
+   "audio": "en/a1/l06_w05.mp3",
+   "ex_audio": "en/a1/l06_e05.mp3"
+  },
+  {
+   "de": "how",
+   "ar": "إزاي",
+   "ex_de": "How do you spell it?",
+   "ex_ar": "بتتهجى إزاي؟",
+   "audio": "en/a1/l06_w06.mp3",
+   "ex_audio": "en/a1/l06_e06.mp3"
+  },
+  {
+   "de": "how much",
+   "ar": "كام (غير معدود)",
+   "ex_de": "How much water?",
+   "ex_ar": "كام مية؟",
+   "audio": "en/a1/l06_w07.mp3",
+   "ex_audio": "en/a1/l06_e07.mp3"
+  },
+  {
+   "de": "how many",
+   "ar": "كام (معدود)",
+   "ex_de": "How many books?",
+   "ex_ar": "كام كتاب؟",
+   "audio": "en/a1/l06_w08.mp3",
+   "ex_audio": "en/a1/l06_e08.mp3"
+  },
+  {
+   "de": "tomorrow",
+   "ar": "بكرة",
+   "ex_de": "I work tomorrow.",
+   "ex_ar": "بشتغل بكرة.",
+   "audio": "en/a1/l06_w09.mp3",
+   "ex_audio": "en/a1/l06_e09.mp3"
+  },
+  {
+   "de": "today",
+   "ar": "النهاردة",
+   "ex_de": "Today I am at home.",
+   "ex_ar": "النهاردة أنا في البيت.",
+   "audio": "en/a1/l06_w10.mp3",
+   "ex_audio": "en/a1/l06_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "What is this?",
+   "ar": "ده إيه؟",
+   "audio": "en/a1/l06_s01.mp3"
+  },
+  {
+   "de": "Where do you live?",
+   "ar": "ساكن فين؟",
+   "audio": "en/a1/l06_s02.mp3"
+  },
+  {
+   "de": "When does the course start?",
+   "ar": "الكورس بيبدأ إمتى؟",
+   "audio": "en/a1/l06_s03.mp3"
+  },
+  {
+   "de": "Why are you late?",
+   "ar": "أنت متأخر ليه؟",
+   "audio": "en/a1/l06_s04.mp3"
+  },
+  {
+   "de": "How many books do you have?",
+   "ar": "عندك كام كتاب؟",
+   "audio": "en/a1/l06_s05.mp3"
+  },
+  {
+   "de": "Do you speak English?",
+   "ar": "بتتكلم إنجليزي؟",
+   "audio": "en/a1/l06_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Questions in class",
+  "de": "The teacher asks: Who is from Egypt? Ahmed says: I am. Where do you live? I live in Giza. Why are you learning English? Because I want to work in a big company. When do you study? I study in the evening.",
+  "ar": "المدرس بيسأل: مين من مصر؟ أحمد بيقول: أنا. ساكن فين؟ ساكن في الجيزة. بتتعلم إنجليزي ليه؟ عشان عايز أشتغل في شركة كبيرة. بتذاكر إمتى؟ بذاكر بالليل.",
+  "notes": [
+   "because = عشان.",
+   "a big company = شركة كبيرة.",
+   "in the evening = بالليل."
+  ],
+  "audio": "en/a1/l06_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب أداة الاستفهام: ___ do you live? (فين)",
+   "answer": "Where",
+   "hint": "فين"
+  },
+  {
+   "prompt": "اكتب أداة الاستفهام: ___ does the course start? (إمتى)",
+   "answer": "When",
+   "hint": "إمتى"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: بتتعلم إنجليزي ليه؟",
+   "answer": "Why are you learning English",
+   "hint": "Why ...?"
+  },
+  {
+   "prompt": "اكتب بالإنجليزي: ده إيه؟",
+   "answer": "What is this",
+   "hint": "What is this?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى why؟",
+   "options": [
+    "إمتى",
+    "ليه",
+    "فين",
+    "مين"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "إزاي تسأل «أنت منين؟»",
+   "options": [
+    "Where are you from?",
+    "Where do you from?",
+    "From where you are?",
+    "When are you from?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "السؤال اللي سمعته معناه إيه؟",
+   "audio": "en/a1/l06_w03.mp3",
+   "options": [
+    "فين",
+    "مين",
+    "إمتى",
+    "إيه"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "ترتيب السؤال الصح:",
+   "options": [
+    "Where do you live?",
+    "Where you live do?",
+    "Do where you live?",
+    "You live where?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالإنجليزي: عندك كام كتاب؟",
+   "answer": "How many books do you have"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى today؟",
+   "options": [
+    "بكرة",
+    "امبارح",
+    "النهاردة",
+    "دلوقتي"
+   ],
+   "a": 2
+  }
+ ]
+}
