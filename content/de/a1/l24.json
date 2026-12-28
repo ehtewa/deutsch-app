@@ -1,0 +1,232 @@
+{
+ "id": "de-a1-l24",
+ "level": "A1",
+ "num": 24,
+ "title": "حروف الجر المكانية مع Dativ",
+ "goal": "تقول فوق وتحت وجنب وقصاد، وفي البيت وفي الشغل.",
+ "explain": [
+  {
+   "title": "الحروف الأساسية",
+   "body": "in = جوه.\nan = على (ملزوق في حاجة).\nauf = على (فوق حاجة).\nunter = تحت.\nneben = جنب.\nvor = قصاد / قبل.\nhinter = ورا.\nzwischen = بين.\nüber = فوق (من غير لمس)."
+  },
+  {
+   "title": "المكان بياكد Dativ",
+   "body": "لو بتقول (فين) → Dativ.\nالمذكر: der → dem، وبيتختصر: in dem = im، an dem = am.\nالمؤنث: die → der.\nالمحايد: das → dem.\nIch bin im Haus = أنا في البيت.\nDas Buch liegt auf dem Tisch = الكتاب على الترابيزة.\nDie Katze ist unter dem Stuhl = القطة تحت الكرسي."
+  },
+  {
+   "title": "أمثلة كتير الاستخدام",
+   "body": "Ich wohne in der Stadt = ساكن في المدينة.\nIch arbeite in der Firma = بشتغل في الشركة.\nDas Bild hängt an der Wand = الصورة على الحيطة.\nDer Schlüssel liegt auf dem Tisch = المفتاح على الترابيزة.\nWir treffen uns vor dem Kino = هنتقابل قصاد السينما."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "in",
+   "ar": "جوه",
+   "ex_de": "Ich wohne in der Stadt.",
+   "ex_ar": "ساكن في المدينة.",
+   "audio": "de/a1/l24_w01.mp3",
+   "ex_audio": "de/a1/l24_e01.mp3"
+  },
+  {
+   "de": "an",
+   "ar": "على (ملزوق)",
+   "ex_de": "Das Bild hängt an der Wand.",
+   "ex_ar": "الصورة على الحيطة.",
+   "audio": "de/a1/l24_w02.mp3",
+   "ex_audio": "de/a1/l24_e02.mp3"
+  },
+  {
+   "de": "auf",
+   "ar": "على (فوق)",
+   "ex_de": "Das Buch liegt auf dem Tisch.",
+   "ex_ar": "الكتاب على الترابيزة.",
+   "audio": "de/a1/l24_w03.mp3",
+   "ex_audio": "de/a1/l24_e03.mp3"
+  },
+  {
+   "de": "unter",
+   "ar": "تحت",
+   "ex_de": "Die Katze ist unter dem Stuhl.",
+   "ex_ar": "القطة تحت الكرسي.",
+   "audio": "de/a1/l24_w04.mp3",
+   "ex_audio": "de/a1/l24_e04.mp3"
+  },
+  {
+   "de": "neben",
+   "ar": "جنب",
+   "ex_de": "Die Bank ist neben der Apotheke.",
+   "ex_ar": "البنك جنب الصيدلية.",
+   "audio": "de/a1/l24_w05.mp3",
+   "ex_audio": "de/a1/l24_e05.mp3"
+  },
+  {
+   "de": "vor",
+   "ar": "قصاد",
+   "ex_de": "Wir treffen uns vor dem Kino.",
+   "ex_ar": "هنتقابل قصاد السينما.",
+   "audio": "de/a1/l24_w06.mp3",
+   "ex_audio": "de/a1/l24_e06.mp3"
+  },
+  {
+   "de": "hinter",
+   "ar": "ورا",
+   "ex_de": "Der Garten ist hinter dem Haus.",
+   "ex_ar": "الجنينة ورا البيت.",
+   "audio": "de/a1/l24_w07.mp3",
+   "ex_audio": "de/a1/l24_e07.mp3"
+  },
+  {
+   "de": "zwischen",
+   "ar": "بين",
+   "ex_de": "Der Stuhl ist zwischen dem Tisch und dem Bett.",
+   "ex_ar": "الكرسي بين الترابيزة والسرير.",
+   "audio": "de/a1/l24_w08.mp3",
+   "ex_audio": "de/a1/l24_e08.mp3"
+  },
+  {
+   "de": "die Wand",
+   "ar": "الحيطة",
+   "ex_de": "Die Wand ist weiß.",
+   "ex_ar": "الحيطة بيضا.",
+   "audio": "de/a1/l24_w09.mp3",
+   "ex_audio": "de/a1/l24_e09.mp3"
+  },
+  {
+   "de": "der Tisch",
+   "ar": "الترابيزة",
+   "ex_de": "Der Tisch ist aus Holz.",
+   "ex_ar": "الترابيزة خشب.",
+   "audio": "de/a1/l24_w10.mp3",
+   "ex_audio": "de/a1/l24_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich wohne in der Stadt.",
+   "ar": "ساكن في المدينة.",
+   "audio": "de/a1/l24_s01.mp3"
+  },
+  {
+   "de": "Das Buch liegt auf dem Tisch.",
+   "ar": "الكتاب على الترابيزة.",
+   "audio": "de/a1/l24_s02.mp3"
+  },
+  {
+   "de": "Die Katze ist unter dem Stuhl.",
+   "ar": "القطة تحت الكرسي.",
+   "audio": "de/a1/l24_s03.mp3"
+  },
+  {
+   "de": "Die Apotheke ist neben der Bank.",
+   "ar": "الصيدلية جنب البنك.",
+   "audio": "de/a1/l24_s04.mp3"
+  },
+  {
+   "de": "Wir treffen uns vor dem Kino.",
+   "ar": "هنتقابل قصاد السينما.",
+   "audio": "de/a1/l24_s05.mp3"
+  },
+  {
+   "de": "Der Garten ist hinter dem Haus.",
+   "ar": "الجنينة ورا البيت.",
+   "audio": "de/a1/l24_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mein Zimmer",
+  "de": "In meinem Zimmer gibt es ein Bett und einen Tisch. Das Buch liegt auf dem Tisch und die Lampe steht neben dem Bett. Unter dem Bett ist ein Teppich. An der Wand hängt ein Bild von meiner Familie. Vor dem Fenster steht ein kleiner Stuhl.",
+  "ar": "في أوضتي فيه سرير وترابيزة. الكتاب على الترابيزة واللمبة جنب السرير. تحت السرير فيه سجادة. على الحيطة معلقة صورة لعيلتي. قصاد الشباك فيه كرسي صغير.",
+  "notes": [
+   "es gibt = فيه.",
+   "die Lampe = اللمبة.",
+   "der Teppich = السجادة.",
+   "das Fenster = الشباك."
+  ],
+  "audio": "de/a1/l24_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: على الترابيزة",
+   "answer": "auf dem Tisch",
+   "hint": "Tisch مذكر → dem"
+  },
+  {
+   "prompt": "اكتب بالألماني: تحت الكرسي",
+   "answer": "unter dem Stuhl",
+   "hint": "Stuhl مذكر → dem"
+  },
+  {
+   "prompt": "اكتب بالألماني: جنب البنك",
+   "answer": "neben der Bank",
+   "hint": "Bank مؤنث → der"
+  },
+  {
+   "prompt": "اكتب بالألماني: ورا البيت",
+   "answer": "hinter dem Haus",
+   "hint": "Haus محايد → dem"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«تحت الكرسي» =",
+   "options": [
+    "unter dem Stuhl",
+    "unter der Stuhl",
+    "unter den Stuhl",
+    "unter das Stuhl"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«in dem» بتتختصر إزاي؟",
+   "options": [
+    "im",
+    "am",
+    "ins",
+    "ans"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l24_w05.mp3",
+   "options": [
+    "جنب",
+    "جوه",
+    "على (ملزوق)",
+    "على (فوق)"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«جنب الصيدلية» =",
+   "options": [
+    "neben der Apotheke",
+    "neben dem Apotheke",
+    "neben die Apotheke",
+    "neben den Apotheke"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ساكن في المدينة",
+   "answer": "Ich wohne in der Stadt"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى hinter؟",
+   "options": [
+    "جنب",
+    "ورا",
+    "بين",
+    "فوق"
+   ],
+   "a": 1
+  }
+ ]
+}

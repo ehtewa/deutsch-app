@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l25",
+ "level": "A1",
+ "num": 25,
+ "title": "المقارنة والتفضيل",
+ "goal": "تقول أكبر، أصغر، أحسن، والأحسن خالص.",
+ "explain": [
+  {
+   "title": "المقارنة",
+   "body": "الصفة + er + als = أكتر من.\ngroß → größer als = أكبر من.\nbillig → billiger als = أرخص من.\nكلمات صغيرة بتاخد umlaut: alt → älter، groß → größer، jung → jünger."
+  },
+  {
+   "title": "التفضيل",
+   "body": "am + الصفة + sten = الأكتر.\nam größten = الأكبر.\nam besten = الأحسن.\nأو بـ bestimmte Artikel: der größte، die beste، das schönste.\nDas ist der beste Kaffee = ده أحسن قهوة."
+  },
+  {
+   "title": "صفات شاذة",
+   "body": "gut → besser → am besten.\nكمان: gern → lieber → am liebsten.\nIch trinke gern Tee، aber ich trinke lieber Kaffee = بحب الشاي، بس بحب القهوة أكتر."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "groß",
+   "ar": "كبير",
+   "ex_de": "Die Wohnung ist größer als meine Wohnung.",
+   "ex_ar": "الشقة أكبر من شقتي.",
+   "audio": "de/a1/l25_w01.mp3",
+   "ex_audio": "de/a1/l25_e01.mp3"
+  },
+  {
+   "de": "klein",
+   "ar": "صغير",
+   "ex_de": "Das Zimmer ist kleiner.",
+   "ex_ar": "الأوضة أصغر.",
+   "audio": "de/a1/l25_w02.mp3",
+   "ex_audio": "de/a1/l25_e02.mp3"
+  },
+  {
+   "de": "alt",
+   "ar": "قديم / عجوز",
+   "ex_de": "Mein Bruder ist älter als ich.",
+   "ex_ar": "أخويا أكبر مني.",
+   "audio": "de/a1/l25_w03.mp3",
+   "ex_audio": "de/a1/l25_e03.mp3"
+  },
+  {
+   "de": "billig",
+   "ar": "رخيص",
+   "ex_de": "Das ist billiger.",
+   "ex_ar": "ده أرخص.",
+   "audio": "de/a1/l25_w04.mp3",
+   "ex_audio": "de/a1/l25_e04.mp3"
+  },
+  {
+   "de": "teuer",
+   "ar": "غالي",
+   "ex_de": "Diese Jacke ist teurer.",
+   "ex_ar": "الجاكيت دي أغلى.",
+   "audio": "de/a1/l25_w05.mp3",
+   "ex_audio": "de/a1/l25_e05.mp3"
+  },
+  {
+   "de": "schnell",
+   "ar": "سريع",
+   "ex_de": "Der Zug ist schneller als der Bus.",
+   "ex_ar": "القطر أسرع من الأتوبيس.",
+   "audio": "de/a1/l25_w06.mp3",
+   "ex_audio": "de/a1/l25_e06.mp3"
+  },
+  {
+   "de": "besser",
+   "ar": "أحسن",
+   "ex_de": "Das ist besser.",
+   "ex_ar": "ده أحسن.",
+   "audio": "de/a1/l25_w07.mp3",
+   "ex_audio": "de/a1/l25_e07.mp3"
+  },
+  {
+   "de": "am besten",
+   "ar": "الأحسن خالص",
+   "ex_de": "Das ist am besten.",
+   "ex_ar": "ده الأحسن خالص.",
+   "audio": "de/a1/l25_w08.mp3",
+   "ex_audio": "de/a1/l25_e08.mp3"
+  },
+  {
+   "de": "lieber",
+   "ar": "أكتر (مفضّل)",
+   "ex_de": "Ich trinke lieber Tee.",
+   "ex_ar": "بفضل أشرب شاي.",
+   "audio": "de/a1/l25_w09.mp3",
+   "ex_audio": "de/a1/l25_e09.mp3"
+  },
+  {
+   "de": "als",
+   "ar": "من (في المقارنة)",
+   "ex_de": "Er ist größer als ich.",
+   "ex_ar": "هو أطول مني.",
+   "audio": "de/a1/l25_w10.mp3",
+   "ex_audio": "de/a1/l25_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Die Wohnung ist größer als meine Wohnung.",
+   "ar": "الشقة أكبر من شقتي.",
+   "audio": "de/a1/l25_s01.mp3"
+  },
+  {
+   "de": "Der Zug ist schneller als der Bus.",
+   "ar": "القطر أسرع من الأتوبيس.",
+   "audio": "de/a1/l25_s02.mp3"
+  },
+  {
+   "de": "Das ist billiger, aber nicht besser.",
+   "ar": "ده أرخص، بس مش أحسن.",
+   "audio": "de/a1/l25_s03.mp3"
+  },
+  {
+   "de": "Mein Bruder ist älter als ich.",
+   "ar": "أخويا أكبر مني.",
+   "audio": "de/a1/l25_s04.mp3"
+  },
+  {
+   "de": "Das ist der beste Kaffee in der Stadt.",
+   "ar": "ده أحسن قهوة في المدينة.",
+   "audio": "de/a1/l25_s05.mp3"
+  },
+  {
+   "de": "Ich trinke lieber Tee.",
+   "ar": "بفضل أشرب شاي.",
+   "audio": "de/a1/l25_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Zwei Wohnungen",
+  "de": "Ich habe zwei Wohnungen gesehen. Die erste ist größer, aber sie ist auch teurer. Die zweite ist kleiner und billiger, aber sie ist ruhiger und näher an der U-Bahn. Für mich ist die zweite Wohnung besser. Sie ist am besten für meine Familie.",
+  "ar": "شفت شقتين. الأولى أكبر، بس أغلى كمان. التانية أصغر وأرخص، بس أهدى وأقرب للمترو. بالنسبالي التانية أحسن. هي الأحسن لعيلتي.",
+  "notes": [
+   "näher an = أقرب لـ.",
+   "für mich = بالنسبالي.",
+   "ruhig = هادي."
+  ],
+  "audio": "de/a1/l25_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: أكبر من",
+   "answer": "größer als",
+   "hint": "الصفة + er + als"
+  },
+  {
+   "prompt": "اكتب بالألماني: أرخص من",
+   "answer": "billiger als",
+   "hint": "billig + er"
+  },
+  {
+   "prompt": "اكتب بالألماني: ده أحسن كتاب",
+   "answer": "Das ist das beste Buch",
+   "hint": "das beste"
+  },
+  {
+   "prompt": "اكتب بالألماني: هو أطول مني",
+   "answer": "Er ist größer als ich",
+   "hint": "als ich"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«أسرع من» =",
+   "options": [
+    "schneller als",
+    "schnell als",
+    "schneller wie",
+    "am schnellsten"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "صفة gut في المقارنة =",
+   "options": [
+    "guter",
+    "besser",
+    "mehr gut",
+    "am gut"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l25_w07.mp3",
+   "options": [
+    "كبير",
+    "صغير",
+    "قديم / عجوز",
+    "أحسن"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«الأحسن خالص» =",
+   "options": [
+    "besser",
+    "am besten",
+    "gut",
+    "sehr gut"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ده أرخص",
+   "answer": "Das ist billiger"
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich trinke lieber Tee» معناها:",
+   "options": [
+    "بشرب شاي",
+    "بفضل أشرب شاي",
+    "مش بشرب شاي",
+    "بشرب شاي كتير"
+   ],
+   "a": 1
+  }
+ ]
+}

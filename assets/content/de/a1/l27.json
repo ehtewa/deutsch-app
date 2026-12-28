@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l27",
+ "level": "A1",
+ "num": 27,
+ "title": "الأفعال الانعكاسية: sich freuen و sich treffen",
+ "goal": "تقول بتفرح، بتقابل، بتهتم، وبتلبس — بأفعال فيها «نفسي».",
+ "explain": [
+  {
+   "title": "إيه الفعل الانعكاسي؟",
+   "body": "فعل بترجع فاعله على نفسه، وبياخد ضمير انعكاسي:\nich → mich، du → dich، er/sie/es → sich، wir → uns، ihr → euch، sie/Sie → sich.\nIch freue mich = أنا مبسوط.\nDu freust dich = أنت مبسوط.\nWir treffen uns = إحنا بنتقابل."
+  },
+  {
+   "title": "أفعال مهمة",
+   "body": "sich freuen = يفرح.\nsich treffen = يتقابل.\nsich interessieren für = يهتم بـ.\nsich waschen = يغسل.\nsich anziehen = يلبس.\nsich ausruhen = يرتاح.\nsich beeilen = يستعجل."
+  },
+  {
+   "title": "أمثلة",
+   "body": "Ich freue mich auf den Urlaub = مبسوط للإجازة اللي جاية.\nWir treffen uns um acht = هنتقابل الساعة تمانية.\nIch interessiere mich für Musik = مهتم بالمزيكا.\nBeeil dich! = استعجل!"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "sich freuen",
+   "ar": "يفرح",
+   "ex_de": "Ich freue mich sehr.",
+   "ex_ar": "أنا مبسوط جداً.",
+   "audio": "de/a1/l27_w01.mp3",
+   "ex_audio": "de/a1/l27_e01.mp3"
+  },
+  {
+   "de": "sich treffen",
+   "ar": "يتقابل",
+   "ex_de": "Wir treffen uns um acht Uhr.",
+   "ex_ar": "هنتقابل الساعة تمانية.",
+   "audio": "de/a1/l27_w02.mp3",
+   "ex_audio": "de/a1/l27_e02.mp3"
+  },
+  {
+   "de": "sich interessieren",
+   "ar": "يهتم",
+   "ex_de": "Ich interessiere mich für Musik.",
+   "ex_ar": "مهتم بالمزيكا.",
+   "audio": "de/a1/l27_w03.mp3",
+   "ex_audio": "de/a1/l27_e03.mp3"
+  },
+  {
+   "de": "sich waschen",
+   "ar": "يغسل",
+   "ex_de": "Ich wasche mich morgens.",
+   "ex_ar": "بغسل الصبح.",
+   "audio": "de/a1/l27_w04.mp3",
+   "ex_audio": "de/a1/l27_e04.mp3"
+  },
+  {
+   "de": "sich anziehen",
+   "ar": "يلبس",
+   "ex_de": "Ich ziehe mich schnell an.",
+   "ex_ar": "بلبس بسرعة.",
+   "audio": "de/a1/l27_w05.mp3",
+   "ex_audio": "de/a1/l27_e05.mp3"
+  },
+  {
+   "de": "sich ausruhen",
+   "ar": "يرتاح",
+   "ex_de": "Am Sonntag ruhe ich mich aus.",
+   "ex_ar": "يوم الحد برتاح.",
+   "audio": "de/a1/l27_w06.mp3",
+   "ex_audio": "de/a1/l27_e06.mp3"
+  },
+  {
+   "de": "sich beeilen",
+   "ar": "يستعجل",
+   "ex_de": "Beeil dich, wir sind spät!",
+   "ex_ar": "استعجل، إحنا متأخرين!",
+   "audio": "de/a1/l27_w07.mp3",
+   "ex_audio": "de/a1/l27_e07.mp3"
+  },
+  {
+   "de": "der Urlaub",
+   "ar": "الإجازة",
+   "ex_de": "Ich freue mich auf den Urlaub.",
+   "ex_ar": "مبسوط للإجازة.",
+   "audio": "de/a1/l27_w08.mp3",
+   "ex_audio": "de/a1/l27_e08.mp3"
+  },
+  {
+   "de": "die Musik",
+   "ar": "المزيكا",
+   "ex_de": "Musik macht Spaß.",
+   "ex_ar": "المزيكا ممتعة.",
+   "audio": "de/a1/l27_w09.mp3",
+   "ex_audio": "de/a1/l27_e09.mp3"
+  },
+  {
+   "de": "der Termin",
+   "ar": "الميعاد",
+   "ex_de": "Wir treffen uns zum Termin.",
+   "ex_ar": "هنتقابل في الميعاد.",
+   "audio": "de/a1/l27_w10.mp3",
+   "ex_audio": "de/a1/l27_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich freue mich auf den Urlaub.",
+   "ar": "مبسوط للإجازة اللي جاية.",
+   "audio": "de/a1/l27_s01.mp3"
+  },
+  {
+   "de": "Wir treffen uns um acht Uhr vor dem Kino.",
+   "ar": "هنتقابل الساعة تمانية قصاد السينما.",
+   "audio": "de/a1/l27_s02.mp3"
+  },
+  {
+   "de": "Ich interessiere mich für Musik.",
+   "ar": "أنا مهتم بالمزيكا.",
+   "audio": "de/a1/l27_s03.mp3"
+  },
+  {
+   "de": "Am Sonntag ruhe ich mich aus.",
+   "ar": "يوم الحد برتاح.",
+   "audio": "de/a1/l27_s04.mp3"
+  },
+  {
+   "de": "Beeil dich, der Bus kommt!",
+   "ar": "استعجل، الأتوبيس جاي!",
+   "audio": "de/a1/l27_s05.mp3"
+  },
+  {
+   "de": "Er zieht sich schnell an.",
+   "ar": "هو بيلبس بسرعة.",
+   "audio": "de/a1/l27_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Ein freier Tag",
+  "de": "Am Samstag treffe ich mich mit meinem Freund. Wir freuen uns sehr, weil wir lange nicht zusammen waren. Am Morgen wasche ich mich und ziehe mich an. Dann ruhen wir uns im Park aus und sprechen über Musik. Ich interessiere mich für klassische Musik und er interessiert sich für Rock.",
+  "ar": "يوم السبت بتقابل مع صاحبي. إحنا مبسوطين جداً عشان مكناش مع بعض من فترة. الصبح بغسل وبلبس. بعد كده بنرتاح في الجنينة ونتكلم عن المزيكا. أنا مهتم بالمزيكا الكلاسيكية وهو مهتم بالروك.",
+  "notes": [
+   "lange nicht = من فترة طويلة.",
+   "zusammen = مع بعض.",
+   "klassisch = كلاسيكي."
+  ],
+  "audio": "de/a1/l27_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Ich freue ___ (أنا)",
+   "answer": "mich",
+   "hint": "ich → mich"
+  },
+  {
+   "prompt": "كمّل: Wir treffen ___ um acht (إحنا)",
+   "answer": "uns",
+   "hint": "wir → uns"
+  },
+  {
+   "prompt": "اكتب بالألماني: أنا مهتم بالمزيكا",
+   "answer": "Ich interessiere mich für Musik",
+   "hint": "sich interessieren für"
+  },
+  {
+   "prompt": "اكتب بالألماني: استعجل!",
+   "answer": "Beeil dich",
+   "hint": "sich beeilen"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "الضمير الانعكاسي مع du =",
+   "options": [
+    "mich",
+    "dich",
+    "sich",
+    "uns"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«هنتقابل» =",
+   "options": [
+    "Wir treffen uns",
+    "Wir treffen sich",
+    "Wir treffen mich",
+    "Wir treffen euch"
+   ],
+   "a": 0
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l27_w06.mp3",
+   "options": [
+    "يهتم",
+    "يرتاح",
+    "يفرح",
+    "يتقابل"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«Ich freue mich» معناها:",
+   "options": [
+    "أنا مبسوط",
+    "أنا تعبان",
+    "أنا جعان",
+    "أنا مشغول"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: أنا مهتم بالألماني",
+   "answer": "Ich interessiere mich für Deutsch"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى sich ausruhen؟",
+   "options": [
+    "يستعجل",
+    "يرتاح",
+    "يلبس",
+    "يغسل"
+   ],
+   "a": 1
+  }
+ ]
+}

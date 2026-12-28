@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l26",
+ "level": "A1",
+ "num": 26,
+ "title": "الجمل الفرعية: weil و dass",
+ "goal": "تقول «عشان» و«إن» وتربط جملتين، والفعل بيروح الآخر.",
+ "explain": [
+  {
+   "title": "weil = عشان",
+   "body": "weil بتربط سبب، والفعل المصرّف بيروح آخر الجملة.\nIch lerne Deutsch, weil ich in Deutschland arbeiten will = بتعلم ألماني عشان عايز أشتغل في ألمانيا.\nخد بالك: weil مش زي denn — denn بيسيب ترتيب الجملة عادي، لكن weil بيبعت الفعل للآخر."
+  },
+  {
+   "title": "dass = إن",
+   "body": "dass بتبدأ جملة مفعول، والفعل بيروح الآخر.\nIch denke, dass er kommt = أعتقد إنه جاي.\nIch weiß, dass du Recht hast = أنا عارف إنك معاك حق.\nIch hoffe, dass es klappt = أتمنى إنها تظبط."
+  },
+  {
+   "title": "ترتيب الجملة",
+   "body": "الجملة الأساسية الأول، وبعدين الكلمة الرابطة، وبعدين الفاعل، والفعل آخر حاجة.\nIch bleibe zu Hause, weil ich krank bin = هفضل في البيت عشان أنا عيان.\nلو الجملة الفرعية جت الأول: Weil ich krank bin, bleibe ich zu Hause — الفعل بعد الفاصلة بييجي على طول."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "weil",
+   "ar": "عشان",
+   "ex_de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten will.",
+   "ex_ar": "بتعلم ألماني عشان عايز أشتغل في ألمانيا.",
+   "audio": "de/a1/l26_w01.mp3",
+   "ex_audio": "de/a1/l26_e01.mp3"
+  },
+  {
+   "de": "dass",
+   "ar": "إن",
+   "ex_de": "Ich denke, dass er kommt.",
+   "ex_ar": "أعتقد إنه جاي.",
+   "audio": "de/a1/l26_w02.mp3",
+   "ex_audio": "de/a1/l26_e02.mp3"
+  },
+  {
+   "de": "denn",
+   "ar": "لأن (من غير ما تغير الترتيب)",
+   "ex_de": "Ich bleibe zu Hause, denn ich bin krank.",
+   "ex_ar": "هفضل في البيت لأني عيان.",
+   "audio": "de/a1/l26_w03.mp3",
+   "ex_audio": "de/a1/l26_e03.mp3"
+  },
+  {
+   "de": "die Meinung",
+   "ar": "الرأي",
+   "ex_de": "Meine Meinung ist anders.",
+   "ex_ar": "رأيي مختلف.",
+   "audio": "de/a1/l26_w04.mp3",
+   "ex_audio": "de/a1/l26_e04.mp3"
+  },
+  {
+   "de": "denken",
+   "ar": "يفكر / يعتقد",
+   "ex_de": "Ich denke, dass das gut ist.",
+   "ex_ar": "أعتقد إن ده كويس.",
+   "audio": "de/a1/l26_w05.mp3",
+   "ex_audio": "de/a1/l26_e05.mp3"
+  },
+  {
+   "de": "hoffen",
+   "ar": "يتمنى",
+   "ex_de": "Ich hoffe, dass du kommst.",
+   "ex_ar": "أتمنى إنك تيجي.",
+   "audio": "de/a1/l26_w06.mp3",
+   "ex_audio": "de/a1/l26_e06.mp3"
+  },
+  {
+   "de": "wissen",
+   "ar": "يعرف",
+   "ex_de": "Ich weiß, dass er hier wohnt.",
+   "ex_ar": "عارف إنه ساكن هنا.",
+   "audio": "de/a1/l26_w07.mp3",
+   "ex_audio": "de/a1/l26_e07.mp3"
+  },
+  {
+   "de": "der Grund",
+   "ar": "السبب",
+   "ex_de": "Was ist der Grund?",
+   "ex_ar": "السبب إيه؟",
+   "audio": "de/a1/l26_w08.mp3",
+   "ex_audio": "de/a1/l26_e08.mp3"
+  },
+  {
+   "de": "vielleicht",
+   "ar": "يمكن",
+   "ex_de": "Vielleicht kommt er später.",
+   "ex_ar": "يمكن ييجي بعدين.",
+   "audio": "de/a1/l26_w09.mp3",
+   "ex_audio": "de/a1/l26_e09.mp3"
+  },
+  {
+   "de": "natürlich",
+   "ar": "طبعاً",
+   "ex_de": "Natürlich helfe ich dir.",
+   "ex_ar": "طبعاً هساعدك.",
+   "audio": "de/a1/l26_w10.mp3",
+   "ex_audio": "de/a1/l26_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten will.",
+   "ar": "بتعلم ألماني عشان عايز أشتغل في ألمانيا.",
+   "audio": "de/a1/l26_s01.mp3"
+  },
+  {
+   "de": "Ich bleibe zu Hause, weil ich krank bin.",
+   "ar": "هفضل في البيت عشان أنا عيان.",
+   "audio": "de/a1/l26_s02.mp3"
+  },
+  {
+   "de": "Ich denke, dass das eine gute Idee ist.",
+   "ar": "أعتقد إن دي فكرة كويسة.",
+   "audio": "de/a1/l26_s03.mp3"
+  },
+  {
+   "de": "Ich hoffe, dass du morgen kommst.",
+   "ar": "أتمنى إنك تيجي بكرة.",
+   "audio": "de/a1/l26_s04.mp3"
+  },
+  {
+   "de": "Ich weiß, dass er Recht hat.",
+   "ar": "أنا عارف إنه معاه حق.",
+   "audio": "de/a1/l26_s05.mp3"
+  },
+  {
+   "de": "Vielleicht kommt er später, weil er arbeiten muss.",
+   "ar": "يمكن ييجي بعدين عشان لازم يشتغل.",
+   "audio": "de/a1/l26_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Warum Deutsch?",
+  "de": "Ich lerne Deutsch, weil ich in Deutschland studieren möchte. Ich denke, dass die Sprache sehr wichtig ist. Meine Familie sagt, dass ich viel üben muss. Ich hoffe, dass ich die Prüfung im Sommer mache. Ich bin sicher, dass es klappt, weil ich jeden Tag lerne.",
+  "ar": "بتعلم ألماني عشان عايز أدرس في ألمانيا. أعتقد إن اللغة مهمة جداً. أهلي بيقولوا إني لازم أتمرن كتير. أتمنى إني أعمل الامتحان في الصيف. أنا متأكد إنها هتظبط عشان بتعلم كل يوم.",
+  "notes": [
+   "studieren = يدرس في جامعة.",
+   "die Prüfung = الامتحان.",
+   "es klappt = بتظبط / بتنجح."
+  ],
+  "audio": "de/a1/l26_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Ich lerne Deutsch, ___ ich in Deutschland arbeiten will.",
+   "answer": "weil",
+   "hint": "عشان"
+  },
+  {
+   "prompt": "كمّل: Ich denke, ___ das gut ist.",
+   "answer": "dass",
+   "hint": "إن"
+  },
+  {
+   "prompt": "اكتب بالألماني: هفضل في البيت عشان أنا عيان",
+   "answer": "Ich bleibe zu Hause, weil ich krank bin",
+   "hint": "الفعل في الآخر بعد weil"
+  },
+  {
+   "prompt": "اكتب بالألماني: أتمنى إنك تيجي",
+   "answer": "Ich hoffe, dass du kommst",
+   "hint": "dass + الفعل في الآخر"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "بعد weil الفعل بيقعد فين؟",
+   "options": [
+    "أول الجملة",
+    "تاني كلمة",
+    "آخر الجملة",
+    "قبل الفاعل"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "الجملة الصح:",
+   "options": [
+    "Ich bleibe zu Hause, weil ich bin krank",
+    "Ich bleibe zu Hause, weil ich krank bin",
+    "Ich bleibe zu Hause, weil bin ich krank",
+    "Ich bleibe zu Hause, weil krank ich bin"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l26_w06.mp3",
+   "options": [
+    "إن",
+    "لأن (من غير ما تغير الترتيب)",
+    "يتمنى",
+    "عشان"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«dass» معناها:",
+   "options": [
+    "عشان",
+    "إن",
+    "لكن",
+    "يمكن"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: أعتقد إنه جاي",
+   "answer": "Ich denke, dass er kommt"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه الفرق بين weil و denn؟",
+   "options": [
+    "مفيش فرق",
+    "weil بيبعت الفعل للآخر وdenn لأ",
+    "denn بيبعت الفعل للآخر وweil لأ",
+    "denn مش بتستخدم في الكلام"
+   ],
+   "a": 1
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l23",
+ "level": "A1",
+ "num": 23,
+ "title": "الشغل والتقديم على وظيفة",
+ "goal": "تتكلم عن شغلك وخبرتك وتقدم على وظيفة.",
+ "explain": [
+  {
+   "title": "المهن",
+   "body": "der Lehrer = مدرس.\nder Arzt = دكتور.\nder Ingenieur = مهندس.\nder Verkäufer = بياع.\nder Koch = طباخ.\nder Fahrer = سواق.\nخد بالك: مع المهنة مفيش أداة: Ich bin Lehrer."
+  },
+  {
+   "title": "تتكلم عن شغلك",
+   "body": "Ich arbeite als Ingenieur = بشتغل مهندس.\nIch arbeite bei einer Firma in Kairo = بشتغل في شركة في القاهرة.\nIch habe drei Jahre Erfahrung = عندي تلات سنين خبرة.\nIch arbeite seit 2020 hier = بشتغل هنا من ٢٠٢٠."
+  },
+  {
+   "title": "التقديم",
+   "body": "Ich suche eine Stelle = بدور على وظيفة.\nIch möchte mich bewerben = عايز أقدم.\nder Lebenslauf = السيرة الذاتية.\ndas Bewerbungsgespräch = المقابلة.\nIch schicke meine Unterlagen = هبعت أوراقي."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "die Stelle",
+   "ar": "الوظيفة",
+   "ex_de": "Ich suche eine Stelle.",
+   "ex_ar": "بدور على وظيفة.",
+   "audio": "de/a1/l23_w01.mp3",
+   "ex_audio": "de/a1/l23_e01.mp3"
+  },
+  {
+   "de": "die Firma",
+   "ar": "الشركة",
+   "ex_de": "Ich arbeite bei einer Firma.",
+   "ex_ar": "بشتغل في شركة.",
+   "audio": "de/a1/l23_w02.mp3",
+   "ex_audio": "de/a1/l23_e02.mp3"
+  },
+  {
+   "de": "die Erfahrung",
+   "ar": "الخبرة",
+   "ex_de": "Ich habe viel Erfahrung.",
+   "ex_ar": "عندي خبرة كبيرة.",
+   "audio": "de/a1/l23_w03.mp3",
+   "ex_audio": "de/a1/l23_e03.mp3"
+  },
+  {
+   "de": "der Lebenslauf",
+   "ar": "السيرة الذاتية",
+   "ex_de": "Hier ist mein Lebenslauf.",
+   "ex_ar": "دي سيرتي الذاتية.",
+   "audio": "de/a1/l23_w04.mp3",
+   "ex_audio": "de/a1/l23_e04.mp3"
+  },
+  {
+   "de": "das Bewerbungsgespräch",
+   "ar": "المقابلة",
+   "ex_de": "Ich habe morgen ein Bewerbungsgespräch.",
+   "ex_ar": "عندي مقابلة بكرة.",
+   "audio": "de/a1/l23_w05.mp3",
+   "ex_audio": "de/a1/l23_e05.mp3"
+  },
+  {
+   "de": "der Beruf",
+   "ar": "المهنة",
+   "ex_de": "Was ist Ihr Beruf?",
+   "ex_ar": "مهنتك إيه؟",
+   "audio": "de/a1/l23_w06.mp3",
+   "ex_audio": "de/a1/l23_e06.mp3"
+  },
+  {
+   "de": "das Gehalt",
+   "ar": "المرتب",
+   "ex_de": "Das Gehalt ist gut.",
+   "ex_ar": "المرتب كويس.",
+   "audio": "de/a1/l23_w07.mp3",
+   "ex_audio": "de/a1/l23_e07.mp3"
+  },
+  {
+   "de": "die Arbeitszeit",
+   "ar": "مواعيد الشغل",
+   "ex_de": "Die Arbeitszeit ist von acht bis fünf.",
+   "ex_ar": "مواعيد الشغل من تمانية لخمسة.",
+   "audio": "de/a1/l23_w08.mp3",
+   "ex_audio": "de/a1/l23_e08.mp3"
+  },
+  {
+   "de": "sich bewerben",
+   "ar": "يقدم على وظيفة",
+   "ex_de": "Ich möchte mich bewerben.",
+   "ex_ar": "عايز أقدم على الوظيفة.",
+   "audio": "de/a1/l23_w09.mp3",
+   "ex_audio": "de/a1/l23_e09.mp3"
+  },
+  {
+   "de": "die Unterlagen",
+   "ar": "الأوراق",
+   "ex_de": "Ich schicke meine Unterlagen.",
+   "ex_ar": "هبعت أوراقي.",
+   "audio": "de/a1/l23_w10.mp3",
+   "ex_audio": "de/a1/l23_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich arbeite als Ingenieur bei einer Firma in Kairo.",
+   "ar": "بشتغل مهندس في شركة في القاهرة.",
+   "audio": "de/a1/l23_s01.mp3"
+  },
+  {
+   "de": "Ich habe fünf Jahre Erfahrung.",
+   "ar": "عندي خمس سنين خبرة.",
+   "audio": "de/a1/l23_s02.mp3"
+  },
+  {
+   "de": "Ich suche eine neue Stelle.",
+   "ar": "بدور على وظيفة جديدة.",
+   "audio": "de/a1/l23_s03.mp3"
+  },
+  {
+   "de": "Ich möchte mich um die Stelle bewerben.",
+   "ar": "عايز أقدم على الوظيفة دي.",
+   "audio": "de/a1/l23_s04.mp3"
+  },
+  {
+   "de": "Ich habe morgen ein Bewerbungsgespräch.",
+   "ar": "عندي مقابلة بكرة.",
+   "audio": "de/a1/l23_s05.mp3"
+  },
+  {
+   "de": "Die Arbeitszeit ist von acht bis fünf Uhr.",
+   "ar": "مواعيد الشغل من تمانية لخمسة.",
+   "audio": "de/a1/l23_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Bewerbung",
+  "de": "Guten Tag, ich heiße Ahmed und ich komme aus Ägypten. Ich bin Ingenieur und ich arbeite seit fünf Jahren bei einer Firma in Kairo. Ich spreche Arabisch, Englisch und ein bisschen Deutsch. Ich suche eine Stelle in Deutschland. Hier ist mein Lebenslauf und hier sind meine Unterlagen.",
+  "ar": "نهارك سعيد، اسمي أحمد وأنا من مصر. أنا مهندس وبشتغل من خمس سنين في شركة في القاهرة. بتكلم عربي وإنجليزي وألماني شوية. بدور على وظيفة في ألمانيا. دي سيرتي الذاتية ودي أوراقي.",
+  "notes": [
+   "seit fünf Jahren = من خمس سنين.",
+   "die Stelle = الوظيفة.",
+   "ein bisschen = شوية."
+  ],
+  "audio": "de/a1/l23_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: بدور على وظيفة",
+   "answer": "Ich suche eine Stelle",
+   "hint": "die Stelle"
+  },
+  {
+   "prompt": "اكتب بالألماني: عندي خبرة",
+   "answer": "Ich habe Erfahrung",
+   "hint": "die Erfahrung"
+  },
+  {
+   "prompt": "اكتب بالألماني: عندي مقابلة بكرة",
+   "answer": "Ich habe morgen ein Bewerbungsgespräch",
+   "hint": "das Bewerbungsgespräch"
+  },
+  {
+   "prompt": "اكتب بالألماني: أنا مهندس",
+   "answer": "Ich bin Ingenieur",
+   "hint": "من غير أداة"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى der Lebenslauf؟",
+   "options": [
+    "الوظيفة",
+    "السيرة الذاتية",
+    "المقابلة",
+    "المرتب"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«أنا مهندس» =",
+   "options": [
+    "Ich bin ein Ingenieur",
+    "Ich bin Ingenieur",
+    "Ich habe Ingenieur",
+    "Ich arbeite Ingenieur"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l23_w03.mp3",
+   "options": [
+    "السيرة الذاتية",
+    "الخبرة",
+    "الوظيفة",
+    "الشركة"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«بشتغل في شركة» =",
+   "options": [
+    "Ich arbeite bei einer Firma",
+    "Ich arbeite in einer Firma",
+    "Ich bin einer Firma",
+    "Ich suche einer Firma"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: عندي خمس سنين خبرة",
+   "answer": "Ich habe fünf Jahre Erfahrung"
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى das Gehalt؟",
+   "options": [
+    "المرتب",
+    "الشغل",
+    "السيرة",
+    "الشركة"
+   ],
+   "a": 0
+  }
+ ]
+}

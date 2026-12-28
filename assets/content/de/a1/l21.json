@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l21",
+ "level": "A1",
+ "num": 21,
+ "title": "عند الدكتور",
+ "goal": "تشرح إنك تعبان، تفهم الدكتور، وتشتري الدوا.",
+ "explain": [
+  {
+   "title": "تشرح إيه اللي بتحس بيه",
+   "body": "Ich fühle mich nicht gut = حاسس إني مش كويس.\nIch habe Kopfschmerzen = عندي صداع.\nIch habe Bauchschmerzen = عندي وجع في بطني.\nIch habe Fieber = عندي سخونية.\nMir ist schlecht = حاسس إني هأستفرغ.\nخد بالك: الألم بيتقال بـ Schmerzen + الجزء: Kopfschmerzen، Zahnschmerzen، Halsschmerzen."
+  },
+  {
+   "title": "عند الدكتور",
+   "body": "Ich brauche einen Termin = محتاج ميعاد.\nIch möchte einen Termin machen = عايز أحجز ميعاد.\nWas fehlt Ihnen? = بتشتكي من إيه؟ (سؤال الدكتور)\nSeit wann? = من إمتى؟\nMachen Sie den Mund auf = افتح بقك.\nNehmen Sie diese Tabletten = خد الحبوب دي."
+  },
+  {
+   "title": "الدوا والصيدلية",
+   "body": "das Rezept = الروشتة.\ndie Apotheke = الصيدلية.\ndie Tabletten = الحبوب.\nzweimal täglich = مرتين في اليوم.\nnach dem Essen = بعد الأكل.\ndrei Tage lang = لمدة تلات أيام.\nGute Besserung! = سلامتك / ربنا يشفيك."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "der Kopf",
+   "ar": "الراس",
+   "ex_de": "Ich habe Kopfschmerzen.",
+   "ex_ar": "عندي صداع.",
+   "audio": "de/a1/l21_w01.mp3",
+   "ex_audio": "de/a1/l21_e01.mp3"
+  },
+  {
+   "de": "der Bauch",
+   "ar": "البطن",
+   "ex_de": "Mein Bauch tut weh.",
+   "ex_ar": "بطني بتوجعني.",
+   "audio": "de/a1/l21_w02.mp3",
+   "ex_audio": "de/a1/l21_e02.mp3"
+  },
+  {
+   "de": "der Hals",
+   "ar": "الزور",
+   "ex_de": "Ich habe Halsschmerzen.",
+   "ex_ar": "عندي وجع في زوري.",
+   "audio": "de/a1/l21_w03.mp3",
+   "ex_audio": "de/a1/l21_e03.mp3"
+  },
+  {
+   "de": "das Fieber",
+   "ar": "السخونية",
+   "ex_de": "Ich habe Fieber.",
+   "ex_ar": "عندي سخونية.",
+   "audio": "de/a1/l21_w04.mp3",
+   "ex_audio": "de/a1/l21_e04.mp3"
+  },
+  {
+   "de": "krank",
+   "ar": "عيان",
+   "ex_de": "Ich bin krank.",
+   "ex_ar": "أنا عيان.",
+   "audio": "de/a1/l21_w05.mp3",
+   "ex_audio": "de/a1/l21_e05.mp3"
+  },
+  {
+   "de": "der Termin",
+   "ar": "الميعاد",
+   "ex_de": "Ich möchte einen Termin machen.",
+   "ex_ar": "عايز أحجز ميعاد.",
+   "audio": "de/a1/l21_w06.mp3",
+   "ex_audio": "de/a1/l21_e06.mp3"
+  },
+  {
+   "de": "das Rezept",
+   "ar": "الروشتة",
+   "ex_de": "Der Arzt schreibt ein Rezept.",
+   "ex_ar": "الدكتور بيكتب روشتة.",
+   "audio": "de/a1/l21_w07.mp3",
+   "ex_audio": "de/a1/l21_e07.mp3"
+  },
+  {
+   "de": "die Apotheke",
+   "ar": "الصيدلية",
+   "ex_de": "Die Apotheke ist nebenan.",
+   "ex_ar": "الصيدلية جنبنا.",
+   "audio": "de/a1/l21_w08.mp3",
+   "ex_audio": "de/a1/l21_e08.mp3"
+  },
+  {
+   "de": "die Tabletten",
+   "ar": "الحبوب",
+   "ex_de": "Nehmen Sie die Tabletten nach dem Essen.",
+   "ex_ar": "خد الحبوب بعد الأكل.",
+   "audio": "de/a1/l21_w09.mp3",
+   "ex_audio": "de/a1/l21_e09.mp3"
+  },
+  {
+   "de": "sich fühlen",
+   "ar": "يحس",
+   "ex_de": "Ich fühle mich nicht gut.",
+   "ex_ar": "حاسس إني مش كويس.",
+   "audio": "de/a1/l21_w10.mp3",
+   "ex_audio": "de/a1/l21_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich fühle mich nicht gut.",
+   "ar": "حاسس إني مش كويس.",
+   "audio": "de/a1/l21_s01.mp3"
+  },
+  {
+   "de": "Ich habe seit gestern Kopfschmerzen.",
+   "ar": "عندي صداع من امبارح.",
+   "audio": "de/a1/l21_s02.mp3"
+  },
+  {
+   "de": "Ich möchte einen Termin beim Arzt machen.",
+   "ar": "عايز أحجز ميعاد عند الدكتور.",
+   "audio": "de/a1/l21_s03.mp3"
+  },
+  {
+   "de": "Was fehlt Ihnen?",
+   "ar": "بتشتكي من إيه؟",
+   "audio": "de/a1/l21_s04.mp3"
+  },
+  {
+   "de": "Nehmen Sie die Tabletten zweimal täglich.",
+   "ar": "خد الحبوب مرتين في اليوم.",
+   "audio": "de/a1/l21_s05.mp3"
+  },
+  {
+   "de": "Gute Besserung!",
+   "ar": "سلامتك!",
+   "audio": "de/a1/l21_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Beim Arzt",
+  "de": "Guten Tag, ich fühle mich nicht gut. Ich habe Kopfschmerzen und Fieber. Seit wann? Seit zwei Tagen. Der Arzt sagt: Sie sind erkältet. Nehmen Sie diese Tabletten zweimal täglich nach dem Essen und trinken Sie viel Wasser. Hier ist das Rezept. Gute Besserung!",
+  "ar": "نهارك سعيد، حاسس إني مش كويس. عندي صداع وسخونية. من إمتى؟ من يومين. الدكتور بيقول: عندك برد. خد الحبوب دي مرتين في اليوم بعد الأكل واشرب مية كتير. دي الروشتة. سلامتك!",
+  "notes": [
+   "erkältet = عنده برد.",
+   "seit = من (وقت).",
+   "viel Wasser = مية كتير."
+  ],
+  "audio": "de/a1/l21_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: عندي صداع",
+   "answer": "Ich habe Kopfschmerzen",
+   "hint": "Kopf + Schmerzen"
+  },
+  {
+   "prompt": "اكتب بالألماني: أنا عيان",
+   "answer": "Ich bin krank",
+   "hint": "krank"
+  },
+  {
+   "prompt": "اكتب بالألماني: عايز ميعاد عند الدكتور",
+   "answer": "Ich möchte einen Termin beim Arzt",
+   "hint": "beim Arzt"
+  },
+  {
+   "prompt": "اكتب بالألماني: الصيدلية فين؟",
+   "answer": "Wo ist die Apotheke",
+   "hint": "Wo ist ...?"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«عندي سخونية» =",
+   "options": [
+    "Ich habe Fieber",
+    "Ich habe Hunger",
+    "Ich habe Zeit",
+    "Ich habe Angst"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى die Apotheke؟",
+   "options": [
+    "المستشفى",
+    "الصيدلية",
+    "الروشتة",
+    "الدكتور"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l21_w04.mp3",
+   "options": [
+    "الراس",
+    "البطن",
+    "الزور",
+    "السخونية"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«مرتين في اليوم» =",
+   "options": [
+    "zweimal täglich",
+    "zwei Tage lang",
+    "zweimal pro Woche",
+    "zwei Stunden"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: أنا حاسس إني مش كويس",
+   "answer": "Ich fühle mich nicht gut"
+  },
+  {
+   "type": "mcq",
+   "q": "الدكتور بيقول «Was fehlt Ihnen?» يعني بيسألك:",
+   "options": [
+    "اسمك إيه؟",
+    "بتشتكي من إيه؟",
+    "عندك كام سنة؟",
+    "ساكن فين؟"
+   ],
+   "a": 1
+  }
+ ]
+}

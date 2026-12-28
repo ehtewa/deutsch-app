@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "languages": [
   {
    "code": "de",
@@ -169,6 +169,86 @@
        "title": "الطريق والمواصلات",
        "goal": "تسأل عن مكان، تفهم الرد، وتركب الأتوبيس والمترو.",
        "file": "de/a1/l20.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l21",
+       "num": 21,
+       "title": "عند الدكتور",
+       "goal": "تشرح إنك تعبان، تفهم الدكتور، وتشتري الدوا.",
+       "file": "de/a1/l21.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l22",
+       "num": 22,
+       "title": "السكن والإيجار",
+       "goal": "تتكلم عن شقتك، تفهم إعلان سكن، وتتفق مع صاحب الشقة.",
+       "file": "de/a1/l22.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l23",
+       "num": 23,
+       "title": "الشغل والتقديم على وظيفة",
+       "goal": "تتكلم عن شغلك وخبرتك وتقدم على وظيفة.",
+       "file": "de/a1/l23.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l24",
+       "num": 24,
+       "title": "حروف الجر المكانية مع Dativ",
+       "goal": "تقول فوق وتحت وجنب وقصاد، وفي البيت وفي الشغل.",
+       "file": "de/a1/l24.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l25",
+       "num": 25,
+       "title": "المقارنة والتفضيل",
+       "goal": "تقول أكبر، أصغر، أحسن، والأحسن خالص.",
+       "file": "de/a1/l25.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l26",
+       "num": 26,
+       "title": "الجمل الفرعية: weil و dass",
+       "goal": "تقول «عشان» و«إن» وتربط جملتين، والفعل بيروح الآخر.",
+       "file": "de/a1/l26.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l27",
+       "num": 27,
+       "title": "الأفعال الانعكاسية: sich freuen و sich treffen",
+       "goal": "تقول بتفرح، بتقابل، بتهتم، وبتلبس — بأفعال فيها «نفسي».",
+       "file": "de/a1/l27.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l28",
+       "num": 28,
+       "title": "أفعال بتيجي مع Dativ",
+       "goal": "تقول بيعجبني، بيساعدني، بتاعتي، وبيقوله.",
+       "file": "de/a1/l28.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l29",
+       "num": 29,
+       "title": "السفر والإجازة",
+       "goal": "تحجز أوضة، تسأل عن التذكرة، وتدير رحلتك.",
+       "file": "de/a1/l29.json",
+       "available": true
+      },
+      {
+       "id": "de-a1-l30",
+       "num": 30,
+       "title": "مراجعة A1 وامتحان المستوى",
+       "goal": "تراجع كل اللي خدته وتختبر نفسك في امتحان كامل.",
+       "file": "de/a1/l30.json",
        "available": true
       }
      ]

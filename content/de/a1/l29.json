@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l29",
+ "level": "A1",
+ "num": 29,
+ "title": "السفر والإجازة",
+ "goal": "تحجز أوضة، تسأل عن التذكرة، وتدير رحلتك.",
+ "explain": [
+  {
+   "title": "في الفندق",
+   "body": "Ich möchte ein Zimmer reservieren = عايز أحجز أوضة.\nHaben Sie ein Zimmer frei? = عندك أوضة فاضية؟\nEin Einzelzimmer / ein Doppelzimmer = أوضة فردية / مزدوجة.\nWie lange bleiben Sie? = هتقعد قد إيه؟\nFür zwei Nächte = لمدة ليلتين.\nIst das Frühstück inklusive? = الفطار داخل؟"
+  },
+  {
+   "title": "التذاكر",
+   "body": "Ich möchte eine Fahrkarte nach Berlin = عايز تذكرة لبرلين.\neinfach oder hin und zurück? = اتجاه واحد ولا رايح جاي؟\nWann fährt der nächste Zug? = القطر الجاي إمتى؟\nVon Gleis drei = من رصيف تلاتة.\nDer Zug hat Verspätung = القطر متأخر."
+  },
+  {
+   "title": "في السفر",
+   "body": "der Koffer = الشنطة.\nder Pass = الباسبور.\ndas Flugzeug = الطيارة.\nder Flughafen = المطار.\nIch fliege nach Deutschland = بطير ألمانيا.\nIch packe meinen Koffer = بحزم شنطتي.\nGute Reise! = رحلة سعيدة!"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "das Hotel",
+   "ar": "الفندق",
+   "ex_de": "Das Hotel ist im Zentrum.",
+   "ex_ar": "الفندق في وسط البلد.",
+   "audio": "de/a1/l29_w01.mp3",
+   "ex_audio": "de/a1/l29_e01.mp3"
+  },
+  {
+   "de": "das Zimmer",
+   "ar": "الأوضة",
+   "ex_de": "Ich möchte ein Zimmer reservieren.",
+   "ex_ar": "عايز أحجز أوضة.",
+   "audio": "de/a1/l29_w02.mp3",
+   "ex_audio": "de/a1/l29_e02.mp3"
+  },
+  {
+   "de": "die Nacht",
+   "ar": "الليلة",
+   "ex_de": "Wir bleiben zwei Nächte.",
+   "ex_ar": "هنقعد ليلتين.",
+   "audio": "de/a1/l29_w03.mp3",
+   "ex_audio": "de/a1/l29_e03.mp3"
+  },
+  {
+   "de": "die Fahrkarte",
+   "ar": "التذكرة",
+   "ex_de": "Ich möchte eine Fahrkarte nach Berlin.",
+   "ex_ar": "عايز تذكرة لبرلين.",
+   "audio": "de/a1/l29_w04.mp3",
+   "ex_audio": "de/a1/l29_e04.mp3"
+  },
+  {
+   "de": "der Zug",
+   "ar": "القطر",
+   "ex_de": "Der Zug fährt um acht Uhr.",
+   "ex_ar": "القطر بيقوم الساعة تمانية.",
+   "audio": "de/a1/l29_w05.mp3",
+   "ex_audio": "de/a1/l29_e05.mp3"
+  },
+  {
+   "de": "der Flughafen",
+   "ar": "المطار",
+   "ex_de": "Der Flughafen ist weit.",
+   "ex_ar": "المطار بعيد.",
+   "audio": "de/a1/l29_w06.mp3",
+   "ex_audio": "de/a1/l29_e06.mp3"
+  },
+  {
+   "de": "der Koffer",
+   "ar": "الشنطة",
+   "ex_de": "Mein Koffer ist schwer.",
+   "ex_ar": "شنطتي تقيلة.",
+   "audio": "de/a1/l29_w07.mp3",
+   "ex_audio": "de/a1/l29_e07.mp3"
+  },
+  {
+   "de": "der Pass",
+   "ar": "الباسبور",
+   "ex_de": "Hier ist mein Pass.",
+   "ex_ar": "ده باسبوري.",
+   "audio": "de/a1/l29_w08.mp3",
+   "ex_audio": "de/a1/l29_e08.mp3"
+  },
+  {
+   "de": "die Reise",
+   "ar": "الرحلة",
+   "ex_de": "Die Reise war schön.",
+   "ex_ar": "الرحلة كانت حلوة.",
+   "audio": "de/a1/l29_w09.mp3",
+   "ex_audio": "de/a1/l29_e09.mp3"
+  },
+  {
+   "de": "reservieren",
+   "ar": "يحجز",
+   "ex_de": "Ich möchte ein Zimmer reservieren.",
+   "ex_ar": "عايز أحجز أوضة.",
+   "audio": "de/a1/l29_w10.mp3",
+   "ex_audio": "de/a1/l29_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich möchte ein Zimmer reservieren.",
+   "ar": "عايز أحجز أوضة.",
+   "audio": "de/a1/l29_s01.mp3"
+  },
+  {
+   "de": "Wie lange bleiben Sie?",
+   "ar": "هتقعد قد إيه؟",
+   "audio": "de/a1/l29_s02.mp3"
+  },
+  {
+   "de": "Ich möchte eine Fahrkarte nach Berlin.",
+   "ar": "عايز تذكرة لبرلين.",
+   "audio": "de/a1/l29_s03.mp3"
+  },
+  {
+   "de": "Wann fährt der nächste Zug?",
+   "ar": "القطر الجاي بيقوم إمتى؟",
+   "audio": "de/a1/l29_s04.mp3"
+  },
+  {
+   "de": "Ist das Frühstück inklusive?",
+   "ar": "الفطار داخل؟",
+   "audio": "de/a1/l29_s05.mp3"
+  },
+  {
+   "de": "Gute Reise!",
+   "ar": "رحلة سعيدة!",
+   "audio": "de/a1/l29_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Urlaub in Berlin",
+  "de": "Im Juli fahre ich nach Berlin. Ich habe ein Hotel im Zentrum reserviert. Das Zimmer kostet 90 Euro pro Nacht und das Frühstück ist inklusive. Ich bleibe vier Nächte. Ich fahre mit dem Zug, weil das billiger ist. Ich habe schon eine Fahrkarte gekauft. Mein Koffer ist noch nicht gepackt.",
+  "ar": "في يوليو بسافر برلين. حجزت فندق في وسط البلد. الأوضة بـ ٩٠ يورو في الليلة والفطار داخل. هقعد أربع ليالي. بسافر بالقطر عشان أرخص. اشتريت تذكرة خلاص. شنطتي لسه محزمتهاش.",
+  "notes": [
+   "pro Nacht = في الليلة.",
+   "schon = خلاص.",
+   "packen = يحزم."
+  ],
+  "audio": "de/a1/l29_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: عايز أحجز أوضة",
+   "answer": "Ich möchte ein Zimmer reservieren",
+   "hint": "reservieren"
+  },
+  {
+   "prompt": "اكتب بالألماني: عايز تذكرة لبرلين",
+   "answer": "Ich möchte eine Fahrkarte nach Berlin",
+   "hint": "nach Berlin"
+  },
+  {
+   "prompt": "اكتب بالألماني: الفطار داخل؟",
+   "answer": "Ist das Frühstück inklusive",
+   "hint": "inklusive"
+  },
+  {
+   "prompt": "اكتب بالألماني: أنا بسافر ألمانيا",
+   "answer": "Ich fahre nach Deutschland",
+   "hint": "nach Deutschland"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«هتقعد قد إيه؟» =",
+   "options": [
+    "Wie lange bleiben Sie?",
+    "Wie viel kostet das?",
+    "Wann kommen Sie?",
+    "Wo wohnen Sie?"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "إيه معنى die Fahrkarte؟",
+   "options": [
+    "الشنطة",
+    "التذكرة",
+    "الفندق",
+    "المطار"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l29_w03.mp3",
+   "options": [
+    "الفندق",
+    "الأوضة",
+    "التذكرة",
+    "الليلة"
+   ],
+   "a": 3
+  },
+  {
+   "type": "mcq",
+   "q": "«أوضة ليلتين» =",
+   "options": [
+    "ein Zimmer für zwei Nächte",
+    "ein Zimmer zwei Nacht",
+    "zwei Zimmer für eine Nacht",
+    "ein Zimmer pro zwei Nacht"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: شنطتي تقيلة",
+   "answer": "Mein Koffer ist schwer"
+  },
+  {
+   "type": "mcq",
+   "q": "«Gute Reise!» بتتقال:",
+   "options": [
+    "قبل ما حد يسافر",
+    "بعد الأكل",
+    "عند الحجز",
+    "في الصيدلية"
+   ],
+   "a": 0
+  }
+ ]
+}

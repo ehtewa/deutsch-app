@@ -1,0 +1,231 @@
+{
+ "id": "de-a1-l28",
+ "level": "A1",
+ "num": 28,
+ "title": "أفعال بتيجي مع Dativ",
+ "goal": "تقول بيعجبني، بيساعدني، بتاعتي، وبيقوله.",
+ "explain": [
+  {
+   "title": "ضمائر Dativ",
+   "body": "mir = ليّا، dir = ليك، ihm = ليه، ihr = ليها، uns = لينا، euch = ليكم، ihnen = ليهم.\nخد بالك: ihm ليه و ihr ليها — عكس Akkusativ (ihn / sie)."
+  },
+  {
+   "title": "أفعال بتحتاج Dativ",
+   "body": "helfen = يساعد: Kannst du mir helfen?\ngefallen = يعجب: Das Buch gefällt mir.\ngehören = بتاع: Das Auto gehört meinem Bruder.\ndanken = يشكر: Ich danke dir.\nschmecken = طعمه يعجب: Die Suppe schmeckt mir.\npassen = يناسب: Der Termin passt mir gut."
+  },
+  {
+   "title": "الفرق عن Akkusativ",
+   "body": "في Akkusativ بنقول Ich sehe ihn = شايفه.\nفي Dativ بنقول Ich helfe ihm = بساعده.\nالأفعال دي بتتحفظ بالـ Dativ، مش بمنطق.\nDas gefällt mir = ده بيعجبني.\nWie geht es dir? = إزيك؟ (حرفياً: إزاي الحال ليك)"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "helfen",
+   "ar": "يساعد",
+   "ex_de": "Kannst du mir helfen?",
+   "ex_ar": "ممكن تساعدني؟",
+   "audio": "de/a1/l28_w01.mp3",
+   "ex_audio": "de/a1/l28_e01.mp3"
+  },
+  {
+   "de": "gefallen",
+   "ar": "يعجب",
+   "ex_de": "Das Buch gefällt mir.",
+   "ex_ar": "الكتاب بيعجبني.",
+   "audio": "de/a1/l28_w02.mp3",
+   "ex_audio": "de/a1/l28_e02.mp3"
+  },
+  {
+   "de": "gehören",
+   "ar": "بتاع / ملك",
+   "ex_de": "Das Auto gehört meinem Vater.",
+   "ex_ar": "العربية بتاعة أبوي.",
+   "audio": "de/a1/l28_w03.mp3",
+   "ex_audio": "de/a1/l28_e03.mp3"
+  },
+  {
+   "de": "danken",
+   "ar": "يشكر",
+   "ex_de": "Ich danke dir sehr.",
+   "ex_ar": "أنا بشكرك جداً.",
+   "audio": "de/a1/l28_w04.mp3",
+   "ex_audio": "de/a1/l28_e04.mp3"
+  },
+  {
+   "de": "schmecken",
+   "ar": "طعمه يعجب",
+   "ex_de": "Die Suppe schmeckt mir.",
+   "ex_ar": "الشوربة طعمها عاجبني.",
+   "audio": "de/a1/l28_w05.mp3",
+   "ex_audio": "de/a1/l28_e05.mp3"
+  },
+  {
+   "de": "passen",
+   "ar": "يناسب",
+   "ex_de": "Der Termin passt mir gut.",
+   "ex_ar": "الميعاد مناسب ليّا.",
+   "audio": "de/a1/l28_w06.mp3",
+   "ex_audio": "de/a1/l28_e06.mp3"
+  },
+  {
+   "de": "die Suppe",
+   "ar": "الشوربة",
+   "ex_de": "Die Suppe ist warm.",
+   "ex_ar": "الشوربة سخنة.",
+   "audio": "de/a1/l28_w07.mp3",
+   "ex_audio": "de/a1/l28_e07.mp3"
+  },
+  {
+   "de": "das Geschenk",
+   "ar": "الهدية",
+   "ex_de": "Das Geschenk gefällt ihr.",
+   "ex_ar": "الهدية عاجبتها.",
+   "audio": "de/a1/l28_w08.mp3",
+   "ex_audio": "de/a1/l28_e08.mp3"
+  },
+  {
+   "de": "der Nachbar",
+   "ar": "الجار",
+   "ex_de": "Mein Nachbar hilft mir oft.",
+   "ex_ar": "جاري بيساعدني كتير.",
+   "audio": "de/a1/l28_w09.mp3",
+   "ex_audio": "de/a1/l28_e09.mp3"
+  },
+  {
+   "de": "erklären",
+   "ar": "يشرح",
+   "ex_de": "Kannst du mir das erklären?",
+   "ex_ar": "ممكن تشرحلي ده؟",
+   "audio": "de/a1/l28_w10.mp3",
+   "ex_audio": "de/a1/l28_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Kannst du mir helfen?",
+   "ar": "ممكن تساعدني؟",
+   "audio": "de/a1/l28_s01.mp3"
+  },
+  {
+   "de": "Das Buch gefällt mir sehr.",
+   "ar": "الكتاب بيعجبني جداً.",
+   "audio": "de/a1/l28_s02.mp3"
+  },
+  {
+   "de": "Das Auto gehört meinem Bruder.",
+   "ar": "العربية بتاعة أخويا.",
+   "audio": "de/a1/l28_s03.mp3"
+  },
+  {
+   "de": "Die Suppe schmeckt mir nicht.",
+   "ar": "الشوربة مش عاجباني.",
+   "audio": "de/a1/l28_s04.mp3"
+  },
+  {
+   "de": "Ich danke dir für die Hilfe.",
+   "ar": "بشكرك على المساعدة.",
+   "audio": "de/a1/l28_s05.mp3"
+  },
+  {
+   "de": "Der Termin passt mir gut.",
+   "ar": "الميعاد مناسب ليّا.",
+   "audio": "de/a1/l28_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Mein Nachbar",
+  "de": "Mein Nachbar ist sehr freundlich. Er hilft mir oft und erklärt mir die Hausaufgaben. Gestern hat er mir ein Geschenk gegeben. Das Geschenk gefällt mir sehr. Ich danke ihm und ich lade ihn zum Essen ein. Die Suppe von meiner Mutter schmeckt ihm auch.",
+  "ar": "جاري ودود جداً. بيساعدني كتير وبيشرحلي الواجب. امبارح أداني هدية. الهدية عاجباني جداً. بشكره وبعزمه على أكل. شوربة مامتي كمان عاجباه.",
+  "notes": [
+   "freundlich = ودود.",
+   "einladen = يعزم.",
+   "geben → gegeben."
+  ],
+  "audio": "de/a1/l28_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "كمّل: Kannst du ___ helfen? (ليّا)",
+   "answer": "mir",
+   "hint": "Dativ"
+  },
+  {
+   "prompt": "اكتب بالألماني: الكتاب بيعجبني",
+   "answer": "Das Buch gefällt mir",
+   "hint": "gefallen + Dativ"
+  },
+  {
+   "prompt": "اكتب بالألماني: العربية بتاعة أخويا",
+   "answer": "Das Auto gehört meinem Bruder",
+   "hint": "gehören + Dativ"
+  },
+  {
+   "prompt": "اكتب بالألماني: بشكرك",
+   "answer": "Ich danke dir",
+   "hint": "danken + Dativ"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "«بساعده» =",
+   "options": [
+    "Ich helfe ihn",
+    "Ich helfe ihm",
+    "Ich helfe er",
+    "Ich helfe sein"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«الكتاب بيعجبني» =",
+   "options": [
+    "Das Buch gefällt mich",
+    "Das Buch gefällt mir",
+    "Das Buch gefällt ich",
+    "Das Buch gefällt mein"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l28_w05.mp3",
+   "options": [
+    "طعمه يعجب",
+    "يساعد",
+    "يعجب",
+    "بتاع / ملك"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "«الهدية عاجبتها» =",
+   "options": [
+    "Das Geschenk gefällt ihm",
+    "Das Geschenk gefällt ihr",
+    "Das Geschenk gefällt ihnen",
+    "Das Geschenk gefällt uns"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: ممكن تساعدني؟",
+   "answer": "Kannst du mir helfen"
+  },
+  {
+   "type": "mcq",
+   "q": "أنهي فعل بياخد Dativ؟",
+   "options": [
+    "sehen",
+    "kaufen",
+    "gehören",
+    "lesen"
+   ],
+   "a": 2
+  }
+ ]
+}

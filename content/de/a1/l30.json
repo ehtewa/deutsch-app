@@ -1,0 +1,253 @@
+{
+ "id": "de-a1-l30",
+ "level": "A1",
+ "num": 30,
+ "title": "مراجعة A1 وامتحان المستوى",
+ "goal": "تراجع كل اللي خدته وتختبر نفسك في امتحان كامل.",
+ "explain": [
+  {
+   "title": "اللي خدته في A1",
+   "body": "التحيات والتعريف بالنفس.\nالأرقام والسعر والوقت.\nالضمائر وتصريف الفعل في المضارع.\nأدوات التعريف والاستفهام.\nsein و haben و الأفعال المساعدة.\nAkkusativ و Dativ.\nالماضي مع haben و sein.\nالأمر والجمل الفرعية."
+  },
+  {
+   "title": "قبل الامتحان",
+   "body": "راجع تصريفات: sein (bin/bist/ist/sind/seid/sind)، haben (habe/hast/hat/haben/habt/haben)، werden مش مطلوب هنا.\nراجع الأفعال المنفصلة: aufstehen → ich stehe auf.\nوراجع ترتيب الجملة: الفعل تاني، والجملة الفرعية الفعل في الآخر."
+  },
+  {
+   "title": "بعد كده",
+   "body": "لو عدّيت الامتحان ده بـ٧٠٪، تبقى جاهز لـ A2:\nالماضي البسيط (Präteritum).\nالجمل الموصولة.\nالمستقبل بـ werden.\nوالكلام الحر عن تجاربك."
+  }
+ ],
+ "vocab": [
+  {
+   "de": "hallo",
+   "ar": "أهلاً",
+   "ex_de": "Hallo, wie geht es dir?",
+   "ex_ar": "أهلاً، إزيك؟",
+   "audio": "de/a1/l30_w01.mp3",
+   "ex_audio": "de/a1/l30_e01.mp3"
+  },
+  {
+   "de": "ich heiße",
+   "ar": "اسمي",
+   "ex_de": "Ich heiße Ahmed.",
+   "ex_ar": "اسمي أحمد.",
+   "audio": "de/a1/l30_w02.mp3",
+   "ex_audio": "de/a1/l30_e02.mp3"
+  },
+  {
+   "de": "ich komme aus",
+   "ar": "أنا من",
+   "ex_de": "Ich komme aus Ägypten.",
+   "ex_ar": "أنا من مصر.",
+   "audio": "de/a1/l30_w03.mp3",
+   "ex_audio": "de/a1/l30_e03.mp3"
+  },
+  {
+   "de": "ich wohne",
+   "ar": "أنا ساكن",
+   "ex_de": "Ich wohne in Gizeh.",
+   "ex_ar": "ساكن في الجيزة.",
+   "audio": "de/a1/l30_w04.mp3",
+   "ex_audio": "de/a1/l30_e04.mp3"
+  },
+  {
+   "de": "ich arbeite",
+   "ar": "أنا بشتغل",
+   "ex_de": "Ich arbeite bei einer Firma.",
+   "ex_ar": "بشتغل في شركة.",
+   "audio": "de/a1/l30_w05.mp3",
+   "ex_audio": "de/a1/l30_e05.mp3"
+  },
+  {
+   "de": "ich habe",
+   "ar": "عندي",
+   "ex_de": "Ich habe einen Termin.",
+   "ex_ar": "عندي ميعاد.",
+   "audio": "de/a1/l30_w06.mp3",
+   "ex_audio": "de/a1/l30_e06.mp3"
+  },
+  {
+   "de": "ich bin",
+   "ar": "أنا",
+   "ex_de": "Ich bin müde.",
+   "ex_ar": "أنا تعبان.",
+   "audio": "de/a1/l30_w07.mp3",
+   "ex_audio": "de/a1/l30_e07.mp3"
+  },
+  {
+   "de": "ich kann",
+   "ar": "أنا أقدر",
+   "ex_de": "Ich kann Deutsch sprechen.",
+   "ex_ar": "أقدر أتكلم ألماني.",
+   "audio": "de/a1/l30_w08.mp3",
+   "ex_audio": "de/a1/l30_e08.mp3"
+  },
+  {
+   "de": "ich möchte",
+   "ar": "أنا عايز",
+   "ex_de": "Ich möchte einen Kaffee.",
+   "ex_ar": "عايز قهوة.",
+   "audio": "de/a1/l30_w09.mp3",
+   "ex_audio": "de/a1/l30_e09.mp3"
+  },
+  {
+   "de": "danke",
+   "ar": "شكراً",
+   "ex_de": "Danke für die Hilfe.",
+   "ex_ar": "شكراً على المساعدة.",
+   "audio": "de/a1/l30_w10.mp3",
+   "ex_audio": "de/a1/l30_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Hallo, ich heiße Ahmed und ich komme aus Ägypten.",
+   "ar": "أهلاً، اسمي أحمد وأنا من مصر.",
+   "audio": "de/a1/l30_s01.mp3"
+  },
+  {
+   "de": "Ich wohne in Gizeh und ich arbeite bei einer Firma.",
+   "ar": "ساكن في الجيزة وبشتغل في شركة.",
+   "audio": "de/a1/l30_s02.mp3"
+  },
+  {
+   "de": "Gestern habe ich zwei Stunden Deutsch gelernt.",
+   "ar": "امبارح اتعلمت ألماني ساعتين.",
+   "audio": "de/a1/l30_s03.mp3"
+  },
+  {
+   "de": "Morgen fahre ich mit dem Zug nach Berlin.",
+   "ar": "بكرة بسافر بالقطر لبرلين.",
+   "audio": "de/a1/l30_s04.mp3"
+  },
+  {
+   "de": "Ich möchte einen Kaffee und die Rechnung, bitte.",
+   "ar": "عايز قهوة والحساب لو سمحت.",
+   "audio": "de/a1/l30_s05.mp3"
+  },
+  {
+   "de": "Entschuldigung, wo ist die Apotheke?",
+   "ar": "لو سمحت، الصيدلية فين؟",
+   "audio": "de/a1/l30_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Meine erste Woche",
+  "de": "Ich heiße Ahmed und ich lerne seit einem Monat Deutsch. Am Morgen arbeite ich, am Abend lerne ich eine Stunde. Gestern habe ich mit einem deutschen Freund gesprochen. Ich verstehe noch nicht alles, aber ich verstehe viel. Nächste Woche mache ich die A1-Prüfung. Ich hoffe, dass es klappt.",
+  "ar": "اسمي أحمد وبتعلم ألماني من شهر. الصبح بشتغل، وبالليل بتعلم ساعة. امبارح اتكلمت مع صاحب ألماني. لسه مش فاهم كل حاجة، بس بفهم كتير. الأسبوع الجاي بعمل امتحان A1. أتمنى إنها تظبط.",
+  "notes": [
+   "seit einem Monat = من شهر.",
+   "noch nicht = لسه مش.",
+   "die Prüfung = الامتحان."
+  ],
+  "audio": "de/a1/l30_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "صرّف: ich ___ (sein) müde",
+   "answer": "bin",
+   "hint": "ich bin"
+  },
+  {
+   "prompt": "صرّف: ich ___ (haben) einen Termin",
+   "answer": "habe",
+   "hint": "ich habe"
+  },
+  {
+   "prompt": "اكتب بالألماني: امبارح اتعلمت ألماني",
+   "answer": "Gestern habe ich Deutsch gelernt",
+   "hint": "habe + gelernt"
+  },
+  {
+   "prompt": "اكتب بالألماني: بكرة بسافر برلين",
+   "answer": "Morgen fahre ich nach Berlin",
+   "hint": "nach Berlin"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "du مع الفعل sein =",
+   "options": [
+    "bist",
+    "bin",
+    "ist",
+    "sind"
+   ],
+   "a": 0
+  },
+  {
+   "type": "mcq",
+   "q": "الماضي من gehen (أنا) =",
+   "options": [
+    "ich habe gegangen",
+    "ich bin gegangen",
+    "ich bin gegeht",
+    "ich habe gegeht"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l30_w07.mp3",
+   "options": [
+    "اسمي",
+    "أنا من",
+    "أنا",
+    "أهلاً"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«القطر» =",
+   "options": [
+    "der Zug",
+    "der Bus",
+    "das Auto",
+    "das Flugzeug"
+   ],
+   "a": 0
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: أنا مش فاهم",
+   "answer": "Ich verstehe nicht"
+  },
+  {
+   "type": "mcq",
+   "q": "بعد weil الفعل بيقعد فين؟",
+   "options": [
+    "أول الجملة",
+    "آخر الجملة",
+    "تاني كلمة",
+    "قبل الفاعل"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«أرخص من» =",
+   "options": [
+    "teurer als",
+    "billiger als",
+    "so billig wie",
+    "am billigsten"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«Akkusativ» للمذكر der بيبقى:",
+   "options": [
+    "dem",
+    "den",
+    "des",
+    "der"
+   ],
+   "a": 1
+  }
+ ]
+}

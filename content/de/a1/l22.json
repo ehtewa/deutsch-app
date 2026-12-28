@@ -1,0 +1,232 @@
+{
+ "id": "de-a1-l22",
+ "level": "A1",
+ "num": 22,
+ "title": "السكن والإيجار",
+ "goal": "تتكلم عن شقتك، تفهم إعلان سكن، وتتفق مع صاحب الشقة.",
+ "explain": [
+  {
+   "title": "أنواع السكن",
+   "body": "die Wohnung = الشقة.\ndas Haus = البيت.\ndas Zimmer = الأوضة.\ndie Küche = المطبخ.\ndas Bad = الحمام.\nder Balkon = البلكونة.\nder Stock / die Etage = الدور.\nIm dritten Stock = في الدور التالت."
+  },
+  {
+   "title": "الإعلان",
+   "body": "zu vermieten = للإيجار.\nzu verkaufen = للبيع.\ndie Miete = الإيجار الشهري.\ndie Nebenkosten = مصاريف الخدمات.\nmöbliert = مفروش.\nunmöbliert = غير مفروش.\nfrei = فاضي.\nab wann? = من إمتى؟"
+  },
+  {
+   "title": "تتكلم مع صاحب الشقة",
+   "body": "Ich suche eine Wohnung = بدور على شقة.\nWie hoch ist die Miete? = الإيجار كام؟\nSind die Nebenkosten inklusive? = مصاريف الخدمات داخلة؟\nDie Wohnung ist 70 Quadratmeter groß = الشقة ٧٠ متر.\nWann kann ich einziehen? = أقدر أنقل إمتى؟"
+  }
+ ],
+ "vocab": [
+  {
+   "de": "die Wohnung",
+   "ar": "الشقة",
+   "ex_de": "Die Wohnung ist groß.",
+   "ex_ar": "الشقة كبيرة.",
+   "audio": "de/a1/l22_w01.mp3",
+   "ex_audio": "de/a1/l22_e01.mp3"
+  },
+  {
+   "de": "das Zimmer",
+   "ar": "الأوضة",
+   "ex_de": "Die Wohnung hat drei Zimmer.",
+   "ex_ar": "الشقة فيها تلات أوض.",
+   "audio": "de/a1/l22_w02.mp3",
+   "ex_audio": "de/a1/l22_e02.mp3"
+  },
+  {
+   "de": "die Küche",
+   "ar": "المطبخ",
+   "ex_de": "Die Küche ist neu.",
+   "ex_ar": "المطبخ جديد.",
+   "audio": "de/a1/l22_w03.mp3",
+   "ex_audio": "de/a1/l22_e03.mp3"
+  },
+  {
+   "de": "die Miete",
+   "ar": "الإيجار",
+   "ex_de": "Die Miete ist 800 Euro.",
+   "ex_ar": "الإيجار ٨٠٠ يورو.",
+   "audio": "de/a1/l22_w04.mp3",
+   "ex_audio": "de/a1/l22_e04.mp3"
+  },
+  {
+   "de": "die Nebenkosten",
+   "ar": "مصاريف الخدمات",
+   "ex_de": "Die Nebenkosten sind inklusive.",
+   "ex_ar": "مصاريف الخدمات داخلة.",
+   "audio": "de/a1/l22_w05.mp3",
+   "ex_audio": "de/a1/l22_e05.mp3"
+  },
+  {
+   "de": "möbliert",
+   "ar": "مفروش",
+   "ex_de": "Die Wohnung ist möbliert.",
+   "ex_ar": "الشقة مفروشة.",
+   "audio": "de/a1/l22_w06.mp3",
+   "ex_audio": "de/a1/l22_e06.mp3"
+  },
+  {
+   "de": "der Vermieter",
+   "ar": "صاحب الشقة",
+   "ex_de": "Der Vermieter wohnt im Haus.",
+   "ex_ar": "صاحب الشقة ساكن في العمارة.",
+   "audio": "de/a1/l22_w07.mp3",
+   "ex_audio": "de/a1/l22_e07.mp3"
+  },
+  {
+   "de": "der Stock",
+   "ar": "الدور",
+   "ex_de": "Wir wohnen im zweiten Stock.",
+   "ex_ar": "إحنا ساكنين في الدور التاني.",
+   "audio": "de/a1/l22_w08.mp3",
+   "ex_audio": "de/a1/l22_e08.mp3"
+  },
+  {
+   "de": "einziehen",
+   "ar": "ينقل ويسكن",
+   "ex_de": "Ich ziehe im Juli ein.",
+   "ex_ar": "هنقل في يوليو.",
+   "audio": "de/a1/l22_w09.mp3",
+   "ex_audio": "de/a1/l22_e09.mp3"
+  },
+  {
+   "de": "der Quadratmeter",
+   "ar": "المتر المربع",
+   "ex_de": "Die Wohnung hat 70 Quadratmeter.",
+   "ex_ar": "الشقة ٧٠ متر.",
+   "audio": "de/a1/l22_w10.mp3",
+   "ex_audio": "de/a1/l22_e10.mp3"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ich suche eine Wohnung in der Nähe vom Zentrum.",
+   "ar": "بدور على شقة قريبة من وسط البلد.",
+   "audio": "de/a1/l22_s01.mp3"
+  },
+  {
+   "de": "Wie hoch ist die Miete?",
+   "ar": "الإيجار كام؟",
+   "audio": "de/a1/l22_s02.mp3"
+  },
+  {
+   "de": "Sind die Nebenkosten inklusive?",
+   "ar": "مصاريف الخدمات داخلة؟",
+   "audio": "de/a1/l22_s03.mp3"
+  },
+  {
+   "de": "Die Wohnung hat zwei Zimmer und eine Küche.",
+   "ar": "الشقة فيها أوضتين ومطبخ.",
+   "audio": "de/a1/l22_s04.mp3"
+  },
+  {
+   "de": "Wir wohnen im dritten Stock.",
+   "ar": "إحنا ساكنين في الدور التالت.",
+   "audio": "de/a1/l22_s05.mp3"
+  },
+  {
+   "de": "Wann kann ich einziehen?",
+   "ar": "أقدر أنقل إمتى؟",
+   "audio": "de/a1/l22_s06.mp3"
+  }
+ ],
+ "reading": {
+  "title": "Eine Anzeige",
+  "de": "Wohnung zu vermieten. Zwei Zimmer, Küche und Bad, 65 Quadratmeter, im zweiten Stock. Möbliert. Die Miete ist 700 Euro plus Nebenkosten. Die Wohnung ist frei ab August. Sie ist ruhig und liegt in der Nähe von der U-Bahn. Rufen Sie den Vermieter an.",
+  "ar": "شقة للإيجار. أوضتين ومطبخ وحمام، ٦٥ متر، في الدور التاني. مفروشة. الإيجار ٧٠٠ يورو + مصاريف الخدمات. الشقة فاضية من أغسطس. هادية وقريبة من المترو. كلم صاحب الشقة.",
+  "notes": [
+   "die Anzeige = الإعلان.",
+   "ruhig = هادي.",
+   "in der Nähe von = قريب من.",
+   "frei ab = فاضي من."
+  ],
+  "audio": "de/a1/l22_r01.mp3"
+ },
+ "writing": [
+  {
+   "prompt": "اكتب بالألماني: شقة",
+   "answer": "die Wohnung",
+   "hint": "مؤنث"
+  },
+  {
+   "prompt": "اكتب بالألماني: الإيجار كام؟",
+   "answer": "Wie hoch ist die Miete",
+   "hint": "die Miete"
+  },
+  {
+   "prompt": "اكتب بالألماني: الشقة مفروشة",
+   "answer": "Die Wohnung ist möbliert",
+   "hint": "möbliert"
+  },
+  {
+   "prompt": "اكتب بالألماني: إحنا ساكنين في الدور التالت",
+   "answer": "Wir wohnen im dritten Stock",
+   "hint": "im dritten Stock"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "إيه معنى die Miete؟",
+   "options": [
+    "الشقة",
+    "الإيجار",
+    "الدور",
+    "المطبخ"
+   ],
+   "a": 1
+  },
+  {
+   "type": "mcq",
+   "q": "«مفروش» =",
+   "options": [
+    "frei",
+    "möbliert",
+    "ruhig",
+    "groß"
+   ],
+   "a": 1
+  },
+  {
+   "type": "listen",
+   "q": "الكلمة اللي سمعتها معناها إيه؟",
+   "audio": "de/a1/l22_w05.mp3",
+   "options": [
+    "الأوضة",
+    "المطبخ",
+    "مصاريف الخدمات",
+    "الشقة"
+   ],
+   "a": 2
+  },
+  {
+   "type": "mcq",
+   "q": "«zu vermieten» معناها:",
+   "options": [
+    "للبيع",
+    "للإيجار",
+    "فاضي",
+    "جديد"
+   ],
+   "a": 1
+  },
+  {
+   "type": "write",
+   "q": "اكتب بالألماني: الشقة فيها تلات أوض",
+   "answer": "Die Wohnung hat drei Zimmer"
+  },
+  {
+   "type": "mcq",
+   "q": "«im zweiten Stock» معناها:",
+   "options": [
+    "في الدور التاني",
+    "في الأوضة التانية",
+    "في العمارة التانية",
+    "في الشارع التاني"
+   ],
+   "a": 0
+  }
+ ]
+}
