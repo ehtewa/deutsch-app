@@ -26,6 +26,8 @@ jobs:
       - run: flutter build apk --release --build-name=1.0.${{ github.run_number }} --build-number=${{ github.run_number }}
       - name: Rename apk
         run: cp build/app/outputs/flutter-apk/app-release.apk deutsch-app.apk
+      - name: Verify apk content (blocks release if anything is missing)
+        run: python3 tools/verify_apk.py deutsch-app.apk
       - uses: actions/upload-artifact@v4
         with:
           name: deutsch-app-apk
